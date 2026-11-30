@@ -1,0 +1,37 @@
+Top Player Profile HTML =
+VAR SelectedSeasonID = SELECTEDVALUE ( 'public dim_seasons'[SEASON_ID] )
+VAR PlayerStats =
+    ADDCOLUMNS (
+        ALL ( 'public players' ),
+        "__PLAYER_NAME", COALESCE ( 'public players'[FULL_NAME], TRIM ( 'public players'[FIRST_NAME] & " " & 'public players'[LAST_NAME] ) ),
+        "__GOALS",
+            VAR CurrentPlayer = 'public players'[PLAYER_ID]
+            RETURN COUNTROWS ( FILTER ( ALL ( 'public goals' ), CONVERT ( 'public goals'[SEASON_ID], STRING ) = CONVERT ( SelectedSeasonID, STRING ) && 'public goals'[PID] = CurrentPlayer ) ),
+        "__ASSISTS",
+            VAR CurrentPlayer = 'public players'[PLAYER_ID]
+            RETURN COUNTROWS ( FILTER ( ALL ( 'public goals' ), CONVERT ( 'public goals'[SEASON_ID], STRING ) = CONVERT ( SelectedSeasonID, STRING ) && NOT ISBLANK ( 'public goals'[ASSIST] ) && TRIM ( 'public goals'[ASSIST] ) <> "" && 'public goals'[ASSIST] = CurrentPlayer ) )
+    )
+VAR PlayerStatsWithTotal = ADDCOLUMNS ( PlayerStats, "__TOTAL", [__GOALS] + [__ASSISTS] )
+VAR TopPlayer = TOPN ( 1, PlayerStatsWithTotal, [__TOTAL], DESC, [__PLAYER_NAME], ASC, 'public players'[PLAYER_ID], ASC )
+VAR PlayerName = MAXX ( TopPlayer, [__PLAYER_NAME] )
+VAR PlayerPhoto = MAXX ( TopPlayer, 'public players'[player_url] )
+VAR PlayerTeam = MAXX ( TopPlayer, 'public players'[TEAM] )
+VAR PlayerGoals = MAXX ( TopPlayer, [__GOALS] )
+VAR PlayerAssists = MAXX ( TopPlayer, [__ASSISTS] )
+VAR TeamLogo = LOOKUPVALUE ( 'public teams'[TEAM_URL], 'public teams'[TEAM_NAME], PlayerTeam )
+VAR Detail =
+    "<div class='details'>"
+        & "<div><small>DATE OF BIRTH</small><b>" & COALESCE ( MAXX ( TopPlayer, FORMAT ( 'public players'[DOB], "dd.MM.yyyy" ) ), "-" ) & "</b></div>"
+        & "<div><small>NATIONALITY</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public players'[NATIONALITY] ), "-" ) & "</b></div>"
+        & "<div><small>HEIGHT</small><b>" & COALESCE ( FORMAT ( MAXX ( TopPlayer, 'public players'[HEIGHT] ), "0" ), "-" ) & " cm</b></div>"
+        & "<div><small>WEIGHT</small><b>" & COALESCE ( FORMAT ( MAXX ( TopPlayer, 'public players'[WEIGHT] ), "0" ), "-" ) & " kg</b></div>"
+        & "<div><small>POSITION</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public players'[POSITION] ), "-" ) & "</b></div>"
+        & "<div><small>PREFERRED FOOT</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public players'[FOOT] ), "-" ) & "</b></div></div>"
+RETURN
+    IF (
+        ISBLANK ( SelectedSeasonID ) || ISBLANK ( PlayerName ),
+        "<div style='color:white;text-align:center;font-family:Arial;padding:30px'>Season tanlang</div>",
+        "<style>"
+            & ".profile{width:100%;min-height:620px;padding:28px;border-radius:28px;background:linear-gradient(145deg,#061544,#102b78);color:#fff;font-family:Arial;overflow:hidden}.head{display:flex;align-items:center;justify-content:space-between;min-height:250px}.club{text-align:center;width:42%}.club img{width:100px;height:100px;object-fit:contain}.club h2{font-size:24px}.photo{width:55%;height:250px;display:flex;align-items:flex-end;justify-content:center}.photo img{max-width:270px;max-height:250px;object-fit:contain}.name{text-align:center;font-size:34px;font-weight:800;margin-top:18px}.label{text-align:center;color:#bdcaff;letter-spacing:2px;font-size:14px;margin-top:8px}.total{text-align:center;color:#ffc928;font-size:58px;font-weight:900}.stats{display:flex;justify-content:center;gap:22px;margin:24px 0}.stat{min-width:155px;padding:17px 25px;border-radius:17px;text-align:center;background:#ffffff24}.stat b{display:block;color:#69efa2;font-size:38px}.details{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.details div{min-height:70px;padding:12px 15px;border-radius:14px;background:#ffffff1f}.details small{display:block;color:#aebef5;font-size:11px;letter-spacing:.5px}.details b{display:block;margin-top:7px;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}</style>"
+            & "<div class='profile'><div class='head'><div class='club'><img src='" & COALESCE ( TeamLogo, "" ) & "'><h2>" & COALESCE ( PlayerTeam, "Unknown Club" ) & "</h2></div><div class='photo'><img src='" & COALESCE ( PlayerPhoto, "" ) & "'></div></div><div class='name'>" & PlayerName & "</div><div class='label'>TOTAL GOAL CONTRIBUTIONS</div><div class='total'>" & ( PlayerGoals + PlayerAssists ) & "</div><div class='stats'><div class='stat'><b>" & PlayerGoals & "</b>GOALS</div><div class='stat'><b>" & PlayerAssists & "</b>ASSISTS</div></div>" & Detail & "</div>"
+    )

@@ -25,6 +25,7 @@ Bu papkadagi fayllar Power BI modelida ishlatiladigan HTML measurelarning toza n
 | `Top_Assist_Count.dax.txt` | `Top Assist Count` | Eng ko‘p assist qilgan futbolchi soni. |
 | `Top_Assist_Name.dax.txt` | `Top Assist Name` | Eng ko‘p assist qilgan futbolchi nomi. Tenglikda ism ASC. |
 | `Top_Assist_Photo.dax.txt` | `Top Assist Photo` | Top assist futbolchisi rasmi. |
+| `Top_Player_Profile_HTML.txt` | `Top Player Profile HTML` | Tanlangan mavsumdagi eng yuqori goal contribution qilgan futbolchi profili, club logo, player photo va bio ma’lumotlari. |
 
 ## Ishlatish tartibi
 
