@@ -1,0 +1,5 @@
+Top Scorer Photo =
+VAR SeasonSelected = SELECTEDVALUE ( 'public matches'[SEASON] )
+VAR PlayerGoals = ADDCOLUMNS ( ALL ( 'public players'[PLAYER_ID], 'public players'[FULL_NAME] ), "@Goals", VAR PlayerID = 'public players'[PLAYER_ID] RETURN COUNTROWS ( FILTER ( ALL ( 'public goals' ), 'public goals'[PID] = PlayerID && ( ISBLANK ( SeasonSelected ) || 'public goals'[SEASON] = SeasonSelected ) ) ) )
+VAR Leader = TOPN ( 1, FILTER ( PlayerGoals, [@Goals] > 0 ), [@Goals], DESC, 'public players'[FULL_NAME], ASC )
+RETURN MAXX ( Leader, CALCULATE ( MAX ( 'public players'[player_url] ) ) )
