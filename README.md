@@ -9,7 +9,6 @@ Power BI dashboard, Neon PostgreSQL data model and Railway prediction worker for
 - `ucl_prediction_center/` — training, validation, prediction and Excel writer pipeline.
 - `railway_worker.py` — scheduled worker with health-check, retry and notifications.
 - `sync_excel_to_db.py` — transactional Excel-to-Neon synchronization for matches, goals, managers and players.
-- `sql/powerbi_views.sql` — stable PostgreSQL views used by Power BI Import mode.
 - `dax/` — final Power BI HTML/DAX measures.
 - `internet_qidiruv_promptlari.txt` — controlled source-enrichment prompts.
 
@@ -62,14 +61,7 @@ Rows are matched by `MATCH_ID`, `GOAL_ID`, `MANAGER_ID` and `PLAYER_ID`. New row
 
 ### Power BI connection
 
-Use the Neon PostgreSQL connector in Power BI and select **Import** storage mode. Import these stable views:
-
-- `public.vw_powerbi_matches`
-- `public.vw_powerbi_goals`
-- `public.vw_powerbi_players`
-- `public.vw_powerbi_managers`
-
-The views currently expose 1647 matches, 5018 goals, 3403 players and 154 managers. After publishing the PBIX to Power BI Service, configure PostgreSQL credentials and Scheduled Refresh (for example, every 30 minutes). Refresh queries Neon; report visuals then read the imported semantic model instead of querying Neon on every interaction.
+Use the Neon PostgreSQL connector in Power BI and select **Import** storage mode. Import the base public tables `matches`, `goals`, `players` and `managers`. After publishing the PBIX to Power BI Service, configure PostgreSQL credentials and Scheduled Refresh (for example, every 30 minutes). Refresh queries Neon; report visuals then read the imported semantic model instead of querying Neon on every interaction.
 
 ### Railway variables
 
