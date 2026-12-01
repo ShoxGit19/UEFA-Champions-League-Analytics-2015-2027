@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent
 MIN_INTERVAL_MINUTES = 5
 TASHKENT_TZ = ZoneInfo("Asia/Tashkent")
 DAILY_SYNC_HOUR_TASHKENT = min(23, max(0, int(os.getenv("DAILY_SYNC_HOUR_TASHKENT", "9"))))
+RUN_SYNC_ON_STARTUP = os.getenv("RUN_SYNC_ON_STARTUP", "true").lower() in {"1", "true", "yes", "on"}
 MAX_RETRIES = max(1, int(os.getenv("SYNC_MAX_RETRIES", "3")))
 RETRY_BACKOFF_SECONDS = max(5, int(os.getenv("SYNC_RETRY_BACKOFF_SECONDS", "30")))
 STATE = {"status": "starting", "last_success_at": None, "last_failure_at": None,
@@ -86,12 +87,24 @@ def run_prediction():
     return subprocess.run([sys.executable, "-B", "main.py"], cwd=ROOT / "ucl_prediction_center", check=False).returncode
 
 
+def run_excel_db_sync():
+    """Make the PostgreSQL public tables match the committed workbook."""
+    return subprocess.run(
+        [sys.executable, "-B", "sync_excel_to_db.py", "--apply"],
+        cwd=ROOT,
+        check=False,
+    ).returncode
+
+
 def run_with_retry():
     started = time.monotonic()
     with LOCK: run_no = STATE["runs"] + 1
     set_state(status="running", runs=run_no)
     for attempt in range(1, MAX_RETRIES + 1):
         try:
+            sync_code = run_excel_db_sync()
+            if sync_code != 0:
+                raise RuntimeError(f"Excel-to-DB sync exited with code {sync_code}")
             code = run_prediction()
             if code != 0: raise RuntimeError(f"prediction exited with code {code}")
             duration = round(time.monotonic() - started, 2)
@@ -111,6 +124,9 @@ def run_with_retry():
 
 def main():
     start_health_server()
+    if RUN_SYNC_ON_STARTUP:
+        log.info("startup_sync_enabled")
+        run_with_retry()
     notify(f"🟢 UCL prediction server ishga tushdi. Keyingi sync Asia/Tashkent {DAILY_SYNC_HOUR_TASHKENT:02d}:00 da.")
     while True:
         delay = seconds_until_daily_run()

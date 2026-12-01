@@ -8,6 +8,7 @@ Power BI dashboard, Neon PostgreSQL data model and Railway prediction worker for
 - `UEFA Champions League 2015-2027.xlsx` — source workbook.
 - `ucl_prediction_center/` — training, validation, prediction and Excel writer pipeline.
 - `railway_worker.py` — scheduled worker with health-check, retry and notifications.
+- `sync_excel_to_db.py` — transactional Excel-to-Neon synchronization for matches, goals, managers and players.
 - `dax/` — final Power BI HTML/DAX measures.
 - `internet_qidiruv_promptlari.txt` — controlled source-enrichment prompts.
 
@@ -40,7 +41,23 @@ Use `--dry-run` to generate reports and the model artifact without changing the 
 
 ## Railway deployment
 
-Railway starts `python railway_worker.py`. By default the worker runs once per day at **09:00 Asia/Tashkent**, retries failed runs with backoff, emits logs, exposes `/health` and `/healthz` on `PORT`, records the last successful sync and sends optional Telegram/SMTP alerts on startup, success and final failure.
+Railway starts `python railway_worker.py`. Each worker run first synchronizes the committed workbook into Neon PostgreSQL, then runs the prediction pipeline. By default the worker runs once per day at **09:00 Asia/Tashkent**, retries failed runs with backoff, emits logs, exposes `/health` and `/healthz` on `PORT`, records the last successful sync and sends optional Telegram/SMTP alerts on startup, success and final failure.
+
+### Excel → DB synchronization
+
+The workbook is the source of truth for `matches`, `goals`, `managers` and `players`. Run a safe preview locally:
+
+```powershell
+..\.venv\Scripts\python.exe sync_excel_to_db.py
+```
+
+Apply changes transactionally only after reviewing the report:
+
+```powershell
+..\.venv\Scripts\python.exe sync_excel_to_db.py --apply --report reports\excel_db_sync.json
+```
+
+Rows are matched by `MATCH_ID`, `GOAL_ID`, `MANAGER_ID` and `PLAYER_ID`. New rows are inserted, changed rows are updated, and rows removed from Excel are deleted from the corresponding public table. Duplicate or blank IDs abort the run before any commit. Railway uses `--apply`; a failed sync rolls back and prevents the prediction run.
 
 ### Railway variables
 
@@ -55,6 +72,7 @@ Optional:
 
 ```env
 DAILY_SYNC_HOUR_TASHKENT=9
+RUN_SYNC_ON_STARTUP=true
 SYNC_MAX_RETRIES=3
 SYNC_RETRY_BACKOFF_SECONDS=30
 TELEGRAM_BOT_TOKEN=...

@@ -11,6 +11,7 @@ COPY ucl_prediction_center/requirements.txt ./ucl_prediction_center/requirements
 RUN python -m pip install --upgrade pip && pip install -r requirements.txt
 
 COPY railway_worker.py ./railway_worker.py
+COPY sync_excel_to_db.py ./sync_excel_to_db.py
 COPY ucl_prediction_center ./ucl_prediction_center
 COPY UEFA*.xlsx ./
 
