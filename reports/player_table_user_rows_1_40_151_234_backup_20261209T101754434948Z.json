@@ -1,0 +1,3724 @@
+{
+  "rows": [
+    {
+      "PLAYER_ID": "ply4401",
+      "before": {
+        "FIRST_NAME": "Adriano",
+        "LAST_NAME": "",
+        "FULL_NAME": "Adriano",
+        "DOB": null,
+        "NATIONALITY": "Brazil",
+        "FOOT": "L",
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "Be?ikta?",
+        "WEIGHT": "75",
+        "HEIGHT": "172"
+      },
+      "after": {
+        "FIRST_NAME": "Adriano",
+        "LAST_NAME": "Leite Ribeiro",
+        "FULL_NAME": "Adriano Leite Ribeiro",
+        "DOB": "1982-02-17",
+        "NATIONALITY": "Brazil",
+        "FOOT": "L",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "87",
+        "HEIGHT": "189"
+      },
+      "source_row": "1"
+    },
+    {
+      "PLAYER_ID": "ply4384",
+      "before": {
+        "FIRST_NAME": "Felipe",
+        "LAST_NAME": "",
+        "FULL_NAME": "Felipe",
+        "DOB": null,
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "FC Porto",
+        "WEIGHT": "84",
+        "HEIGHT": "190"
+      },
+      "after": {
+        "FIRST_NAME": "Felipe",
+        "LAST_NAME": "Augusto de Almeida Monteiro",
+        "FULL_NAME": "Felipe Augusto de Almeida Monteiro",
+        "DOB": "1989-05-16",
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "86",
+        "HEIGHT": "190"
+      },
+      "source_row": "2"
+    },
+    {
+      "PLAYER_ID": "ply4385",
+      "before": {
+        "FIRST_NAME": "Jonas",
+        "LAST_NAME": "",
+        "FULL_NAME": "Jonas",
+        "DOB": null,
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "SL Benfica",
+        "WEIGHT": "75",
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Jonas",
+        "LAST_NAME": "Gonçalves Oliveira",
+        "FULL_NAME": "Jonas Gonçalves Oliveira",
+        "DOB": "1984-04-01",
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "74",
+        "HEIGHT": "181"
+      },
+      "source_row": "3"
+    },
+    {
+      "PLAYER_ID": "ply4383",
+      "before": {
+        "FIRST_NAME": "Kenneth",
+        "LAST_NAME": "Saief",
+        "FULL_NAME": "Kenneth Saief",
+        "DOB": null,
+        "NATIONALITY": "United States",
+        "FOOT": "Left",
+        "POSITION": "MF",
+        "JERSEY_NUMBER": null,
+        "TEAM": "KAA Gent",
+        "WEIGHT": "72",
+        "HEIGHT": "176"
+      },
+      "after": {
+        "FIRST_NAME": "Kenneth",
+        "LAST_NAME": "Hasan Saief",
+        "FULL_NAME": "Kenneth Hasan Saief",
+        "DOB": "1993-12-17",
+        "NATIONALITY": "United States / Israel",
+        "FOOT": "L",
+        "POSITION": "LM",
+        "JERSEY_NUMBER": "15",
+        "TEAM": "Maccabi Haifa",
+        "WEIGHT": "70",
+        "HEIGHT": "177"
+      },
+      "source_row": "4"
+    },
+    {
+      "PLAYER_ID": "ply4403",
+      "before": {
+        "FIRST_NAME": "Éder",
+        "LAST_NAME": "",
+        "FULL_NAME": "Éder",
+        "DOB": null,
+        "NATIONALITY": "Portugal",
+        "FOOT": "R",
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "Lokomotiv Moskva",
+        "WEIGHT": "81",
+        "HEIGHT": "190"
+      },
+      "after": {
+        "FIRST_NAME": "Éderzito",
+        "LAST_NAME": "António Macedo Lopes",
+        "FULL_NAME": "Éderzito António Macedo Lopes",
+        "DOB": "1987-12-22",
+        "NATIONALITY": "Portugal",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "81",
+        "HEIGHT": "190"
+      },
+      "source_row": "5"
+    },
+    {
+      "PLAYER_ID": "ply4258",
+      "before": {
+        "FIRST_NAME": "Pavel",
+        "LAST_NAME": "Kacor",
+        "FULL_NAME": "Pavel Kacor",
+        "DOB": null,
+        "NATIONALITY": null,
+        "FOOT": null,
+        "POSITION": "DF",
+        "JERSEY_NUMBER": "32",
+        "TEAM": "Slavia Praha",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Pavel",
+        "LAST_NAME": "Kačor",
+        "FULL_NAME": "Pavel Kačor",
+        "DOB": "2006-05-16",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "4",
+        "TEAM": "Slavia Prague B",
+        "WEIGHT": "76",
+        "HEIGHT": "185"
+      },
+      "source_row": "6"
+    },
+    {
+      "PLAYER_ID": "ply4387",
+      "before": {
+        "FIRST_NAME": "Georgi",
+        "LAST_NAME": "Shchennikov",
+        "FULL_NAME": "Georgi Shchennikov",
+        "DOB": "1991-04-27 00:00:00",
+        "NATIONALITY": null,
+        "FOOT": null,
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": null,
+        "WEIGHT": null,
+        "HEIGHT": "178"
+      },
+      "after": {
+        "FIRST_NAME": "Georgi",
+        "LAST_NAME": "Mikhailovich Shchennikov",
+        "FULL_NAME": "Georgi Mikhailovich Shchennikov",
+        "DOB": "1991-04-27",
+        "NATIONALITY": "Russia",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "74",
+        "HEIGHT": "179"
+      },
+      "source_row": "7"
+    },
+    {
+      "PLAYER_ID": "ply4398",
+      "before": {
+        "FIRST_NAME": "Mickaël",
+        "LAST_NAME": "Poté",
+        "FULL_NAME": "Mickaël Poté",
+        "DOB": "1984-09-24 00:00:00",
+        "NATIONALITY": null,
+        "FOOT": null,
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": null,
+        "WEIGHT": null,
+        "HEIGHT": "179"
+      },
+      "after": {
+        "FIRST_NAME": "Mickaël",
+        "LAST_NAME": "Franck Poté",
+        "FULL_NAME": "Mickaël Franck Poté",
+        "DOB": "1984-09-24",
+        "NATIONALITY": "Benin",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "76",
+        "HEIGHT": "180"
+      },
+      "source_row": "8"
+    },
+    {
+      "PLAYER_ID": "ply4413",
+      "before": {
+        "FIRST_NAME": "Givairo",
+        "LAST_NAME": "Read",
+        "FULL_NAME": "Givairo Read",
+        "DOB": "2006-06-02 00:00:00",
+        "NATIONALITY": null,
+        "FOOT": null,
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "Feyenoord",
+        "WEIGHT": null,
+        "HEIGHT": "7500"
+      },
+      "after": {
+        "FIRST_NAME": "Givairo",
+        "LAST_NAME": "Read",
+        "FULL_NAME": "Givairo Read",
+        "DOB": "2006-06-02",
+        "NATIONALITY": "Netherlands",
+        "FOOT": "R",
+        "POSITION": "RB",
+        "JERSEY_NUMBER": "26",
+        "TEAM": "Feyenoord",
+        "WEIGHT": "68",
+        "HEIGHT": "175"
+      },
+      "source_row": "9"
+    },
+    {
+      "PLAYER_ID": "ply4259",
+      "before": {
+        "FIRST_NAME": "Emmanuel",
+        "LAST_NAME": "Ayaosi",
+        "FULL_NAME": "Emmanuel Ayaosi",
+        "DOB": "2004-10-28 00:00:00",
+        "NATIONALITY": "Nigeria",
+        "FOOT": null,
+        "POSITION": "W",
+        "JERSEY_NUMBER": "20",
+        "TEAM": "Slavia Praha",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Emmanuel",
+        "LAST_NAME": "Ayaosi",
+        "FULL_NAME": "Emmanuel Ayaosi",
+        "DOB": "2004-05-12",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "R",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "7",
+        "TEAM": "MFK Karviná",
+        "WEIGHT": "67",
+        "HEIGHT": "172"
+      },
+      "source_row": "10"
+    },
+    {
+      "PLAYER_ID": "ply4414",
+      "before": {
+        "FIRST_NAME": "Jerayno",
+        "LAST_NAME": "Schaken",
+        "FULL_NAME": "Jerayno Schaken",
+        "DOB": "2009-06-18 00:00:00",
+        "NATIONALITY": "Kingdom of the Netherlands",
+        "FOOT": null,
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "Feyenoord",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Jerayno",
+        "LAST_NAME": "Schaken",
+        "FULL_NAME": "Jerayno Schaken",
+        "DOB": "2005-03-14",
+        "NATIONALITY": "Netherlands",
+        "FOOT": "R",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "19",
+        "TEAM": "Jong AZ",
+        "WEIGHT": "70",
+        "HEIGHT": "176"
+      },
+      "source_row": "11"
+    },
+    {
+      "PLAYER_ID": "ply4269",
+      "before": {
+        "FIRST_NAME": "Rio",
+        "LAST_NAME": "Ngumoha",
+        "FULL_NAME": "Rio Ngumoha",
+        "DOB": "2008-08-29 00:00:00",
+        "NATIONALITY": "England",
+        "FOOT": null,
+        "POSITION": "W",
+        "JERSEY_NUMBER": "73",
+        "TEAM": "Liverpool FC",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Rio",
+        "LAST_NAME": "Ngumoha",
+        "FULL_NAME": "Rio Ngumoha",
+        "DOB": "2008-08-29",
+        "NATIONALITY": "England",
+        "FOOT": "R",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "73",
+        "TEAM": "Liverpool",
+        "WEIGHT": "65",
+        "HEIGHT": "174"
+      },
+      "source_row": "12"
+    },
+    {
+      "PLAYER_ID": "ply4262",
+      "before": {
+        "FIRST_NAME": "Ryan",
+        "LAST_NAME": "McAidoo",
+        "FULL_NAME": "Ryan McAidoo",
+        "DOB": "2008-06-24 00:00:00",
+        "NATIONALITY": "England",
+        "FOOT": null,
+        "POSITION": "W",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Manchester City",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Ryan",
+        "LAST_NAME": "McAidoo",
+        "FULL_NAME": "Ryan McAidoo",
+        "DOB": "2008-06-24",
+        "NATIONALITY": "England",
+        "FOOT": "L",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "11",
+        "TEAM": "Manchester City U18",
+        "WEIGHT": "66",
+        "HEIGHT": "175"
+      },
+      "source_row": "13"
+    },
+    {
+      "PLAYER_ID": "ply2476",
+      "before": {
+        "FIRST_NAME": "Dino",
+        "LAST_NAME": "Ndlovu",
+        "FULL_NAME": "Dino Ndlovu",
+        "DOB": "1990-02-15 00:00:00",
+        "NATIONALITY": "South Africa",
+        "FOOT": "L",
+        "POSITION": "Forward",
+        "JERSEY_NUMBER": null,
+        "TEAM": null,
+        "WEIGHT": null,
+        "HEIGHT": "183"
+      },
+      "after": {
+        "FIRST_NAME": "Dino",
+        "LAST_NAME": "Ndlovu",
+        "FULL_NAME": "Dino Ndlovu",
+        "DOB": "1990-02-15",
+        "NATIONALITY": "South Africa",
+        "FOOT": "L",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Sakaryaspor",
+        "WEIGHT": "78",
+        "HEIGHT": "181"
+      },
+      "source_row": "14"
+    },
+    {
+      "PLAYER_ID": "ply2692",
+      "before": {
+        "FIRST_NAME": "Danny",
+        "LAST_NAME": "Gruper",
+        "FULL_NAME": "Danny Gruper",
+        "DOB": "1999-03-16 00:00:00",
+        "NATIONALITY": "Israel",
+        "FOOT": "Left",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "14",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Danny",
+        "LAST_NAME": "Gruper",
+        "FULL_NAME": "Danny Gruper",
+        "DOB": "1999-03-16",
+        "NATIONALITY": "Israel",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": "14",
+        "TEAM": "Ludogorets Razgrad",
+        "WEIGHT": "73",
+        "HEIGHT": "183"
+      },
+      "source_row": "15"
+    },
+    {
+      "PLAYER_ID": "ply2806",
+      "before": {
+        "FIRST_NAME": "Eliseu",
+        "LAST_NAME": "Eliseu",
+        "FULL_NAME": "Eliseu Eliseu",
+        "DOB": "1990-03-05 00:00:00",
+        "NATIONALITY": "Portugal",
+        "FOOT": "Left",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": null,
+        "TEAM": "SL Benfica",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Eliseu",
+        "LAST_NAME": "Pereira dos Santos",
+        "FULL_NAME": "Eliseu Pereira dos Santos",
+        "DOB": "1983-10-01",
+        "NATIONALITY": "Portugal",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "74",
+        "HEIGHT": "175"
+      },
+      "source_row": "16"
+    },
+    {
+      "PLAYER_ID": "ply2800",
+      "before": {
+        "FIRST_NAME": "Jonas",
+        "LAST_NAME": "Oliveira",
+        "FULL_NAME": "Jonas Oliveira",
+        "DOB": "1973-03-07 00:00:00",
+        "NATIONALITY": "Brazil",
+        "FOOT": "Right",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "SL Benfica",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Jonas",
+        "LAST_NAME": "Gonçalves Oliveira",
+        "FULL_NAME": "Jonas Gonçalves Oliveira",
+        "DOB": "1984-04-01",
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "74",
+        "HEIGHT": "181"
+      },
+      "source_row": "17"
+    },
+    {
+      "PLAYER_ID": "ply2809",
+      "before": {
+        "FIRST_NAME": "Juanfran",
+        "LAST_NAME": "Juanfran",
+        "FULL_NAME": "Juanfran Juanfran",
+        "DOB": "1956-03-10 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": "Right",
+        "POSITION": "RB",
+        "JERSEY_NUMBER": "20",
+        "TEAM": "Atlético Madrid",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Juan",
+        "LAST_NAME": "Francisco Torres Belén",
+        "FULL_NAME": "Juan Francisco Torres Belén",
+        "DOB": "1985-01-09",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "RB",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "72",
+        "HEIGHT": "181"
+      },
+      "source_row": "18"
+    },
+    {
+      "PLAYER_ID": "ply4378",
+      "before": {
+        "FIRST_NAME": "Ángel",
+        "LAST_NAME": "Ortiz",
+        "FULL_NAME": "Ángel Ortiz",
+        "DOB": "1977-12-27 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": "Right",
+        "POSITION": "MF",
+        "JERSEY_NUMBER": "12",
+        "TEAM": "Real Betis",
+        "WEIGHT": null,
+        "HEIGHT": null
+      },
+      "after": {
+        "FIRST_NAME": "Ángel",
+        "LAST_NAME": "Ortiz",
+        "FULL_NAME": "Ángel Ortiz",
+        "DOB": "2004-07-25",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "RB",
+        "JERSEY_NUMBER": "40",
+        "TEAM": "Real Betis",
+        "WEIGHT": "66",
+        "HEIGHT": "168"
+      },
+      "source_row": "19"
+    },
+    {
+      "PLAYER_ID": "ply459",
+      "before": {
+        "FIRST_NAME": "Abdoul",
+        "LAST_NAME": "Moumouni",
+        "FULL_NAME": "Abdoul Moumouni",
+        "DOB": "2002-08-07 00:00:00",
+        "NATIONALITY": "Niger",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "12",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": "77",
+        "HEIGHT": "185"
+      },
+      "after": {
+        "FIRST_NAME": "Abdoul",
+        "LAST_NAME": "Moumouni Amadou Darankoum",
+        "FULL_NAME": "Abdoul Moumouni Amadou Darankoum",
+        "DOB": "2002-08-07",
+        "NATIONALITY": "Niger",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "Sheriff Tiraspol",
+        "WEIGHT": "72",
+        "HEIGHT": "178"
+      },
+      "source_row": "20"
+    },
+    {
+      "PLAYER_ID": "ply2140",
+      "before": {
+        "FIRST_NAME": "Adam",
+        "LAST_NAME": "Alexandr",
+        "FULL_NAME": "Adam Alexandr",
+        "DOB": "2000-05-03 00:00:00",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Viktoria Plzeň",
+        "WEIGHT": "72",
+        "HEIGHT": "178"
+      },
+      "after": {
+        "FIRST_NAME": "Alexandr",
+        "LAST_NAME": "Adam",
+        "FULL_NAME": "Alexandr Adam",
+        "DOB": "2001-03-22",
+        "NATIONALITY": "Moldova",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "Zimbru Chișinău",
+        "WEIGHT": "71",
+        "HEIGHT": "177"
+      },
+      "source_row": "21"
+    },
+    {
+      "PLAYER_ID": "ply2603",
+      "before": {
+        "FIRST_NAME": "Aleksandr",
+        "LAST_NAME": "Smirnov",
+        "FULL_NAME": "Aleksandr Smirnov",
+        "DOB": "1996-04-12 00:00:00",
+        "NATIONALITY": "Russia",
+        "FOOT": null,
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "12",
+        "TEAM": "FK Rostov",
+        "WEIGHT": "76",
+        "HEIGHT": "178"
+      },
+      "after": {
+        "FIRST_NAME": "Aleksandr",
+        "LAST_NAME": "Vladimirovich Smirnov",
+        "FULL_NAME": "Aleksandr Vladimirovich Smirnov",
+        "DOB": "1996-04-12",
+        "NATIONALITY": "Russia",
+        "FOOT": "R",
+        "POSITION": "RB",
+        "JERSEY_NUMBER": "22",
+        "TEAM": "Kuban Krasnodar",
+        "WEIGHT": "76",
+        "HEIGHT": "182"
+      },
+      "source_row": "22"
+    },
+    {
+      "PLAYER_ID": "ply61",
+      "before": {
+        "FIRST_NAME": "Anton",
+        "LAST_NAME": "Scheutjens",
+        "FULL_NAME": "Anton Scheutjens",
+        "DOB": "1968-05-01 00:00:00",
+        "NATIONALITY": "Netherlands",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "AFC Ajax",
+        "WEIGHT": "81",
+        "HEIGHT": "183"
+      },
+      "after": {
+        "FIRST_NAME": "Anton",
+        "LAST_NAME": "Scheutjens",
+        "FULL_NAME": "Anton Scheutjens",
+        "DOB": "1968-01-13",
+        "NATIONALITY": "Netherlands",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Murabbiy (PSV)",
+        "WEIGHT": "84",
+        "HEIGHT": "188"
+      },
+      "source_row": "23"
+    },
+    {
+      "PLAYER_ID": "ply2615",
+      "before": {
+        "FIRST_NAME": "Artem",
+        "LAST_NAME": "Ntumba",
+        "FULL_NAME": "Artem Ntumba",
+        "DOB": "2003-04-19 00:00:00",
+        "NATIONALITY": "Russia",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "89",
+        "TEAM": "FK Rostov",
+        "WEIGHT": "79",
+        "HEIGHT": "185"
+      },
+      "after": {
+        "FIRST_NAME": "Artem",
+        "LAST_NAME": "Ntumba Muamba",
+        "FULL_NAME": "Artem Ntumba Muamba",
+        "DOB": "2003-04-19",
+        "NATIONALITY": "Russia",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "99",
+        "TEAM": "Rostov",
+        "WEIGHT": "74",
+        "HEIGHT": "180"
+      },
+      "source_row": "24"
+    },
+    {
+      "PLAYER_ID": "ply1984",
+      "before": {
+        "FIRST_NAME": "Carlos",
+        "LAST_NAME": "Roa",
+        "FULL_NAME": "Carlos Roa",
+        "DOB": "1969-08-15 00:00:00",
+        "NATIONALITY": "Argentina",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "AEK Athens",
+        "WEIGHT": "87",
+        "HEIGHT": "192"
+      },
+      "after": {
+        "FIRST_NAME": "Carlos",
+        "LAST_NAME": "Ángel Roa",
+        "FULL_NAME": "Carlos Ángel Roa",
+        "DOB": "1969-08-15",
+        "NATIONALITY": "Argentina",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Murabbiy",
+        "WEIGHT": "88",
+        "HEIGHT": "191"
+      },
+      "source_row": "25"
+    },
+    {
+      "PLAYER_ID": "ply2689",
+      "before": {
+        "FIRST_NAME": "Cauly",
+        "LAST_NAME": "Cauly",
+        "FULL_NAME": "Cauly Cauly",
+        "DOB": "1995-09-15 00:00:00",
+        "NATIONALITY": "Brazil",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "95",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": "68",
+        "HEIGHT": "172"
+      },
+      "after": {
+        "FIRST_NAME": "Cauly",
+        "LAST_NAME": "Oliveira Souza",
+        "FULL_NAME": "Cauly Oliveira Souza",
+        "DOB": "1995-09-15",
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": "CAM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "Bahia",
+        "WEIGHT": "68",
+        "HEIGHT": "172"
+      },
+      "source_row": "26"
+    },
+    {
+      "PLAYER_ID": "ply592",
+      "before": {
+        "FIRST_NAME": "Cláudio",
+        "LAST_NAME": "Taffarel",
+        "FULL_NAME": "Cláudio Taffarel",
+        "DOB": "1966-05-08 00:00:00",
+        "NATIONALITY": "Brazil",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Liverpool FC",
+        "WEIGHT": "80",
+        "HEIGHT": "182"
+      },
+      "after": {
+        "FIRST_NAME": "Cláudio",
+        "LAST_NAME": "André Mergen Taffarel",
+        "FULL_NAME": "Cláudio André Mergen Taffarel",
+        "DOB": "1966-05-08",
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Murabbiy (Liverpool)",
+        "WEIGHT": "80",
+        "HEIGHT": "182"
+      },
+      "source_row": "27"
+    },
+    {
+      "PLAYER_ID": "ply708",
+      "before": {
+        "FIRST_NAME": "Craig",
+        "LAST_NAME": "Mawson",
+        "FULL_NAME": "Craig Mawson",
+        "DOB": "1979-05-16 00:00:00",
+        "NATIONALITY": "England",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Manchester United",
+        "WEIGHT": "84",
+        "HEIGHT": "188"
+      },
+      "after": {
+        "FIRST_NAME": "Craig",
+        "LAST_NAME": "Mawson",
+        "FULL_NAME": "Craig Mawson",
+        "DOB": "1979-08-01",
+        "NATIONALITY": "England",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Murabbiy (Burnley)",
+        "WEIGHT": "82",
+        "HEIGHT": "185"
+      },
+      "source_row": "28"
+    },
+    {
+      "PLAYER_ID": "ply812",
+      "before": {
+        "FIRST_NAME": "Diego",
+        "LAST_NAME": "Piñeiro",
+        "FULL_NAME": "Diego Piñeiro",
+        "DOB": "2004-02-13 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "38",
+        "TEAM": "Real Madrid",
+        "WEIGHT": "69",
+        "HEIGHT": "183"
+      },
+      "after": {
+        "FIRST_NAME": "Diego",
+        "LAST_NAME": "Piñeiro del Álamo",
+        "FULL_NAME": "Diego Piñeiro del Álamo",
+        "DOB": "2004-02-13",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "26",
+        "TEAM": "Real Madrid Castilla",
+        "WEIGHT": "81",
+        "HEIGHT": "192"
+      },
+      "source_row": "29"
+    },
+    {
+      "PLAYER_ID": "ply2019",
+      "before": {
+        "FIRST_NAME": "Dimitrios",
+        "LAST_NAME": "Keramitsis",
+        "FULL_NAME": "Dimitrios Keramitsis",
+        "DOB": "2004-07-01 00:00:00",
+        "NATIONALITY": "Italy",
+        "FOOT": null,
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "60",
+        "TEAM": "AS Roma",
+        "WEIGHT": "78",
+        "HEIGHT": "193"
+      },
+      "after": {
+        "FIRST_NAME": "Dimitrios",
+        "LAST_NAME": "Keramitsis",
+        "FULL_NAME": "Dimitrios Keramitsis",
+        "DOB": "2004-07-01",
+        "NATIONALITY": "Greece",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "34",
+        "TEAM": "Pogoń Szczecin",
+        "WEIGHT": "83",
+        "HEIGHT": "193"
+      },
+      "source_row": "30"
+    },
+    {
+      "PLAYER_ID": "ply1341",
+      "before": {
+        "FIRST_NAME": "Dmitry",
+        "LAST_NAME": "Barinov",
+        "FULL_NAME": "Dmitry Barinov",
+        "DOB": "1996-09-11 00:00:00",
+        "NATIONALITY": "Russia",
+        "FOOT": null,
+        "POSITION": "Midfielder",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "Lokomotiv Moskva",
+        "WEIGHT": "72",
+        "HEIGHT": "179"
+      },
+      "after": {
+        "FIRST_NAME": "Dmitry",
+        "LAST_NAME": "Nikolayevich Barinov",
+        "FULL_NAME": "Dmitry Nikolayevich Barinov",
+        "DOB": "1996-09-11",
+        "NATIONALITY": "Russia",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "Lokomotiv Moskva",
+        "WEIGHT": "76",
+        "HEIGHT": "182"
+      },
+      "source_row": "31"
+    },
+    {
+      "PLAYER_ID": "ply2147",
+      "before": {
+        "FIRST_NAME": "Dominik",
+        "LAST_NAME": "Kříž",
+        "FULL_NAME": "Dominik Kříž",
+        "DOB": "1999-09-25 00:00:00",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Viktoria Plzeň",
+        "WEIGHT": "68",
+        "HEIGHT": "177"
+      },
+      "after": {
+        "FIRST_NAME": "Dominik",
+        "LAST_NAME": "Kříž",
+        "FULL_NAME": "Dominik Kříž",
+        "DOB": "1999-09-25",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "23",
+        "TEAM": "Pardubice",
+        "WEIGHT": "73",
+        "HEIGHT": "179"
+      },
+      "source_row": "32"
+    },
+    {
+      "PLAYER_ID": "ply425",
+      "before": {
+        "FIRST_NAME": "Evanilson",
+        "LAST_NAME": "Evanilson",
+        "FULL_NAME": "Evanilson Evanilson",
+        "DOB": "1999-10-06 00:00:00",
+        "NATIONALITY": "Brazil",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "30",
+        "TEAM": "Porto FC",
+        "WEIGHT": "80",
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Francisco",
+        "LAST_NAME": "Evanilson de Lima Barbosa",
+        "FULL_NAME": "Francisco Evanilson de Lima Barbosa",
+        "DOB": "1999-10-06",
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "AFC Bournemouth",
+        "WEIGHT": "80",
+        "HEIGHT": "183"
+      },
+      "source_row": "33"
+    },
+    {
+      "PLAYER_ID": "ply768",
+      "before": {
+        "FIRST_NAME": "Frederik",
+        "LAST_NAME": "Gößling",
+        "FULL_NAME": "Frederik Gößling",
+        "DOB": "1977-09-22 00:00:00",
+        "NATIONALITY": "Germany",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "RB Leipzig",
+        "WEIGHT": "88",
+        "HEIGHT": "190"
+      },
+      "after": {
+        "FIRST_NAME": "Frederik",
+        "LAST_NAME": "Gößling",
+        "FULL_NAME": "Frederik Gößling",
+        "DOB": "1977-08-22",
+        "NATIONALITY": "Germany",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Murabbiy (RB Leipzig)",
+        "WEIGHT": "85",
+        "HEIGHT": "188"
+      },
+      "source_row": "34"
+    },
+    {
+      "PLAYER_ID": "ply2686",
+      "before": {
+        "FIRST_NAME": "Georgi",
+        "LAST_NAME": "Terziev",
+        "FULL_NAME": "Georgi Terziev",
+        "DOB": "1992-04-18 00:00:00",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": null,
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "5",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": "79",
+        "HEIGHT": "186"
+      },
+      "after": {
+        "FIRST_NAME": "Georgi",
+        "LAST_NAME": "Ilkov Terziev",
+        "FULL_NAME": "Georgi Ilkov Terziev",
+        "DOB": "1992-04-18",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "5",
+        "TEAM": "Ludogorets Razgrad",
+        "WEIGHT": "77",
+        "HEIGHT": "183"
+      },
+      "source_row": "35"
+    },
+    {
+      "PLAYER_ID": "ply892",
+      "before": {
+        "FIRST_NAME": "Georgiy",
+        "LAST_NAME": "Sudakov",
+        "FULL_NAME": "Georgiy Sudakov",
+        "DOB": "2002-09-01 00:00:00",
+        "NATIONALITY": "Ukraine",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "Shakhtar Donetsk",
+        "WEIGHT": "68",
+        "HEIGHT": "177"
+      },
+      "after": {
+        "FIRST_NAME": "Georgiy",
+        "LAST_NAME": "Viktorovych Sudakov",
+        "FULL_NAME": "Georgiy Viktorovych Sudakov",
+        "DOB": "2002-09-01",
+        "NATIONALITY": "Ukraine",
+        "FOOT": "R",
+        "POSITION": "CAM",
+        "JERSEY_NUMBER": "10",
+        "TEAM": "Shakhtar Donetsk",
+        "WEIGHT": "68",
+        "HEIGHT": "177"
+      },
+      "source_row": "36"
+    },
+    {
+      "PLAYER_ID": "ply1221",
+      "before": {
+        "FIRST_NAME": "Gintaras",
+        "LAST_NAME": "Staučė",
+        "FULL_NAME": "Gintaras Staučė",
+        "DOB": "1969-12-24 00:00:00",
+        "NATIONALITY": "Russia",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Ferencvárosi TC",
+        "WEIGHT": "80",
+        "HEIGHT": "187"
+      },
+      "after": {
+        "FIRST_NAME": "Gintaras",
+        "LAST_NAME": "Staučė",
+        "FULL_NAME": "Gintaras Staučė",
+        "DOB": "1969-12-24",
+        "NATIONALITY": "Lithuania",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Murabbiy",
+        "WEIGHT": "86",
+        "HEIGHT": "190"
+      },
+      "source_row": "37"
+    },
+    {
+      "PLAYER_ID": "ply903",
+      "before": {
+        "FIRST_NAME": "Giorgio",
+        "LAST_NAME": "Bianchi",
+        "FULL_NAME": "Giorgio Bianchi",
+        "DOB": "1975-12-08 00:00:00",
+        "NATIONALITY": "Italy",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Shakhtar Donetsk",
+        "WEIGHT": "77",
+        "HEIGHT": "185"
+      },
+      "after": {
+        "FIRST_NAME": "Giorgio",
+        "LAST_NAME": "Bianchi",
+        "FULL_NAME": "Giorgio Bianchi",
+        "DOB": "1974-02-01",
+        "NATIONALITY": "Italy",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Murabbiy",
+        "WEIGHT": "83",
+        "HEIGHT": "186"
+      },
+      "source_row": "38"
+    },
+    {
+      "PLAYER_ID": "ply2232",
+      "before": {
+        "FIRST_NAME": "Giorgos",
+        "LAST_NAME": "Efrem",
+        "FULL_NAME": "Giorgos Efrem",
+        "DOB": "1989-07-05 00:00:00",
+        "NATIONALITY": "Cyprus",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "7",
+        "TEAM": "APOEL Nikosia",
+        "WEIGHT": "65",
+        "HEIGHT": "171"
+      },
+      "after": {
+        "FIRST_NAME": "Georgios",
+        "LAST_NAME": "Efrem",
+        "FULL_NAME": "Georgios Efrem",
+        "DOB": "1989-07-05",
+        "NATIONALITY": "Cyprus",
+        "FOOT": "R",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "68",
+        "HEIGHT": "170"
+      },
+      "source_row": "39"
+    },
+    {
+      "PLAYER_ID": "ply1238",
+      "before": {
+        "FIRST_NAME": "Grigoriy",
+        "LAST_NAME": "Zhilkin",
+        "FULL_NAME": "Grigoriy Zhilkin",
+        "DOB": "2003-06-20 00:00:00",
+        "NATIONALITY": "Russia",
+        "FOOT": null,
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "28",
+        "TEAM": "FK Krasnodar",
+        "WEIGHT": "68",
+        "HEIGHT": "175"
+      },
+      "after": {
+        "FIRST_NAME": "Grigoriy",
+        "LAST_NAME": "Yevgenyevich Zhilkin",
+        "FULL_NAME": "Grigoriy Yevgenyevich Zhilkin",
+        "DOB": "2003-06-20",
+        "NATIONALITY": "Russia",
+        "FOOT": "R",
+        "POSITION": "RB",
+        "JERSEY_NUMBER": "48",
+        "TEAM": "Krasnodar",
+        "WEIGHT": "72",
+        "HEIGHT": "180"
+      },
+      "source_row": "40"
+    },
+    {
+      "PLAYER_ID": "ply1058",
+      "before": {
+        "FIRST_NAME": "Gustavo",
+        "LAST_NAME": "Mantuan",
+        "FULL_NAME": "Gustavo Mantuan",
+        "DOB": "2001-06-20 00:00:00",
+        "NATIONALITY": "Brazil",
+        "FOOT": "Right",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "31",
+        "TEAM": "Zenit St. Petersburg",
+        "WEIGHT": null,
+        "HEIGHT": "174"
+      },
+      "after": {
+        "FIRST_NAME": "Gustavo",
+        "LAST_NAME": "Mantuan",
+        "FULL_NAME": "Gustavo Mantuan",
+        "DOB": "2001-06-20",
+        "NATIONALITY": "Brazil",
+        "FOOT": "R",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "31",
+        "TEAM": "Zenit",
+        "WEIGHT": "71",
+        "HEIGHT": "175"
+      },
+      "source_row": "151"
+    },
+    {
+      "PLAYER_ID": "ply2577",
+      "before": {
+        "FIRST_NAME": "Hákon",
+        "LAST_NAME": "Haraldsson",
+        "FULL_NAME": "Hákon Haraldsson",
+        "DOB": "2003-04-10 00:00:00",
+        "NATIONALITY": "Iceland",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "30",
+        "TEAM": "Lille OSC",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Hákon",
+        "LAST_NAME": "Arnar Haraldsson",
+        "FULL_NAME": "Hákon Arnar Haraldsson",
+        "DOB": "2003-04-10",
+        "NATIONALITY": "Iceland",
+        "FOOT": "R",
+        "POSITION": "CAM",
+        "JERSEY_NUMBER": "7",
+        "TEAM": "Lille",
+        "WEIGHT": "74",
+        "HEIGHT": "180"
+      },
+      "source_row": "152"
+    },
+    {
+      "PLAYER_ID": "ply1589",
+      "before": {
+        "FIRST_NAME": "Ibrahim",
+        "LAST_NAME": "Mustapha",
+        "FULL_NAME": "Ibrahim Mustapha",
+        "DOB": "2000-06-18 00:00:00",
+        "NATIONALITY": "Ghana",
+        "FOOT": "Right",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "18",
+        "TEAM": "Crvena Zvezda",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Ibrahim",
+        "LAST_NAME": "Mustapha",
+        "FULL_NAME": "Ibrahim Mustapha",
+        "DOB": "2000-06-18",
+        "NATIONALITY": "Ghana",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "18",
+        "TEAM": "LASK",
+        "WEIGHT": "76",
+        "HEIGHT": "181"
+      },
+      "source_row": "153"
+    },
+    {
+      "PLAYER_ID": "ply2365",
+      "before": {
+        "FIRST_NAME": "Ishaq",
+        "LAST_NAME": "Rafiu",
+        "FULL_NAME": "Ishaq Rafiu",
+        "DOB": "2000-12-16 00:00:00",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "Left",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "31",
+        "TEAM": "NK Maribor",
+        "WEIGHT": null,
+        "HEIGHT": "178"
+      },
+      "after": {
+        "FIRST_NAME": "Ishaq",
+        "LAST_NAME": "Kayode Rafiu",
+        "FULL_NAME": "Ishaq Kayode Rafiu",
+        "DOB": "2000-12-16",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "L",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "11",
+        "TEAM": "Maribor",
+        "WEIGHT": "69",
+        "HEIGHT": "173"
+      },
+      "source_row": "154"
+    },
+    {
+      "PLAYER_ID": "ply2697",
+      "before": {
+        "FIRST_NAME": "Ivan",
+        "LAST_NAME": "Yordanov",
+        "FULL_NAME": "Ivan Yordanov",
+        "DOB": "2000-11-07 00:00:00",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "82",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": null,
+        "HEIGHT": "170"
+      },
+      "after": {
+        "FIRST_NAME": "Ivan",
+        "LAST_NAME": "Orlinov Yordanov",
+        "FULL_NAME": "Ivan Orlinov Yordanov",
+        "DOB": "2000-11-07",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "82",
+        "TEAM": "Ludogorets Razgrad",
+        "WEIGHT": "73",
+        "HEIGHT": "179"
+      },
+      "source_row": "155"
+    },
+    {
+      "PLAYER_ID": "ply2017",
+      "before": {
+        "FIRST_NAME": "Jan",
+        "LAST_NAME": "Oliveras",
+        "FULL_NAME": "Jan Oliveras",
+        "DOB": "2004-07-07 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": "Left",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "74",
+        "TEAM": "AS Roma",
+        "WEIGHT": null,
+        "HEIGHT": "172"
+      },
+      "after": {
+        "FIRST_NAME": "Jan",
+        "LAST_NAME": "Oliveras Codina",
+        "FULL_NAME": "Jan Oliveras Codina",
+        "DOB": "2004-07-07",
+        "NATIONALITY": "Spain",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": "3",
+        "TEAM": "Dinamo Zagreb",
+        "WEIGHT": "71",
+        "HEIGHT": "178"
+      },
+      "source_row": "156"
+    },
+    {
+      "PLAYER_ID": "ply4374",
+      "before": {
+        "FIRST_NAME": "Joane",
+        "LAST_NAME": "Gadou",
+        "FULL_NAME": "Joane Gadou",
+        "DOB": "2007-01-17 00:00:00",
+        "NATIONALITY": "France",
+        "FOOT": "Right",
+        "POSITION": "DF",
+        "JERSEY_NUMBER": "22",
+        "TEAM": "Borussia Dortmund",
+        "WEIGHT": null,
+        "HEIGHT": "195"
+      },
+      "after": {
+        "FIRST_NAME": "Kouakou",
+        "LAST_NAME": "Joane Gadou",
+        "FULL_NAME": "Kouakou Joane Gadou",
+        "DOB": "2007-01-17",
+        "NATIONALITY": "France",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "23",
+        "TEAM": "Red Bull Salzburg",
+        "WEIGHT": "84",
+        "HEIGHT": "195"
+      },
+      "source_row": "157"
+    },
+    {
+      "PLAYER_ID": "ply1260",
+      "before": {
+        "FIRST_NAME": "Jonathan",
+        "LAST_NAME": "Okoronkwo",
+        "FULL_NAME": "Jonathan Okoronkwo",
+        "DOB": "2003-09-13 00:00:00",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "Right",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "85",
+        "TEAM": "FK Krasnodar",
+        "WEIGHT": null,
+        "HEIGHT": "175"
+      },
+      "after": {
+        "FIRST_NAME": "Jonathan",
+        "LAST_NAME": "Chibuzo Okoronkwo",
+        "FULL_NAME": "Jonathan Chibuzo Okoronkwo",
+        "DOB": "2003-09-13",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Hatayspor",
+        "WEIGHT": "77",
+        "HEIGHT": "183"
+      },
+      "source_row": "158"
+    },
+    {
+      "PLAYER_ID": "ply4108",
+      "before": {
+        "FIRST_NAME": "Joy-Lance",
+        "LAST_NAME": "Mickels",
+        "FULL_NAME": "Joy-Lance Mickels",
+        "DOB": "1994-03-29 00:00:00",
+        "NATIONALITY": "Rwanda",
+        "FOOT": "Right",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "20",
+        "TEAM": "Sabah FK",
+        "WEIGHT": null,
+        "HEIGHT": "183"
+      },
+      "after": {
+        "FIRST_NAME": "Joy-Lance",
+        "LAST_NAME": "Mickels",
+        "FULL_NAME": "Joy-Lance Mickels",
+        "DOB": "1994-03-29",
+        "NATIONALITY": "Germany",
+        "FOOT": "R",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "99",
+        "TEAM": "Sabah",
+        "WEIGHT": "75",
+        "HEIGHT": "179"
+      },
+      "source_row": "159"
+    },
+    {
+      "PLAYER_ID": "ply370",
+      "before": {
+        "FIRST_NAME": "Kaheem",
+        "LAST_NAME": "Parris",
+        "FULL_NAME": "Kaheem Parris",
+        "DOB": "2000-01-06 00:00:00",
+        "NATIONALITY": "Jamaica",
+        "FOOT": "Left",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "11",
+        "TEAM": "Sabah FK",
+        "WEIGHT": null,
+        "HEIGHT": "184"
+      },
+      "after": {
+        "FIRST_NAME": "Kaheem",
+        "LAST_NAME": "Anthony Parris",
+        "FULL_NAME": "Kaheem Anthony Parris",
+        "DOB": "2000-01-06",
+        "NATIONALITY": "Jamaica",
+        "FOOT": "L",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "70",
+        "TEAM": "Sabah",
+        "WEIGHT": "72",
+        "HEIGHT": "177"
+      },
+      "source_row": "160"
+    },
+    {
+      "PLAYER_ID": "ply4285",
+      "before": {
+        "FIRST_NAME": "Kaiki",
+        "LAST_NAME": "Bruno",
+        "FULL_NAME": "Kaiki Bruno",
+        "DOB": "2003-03-08 00:00:00",
+        "NATIONALITY": "Brazil",
+        "FOOT": "Left",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": "16",
+        "TEAM": "Como",
+        "WEIGHT": null,
+        "HEIGHT": "172"
+      },
+      "after": {
+        "FIRST_NAME": "Kaiki",
+        "LAST_NAME": "Bruno da Silva",
+        "FULL_NAME": "Kaiki Bruno da Silva",
+        "DOB": "2003-03-08",
+        "NATIONALITY": "Brazil",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "Cruzeiro",
+        "WEIGHT": "70",
+        "HEIGHT": "175"
+      },
+      "source_row": "161"
+    },
+    {
+      "PLAYER_ID": "ply468",
+      "before": {
+        "FIRST_NAME": "Kay",
+        "LAST_NAME": "Tejan",
+        "FULL_NAME": "Kay Tejan",
+        "DOB": "1997-02-03 00:00:00",
+        "NATIONALITY": "Netherlands",
+        "FOOT": "Left",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Kay",
+        "LAST_NAME": "Tejan",
+        "FULL_NAME": "Kay Tejan",
+        "DOB": "1997-02-03",
+        "NATIONALITY": "Netherlands",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "USL Dunkerque",
+        "WEIGHT": "78",
+        "HEIGHT": "184"
+      },
+      "source_row": "162"
+    },
+    {
+      "PLAYER_ID": "ply2353",
+      "before": {
+        "FIRST_NAME": "Luka",
+        "LAST_NAME": "Božičković",
+        "FULL_NAME": "Luka Božičković",
+        "DOB": "2003-09-02 00:00:00",
+        "NATIONALITY": "Bosnia-Herzegovina",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "21",
+        "TEAM": "NK Maribor",
+        "WEIGHT": null,
+        "HEIGHT": "182"
+      },
+      "after": {
+        "FIRST_NAME": "Luka",
+        "LAST_NAME": "Božičković",
+        "FULL_NAME": "Luka Božičković",
+        "DOB": "2003-08-29",
+        "NATIONALITY": "Bosnia and Herzegovina",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "Nafta 1903",
+        "WEIGHT": "74",
+        "HEIGHT": "181"
+      },
+      "source_row": "163"
+    },
+    {
+      "PLAYER_ID": "ply314",
+      "before": {
+        "FIRST_NAME": "Lynnt",
+        "LAST_NAME": "Audoor",
+        "FULL_NAME": "Lynnt Audoor",
+        "DOB": "2003-10-13 00:00:00",
+        "NATIONALITY": "Belgium",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "89",
+        "TEAM": "Club Brugge KV",
+        "WEIGHT": null,
+        "HEIGHT": "182"
+      },
+      "after": {
+        "FIRST_NAME": "Lynnt",
+        "LAST_NAME": "Audoor",
+        "FULL_NAME": "Lynnt Audoor",
+        "DOB": "2003-10-13",
+        "NATIONALITY": "Belgium",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "Club NXT",
+        "WEIGHT": "75",
+        "HEIGHT": "183"
+      },
+      "source_row": "164"
+    },
+    {
+      "PLAYER_ID": "ply1160",
+      "before": {
+        "FIRST_NAME": "Mark",
+        "LAST_NAME": "Ugboh",
+        "FULL_NAME": "Mark Ugboh",
+        "DOB": "2004-01-03 00:00:00",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "Right",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "30",
+        "TEAM": "Midtjylland FC",
+        "WEIGHT": null,
+        "HEIGHT": "191"
+      },
+      "after": {
+        "FIRST_NAME": "Mark",
+        "LAST_NAME": "Ugboh",
+        "FULL_NAME": "Mark Ugboh",
+        "DOB": "2004-01-24",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "30",
+        "TEAM": "Midtjylland",
+        "WEIGHT": "83",
+        "HEIGHT": "192"
+      },
+      "source_row": "165"
+    },
+    {
+      "PLAYER_ID": "ply2340",
+      "before": {
+        "FIRST_NAME": "Marko",
+        "LAST_NAME": "Zalokar",
+        "FULL_NAME": "Marko Zalokar",
+        "DOB": "1990-06-18 00:00:00",
+        "NATIONALITY": "Slovenia",
+        "FOOT": "Right",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "52",
+        "TEAM": "NK Maribor",
+        "WEIGHT": null,
+        "HEIGHT": "191"
+      },
+      "after": {
+        "FIRST_NAME": "Marko",
+        "LAST_NAME": "Zalokar",
+        "FULL_NAME": "Marko Zalokar",
+        "DOB": "1990-06-18",
+        "NATIONALITY": "Slovenia",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "12",
+        "TEAM": "Maribor",
+        "WEIGHT": "84",
+        "HEIGHT": "188"
+      },
+      "source_row": "166"
+    },
+    {
+      "PLAYER_ID": "ply1597",
+      "before": {
+        "FIRST_NAME": "Maro",
+        "LAST_NAME": "Katinić",
+        "FULL_NAME": "Maro Katinić",
+        "DOB": "2004-04-13 00:00:00",
+        "NATIONALITY": "Croatia",
+        "FOOT": "Right",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Dinamo Zagreb",
+        "WEIGHT": null,
+        "HEIGHT": "186"
+      },
+      "after": {
+        "FIRST_NAME": "Maro",
+        "LAST_NAME": "Katinić",
+        "FULL_NAME": "Maro Katinić",
+        "DOB": "2004-04-13",
+        "NATIONALITY": "Croatia",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "4",
+        "TEAM": "Sharjah",
+        "WEIGHT": "80",
+        "HEIGHT": "188"
+      },
+      "source_row": "167"
+    },
+    {
+      "PLAYER_ID": "ply2325",
+      "before": {
+        "FIRST_NAME": "Mo",
+        "LAST_NAME": "Taabouni",
+        "FULL_NAME": "Mo Taabouni",
+        "DOB": "2002-03-29 00:00:00",
+        "NATIONALITY": "Netherlands",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "25",
+        "TEAM": "Feyenoord",
+        "WEIGHT": null,
+        "HEIGHT": "178"
+      },
+      "after": {
+        "FIRST_NAME": "Mohamed",
+        "LAST_NAME": "Taabouni",
+        "FULL_NAME": "Mohamed Taabouni",
+        "DOB": "2002-03-29",
+        "NATIONALITY": "Netherlands",
+        "FOOT": "R",
+        "POSITION": "CAM",
+        "JERSEY_NUMBER": "10",
+        "TEAM": "Al-Arabi",
+        "WEIGHT": "71",
+        "HEIGHT": "176"
+      },
+      "source_row": "168"
+    },
+    {
+      "PLAYER_ID": "ply457",
+      "before": {
+        "FIRST_NAME": "Moussa",
+        "LAST_NAME": "Kyabou",
+        "FULL_NAME": "Moussa Kyabou",
+        "DOB": "1998-04-18 00:00:00",
+        "NATIONALITY": "Mali",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "18",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Moussa",
+        "LAST_NAME": "Kyabou",
+        "FULL_NAME": "Moussa Kyabou",
+        "DOB": "1998-04-18",
+        "NATIONALITY": "Mali",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "18",
+        "TEAM": "Sheriff Tiraspol",
+        "WEIGHT": "76",
+        "HEIGHT": "182"
+      },
+      "source_row": "169"
+    },
+    {
+      "PLAYER_ID": "ply2394",
+      "before": {
+        "FIRST_NAME": "Musa",
+        "LAST_NAME": "Qurbanlı",
+        "FULL_NAME": "Musa Qurbanlı",
+        "DOB": "2002-04-13 00:00:00",
+        "NATIONALITY": "Azerbaijan",
+        "FOOT": "Right",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "22",
+        "TEAM": "Qarabağ FK",
+        "WEIGHT": null,
+        "HEIGHT": "183"
+      },
+      "after": {
+        "FIRST_NAME": "Musa",
+        "LAST_NAME": "Qurban oğlu Qurbanlı",
+        "FULL_NAME": "Musa Qurban oğlu Qurbanlı",
+        "DOB": "2002-04-13",
+        "NATIONALITY": "Azerbaijan",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Qarabağ",
+        "WEIGHT": "77",
+        "HEIGHT": "185"
+      },
+      "source_row": "170"
+    },
+    {
+      "PLAYER_ID": "ply4265",
+      "before": {
+        "FIRST_NAME": "Niccolò",
+        "LAST_NAME": "Pisilli",
+        "FULL_NAME": "Niccolò Pisilli",
+        "DOB": "2004-09-23 00:00:00",
+        "NATIONALITY": "Italy",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "61",
+        "TEAM": "AS Roma",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Niccolò",
+        "LAST_NAME": "Pisilli",
+        "FULL_NAME": "Niccolò Pisilli",
+        "DOB": "2004-09-23",
+        "NATIONALITY": "Italy",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "61",
+        "TEAM": "AS Roma",
+        "WEIGHT": "72",
+        "HEIGHT": "180"
+      },
+      "source_row": "171"
+    },
+    {
+      "PLAYER_ID": "ply2244",
+      "before": {
+        "FIRST_NAME": "Nicolas",
+        "LAST_NAME": "Koutsakos",
+        "FULL_NAME": "Nicolas Koutsakos",
+        "DOB": "2003-11-14 00:00:00",
+        "NATIONALITY": "Cyprus",
+        "FOOT": "Right",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "89",
+        "TEAM": "APOEL Nikosia",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Nicolas",
+        "LAST_NAME": "Koutsakos",
+        "FULL_NAME": "Nicolas Koutsakos",
+        "DOB": "2003-11-14",
+        "NATIONALITY": "Cyprus",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "23",
+        "TEAM": "APOEL",
+        "WEIGHT": "76",
+        "HEIGHT": "184"
+      },
+      "source_row": "172"
+    },
+    {
+      "PLAYER_ID": "ply4382",
+      "before": {
+        "FIRST_NAME": "Nikola",
+        "LAST_NAME": "Krstović",
+        "FULL_NAME": "Nikola Krstović",
+        "DOB": "2000-04-05 00:00:00",
+        "NATIONALITY": "Montenegro",
+        "FOOT": "Right",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Atalanta",
+        "WEIGHT": null,
+        "HEIGHT": "185"
+      },
+      "after": {
+        "FIRST_NAME": "Nikola",
+        "LAST_NAME": "Krstović",
+        "FULL_NAME": "Nikola Krstović",
+        "DOB": "2000-04-05",
+        "NATIONALITY": "Montenegro",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Lecce",
+        "WEIGHT": "81",
+        "HEIGHT": "185"
+      },
+      "source_row": "173"
+    },
+    {
+      "PLAYER_ID": "ply316",
+      "before": {
+        "FIRST_NAME": "Noah",
+        "LAST_NAME": "Mbamba-Muanda",
+        "FULL_NAME": "Noah Mbamba-Muanda",
+        "DOB": "2005-01-05 00:00:00",
+        "NATIONALITY": "Belgium",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "72",
+        "TEAM": "Club Brugge KV",
+        "WEIGHT": null,
+        "HEIGHT": "184"
+      },
+      "after": {
+        "FIRST_NAME": "Noah",
+        "LAST_NAME": "Mbamba-Muanda",
+        "FULL_NAME": "Noah Mbamba-Muanda",
+        "DOB": "2005-01-05",
+        "NATIONALITY": "Belgium",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "18",
+        "TEAM": "Fortuna Düsseldorf",
+        "WEIGHT": "79",
+        "HEIGHT": "187"
+      },
+      "source_row": "174"
+    },
+    {
+      "PLAYER_ID": "ply435",
+      "before": {
+        "FIRST_NAME": "Razak",
+        "LAST_NAME": "Abalora",
+        "FULL_NAME": "Razak Abalora",
+        "DOB": "1996-09-04 00:00:00",
+        "NATIONALITY": "Ghana",
+        "FOOT": "Right",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "40",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "194"
+      },
+      "after": {
+        "FIRST_NAME": "Razak",
+        "LAST_NAME": "Abalora",
+        "FULL_NAME": "Razak Abalora",
+        "DOB": "1996-09-04",
+        "NATIONALITY": "Ghana",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "16",
+        "TEAM": "Petrocub Hîncești",
+        "WEIGHT": "82",
+        "HEIGHT": "188"
+      },
+      "source_row": "175"
+    },
+    {
+      "PLAYER_ID": "ply458",
+      "before": {
+        "FIRST_NAME": "Regi",
+        "LAST_NAME": "Lushkja",
+        "FULL_NAME": "Regi Lushkja",
+        "DOB": "1996-05-17 00:00:00",
+        "NATIONALITY": "Albania",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "22",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "184"
+      },
+      "after": {
+        "FIRST_NAME": "Regi",
+        "LAST_NAME": "Lushkja",
+        "FULL_NAME": "Regi Lushkja",
+        "DOB": "1996-05-17",
+        "NATIONALITY": "Albania",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "10",
+        "TEAM": "Egnatia",
+        "WEIGHT": "73",
+        "HEIGHT": "179"
+      },
+      "source_row": "176"
+    },
+    {
+      "PLAYER_ID": "ply1304",
+      "before": {
+        "FIRST_NAME": "Romano",
+        "LAST_NAME": "Floriani",
+        "FULL_NAME": "Romano Floriani",
+        "DOB": "2003-01-27 00:00:00",
+        "NATIONALITY": "Italy",
+        "FOOT": "Right",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "44",
+        "TEAM": "Lazio Roma",
+        "WEIGHT": null,
+        "HEIGHT": "188"
+      },
+      "after": {
+        "FIRST_NAME": "Romano",
+        "LAST_NAME": "Benito Floriani Mussolini",
+        "FULL_NAME": "Romano Benito Floriani Mussolini",
+        "DOB": "2003-01-27",
+        "NATIONALITY": "Italy",
+        "FOOT": "R",
+        "POSITION": "RB",
+        "JERSEY_NUMBER": "27",
+        "TEAM": "Juve Stabia",
+        "WEIGHT": "76",
+        "HEIGHT": "188"
+      },
+      "source_row": "177"
+    },
+    {
+      "PLAYER_ID": "ply2575",
+      "before": {
+        "FIRST_NAME": "Roony",
+        "LAST_NAME": "Bardagji",
+        "FULL_NAME": "Roony Bardagji",
+        "DOB": "2005-11-15 00:00:00",
+        "NATIONALITY": "Sweden",
+        "FOOT": "Left",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "40",
+        "TEAM": "København FC",
+        "WEIGHT": null,
+        "HEIGHT": "173"
+      },
+      "after": {
+        "FIRST_NAME": "Roony",
+        "LAST_NAME": "Bardghji",
+        "FULL_NAME": "Roony Bardghji",
+        "DOB": "2005-11-15",
+        "NATIONALITY": "Shvetsiya",
+        "FOOT": "L",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "40",
+        "TEAM": "FC København",
+        "WEIGHT": "69",
+        "HEIGHT": "173"
+      },
+      "source_row": "178"
+    },
+    {
+      "PLAYER_ID": "ply780",
+      "before": {
+        "FIRST_NAME": "Samson",
+        "LAST_NAME": "Baidoo",
+        "FULL_NAME": "Samson Baidoo",
+        "DOB": "2004-03-31 00:00:00",
+        "NATIONALITY": "Austria",
+        "FOOT": "Right",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "RB Salzburg",
+        "WEIGHT": null,
+        "HEIGHT": "187"
+      },
+      "after": {
+        "FIRST_NAME": "Samson",
+        "LAST_NAME": "Baidoo",
+        "FULL_NAME": "Samson Baidoo",
+        "DOB": "2004-03-31",
+        "NATIONALITY": "Austria",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "Red Bull Salzburg",
+        "WEIGHT": "82",
+        "HEIGHT": "190"
+      },
+      "source_row": "179"
+    },
+    {
+      "PLAYER_ID": "ply4282",
+      "before": {
+        "FIRST_NAME": "Samuel",
+        "LAST_NAME": "Adeniran",
+        "FULL_NAME": "Samuel Adeniran",
+        "DOB": "1998-09-30 00:00:00",
+        "NATIONALITY": "United States",
+        "FOOT": "Left",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "7",
+        "TEAM": "LASK",
+        "WEIGHT": null,
+        "HEIGHT": "196"
+      },
+      "after": {
+        "FIRST_NAME": "Samuel",
+        "LAST_NAME": "Oluwaseyi Adeniran",
+        "FULL_NAME": "Samuel Oluwaseyi Adeniran",
+        "DOB": "1998-09-30",
+        "NATIONALITY": "AQSH",
+        "FOOT": "L",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "29",
+        "TEAM": "Philadelphia Union",
+        "WEIGHT": "86",
+        "HEIGHT": "196"
+      },
+      "source_row": "180"
+    },
+    {
+      "PLAYER_ID": "ply4273",
+      "before": {
+        "FIRST_NAME": "Soriba",
+        "LAST_NAME": "Diaoune",
+        "FULL_NAME": "Soriba Diaoune",
+        "DOB": "2007-08-14 00:00:00",
+        "NATIONALITY": "France / Guinea",
+        "FOOT": "Right",
+        "POSITION": "ST/W",
+        "JERSEY_NUMBER": "35",
+        "TEAM": "Lille OSC",
+        "WEIGHT": null,
+        "HEIGHT": "174"
+      },
+      "after": {
+        "FIRST_NAME": "Soriba",
+        "LAST_NAME": "Diaoune",
+        "FULL_NAME": "Soriba Diaoune",
+        "DOB": "2007-08-14",
+        "NATIONALITY": "France",
+        "FOOT": "R",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "11",
+        "TEAM": "Lille U19",
+        "WEIGHT": "68",
+        "HEIGHT": "176"
+      },
+      "source_row": "181"
+    },
+    {
+      "PLAYER_ID": "ply2005",
+      "before": {
+        "FIRST_NAME": "Soungoutou",
+        "LAST_NAME": "Magassa",
+        "FULL_NAME": "Soungoutou Magassa",
+        "DOB": "2003-10-08 00:00:00",
+        "NATIONALITY": "France",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "41",
+        "TEAM": "AS Monaco",
+        "WEIGHT": null,
+        "HEIGHT": "188"
+      },
+      "after": {
+        "FIRST_NAME": "Soungoutou",
+        "LAST_NAME": "Magassa",
+        "FULL_NAME": "Soungoutou Magassa",
+        "DOB": "2003-10-08",
+        "NATIONALITY": "France",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "88",
+        "TEAM": "AS Monaco",
+        "WEIGHT": "78",
+        "HEIGHT": "188"
+      },
+      "source_row": "182"
+    },
+    {
+      "PLAYER_ID": "ply1568",
+      "before": {
+        "FIRST_NAME": "Stefan",
+        "LAST_NAME": "Leković",
+        "FULL_NAME": "Stefan Leković",
+        "DOB": "2004-01-09 00:00:00",
+        "NATIONALITY": "Serbia",
+        "FOOT": "Right",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "44",
+        "TEAM": "Crvena Zvezda",
+        "WEIGHT": null,
+        "HEIGHT": "192"
+      },
+      "after": {
+        "FIRST_NAME": "Stefan",
+        "LAST_NAME": "Leković",
+        "FULL_NAME": "Stefan Leković",
+        "DOB": "2004-01-09",
+        "NATIONALITY": "Serbia",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "44",
+        "TEAM": "Crvena Zvezda",
+        "WEIGHT": "83",
+        "HEIGHT": "192"
+      },
+      "source_row": "183"
+    },
+    {
+      "PLAYER_ID": "ply2680",
+      "before": {
+        "FIRST_NAME": "Tihomir",
+        "LAST_NAME": "Dimitrov",
+        "FULL_NAME": "Tihomir Dimitrov",
+        "DOB": "2000-02-04 00:00:00",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "Right",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "79",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": null,
+        "HEIGHT": "176"
+      },
+      "after": {
+        "FIRST_NAME": "Tihomir",
+        "LAST_NAME": "Dimitrov",
+        "FULL_NAME": "Tihomir Dimitrov",
+        "DOB": "2000-02-04",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "24",
+        "TEAM": "Ludogorets Razgrad",
+        "WEIGHT": "79",
+        "HEIGHT": "186"
+      },
+      "source_row": "184"
+    },
+    {
+      "PLAYER_ID": "ply1668",
+      "before": {
+        "FIRST_NAME": "Tuur",
+        "LAST_NAME": "Rommens",
+        "FULL_NAME": "Tuur Rommens",
+        "DOB": "2003-03-26 00:00:00",
+        "NATIONALITY": "Belgium",
+        "FOOT": "Left",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "25",
+        "TEAM": "KRC Genk",
+        "WEIGHT": null,
+        "HEIGHT": "181"
+      },
+      "after": {
+        "FIRST_NAME": "Tuur",
+        "LAST_NAME": "Rommens",
+        "FULL_NAME": "Tuur Rommens",
+        "DOB": "2003-03-26",
+        "NATIONALITY": "Belgium",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": "25",
+        "TEAM": "Westerlo",
+        "WEIGHT": "73",
+        "HEIGHT": "181"
+      },
+      "source_row": "185"
+    },
+    {
+      "PLAYER_ID": "ply1564",
+      "before": {
+        "FIRST_NAME": "Vuk",
+        "LAST_NAME": "Bogdanović",
+        "FULL_NAME": "Vuk Bogdanović",
+        "DOB": "2002-04-03 00:00:00",
+        "NATIONALITY": "Serbia",
+        "FOOT": "Right",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "16",
+        "TEAM": "Crvena Zvezda",
+        "WEIGHT": null,
+        "HEIGHT": "189"
+      },
+      "after": {
+        "FIRST_NAME": "Vuk",
+        "LAST_NAME": "Bogdanović",
+        "FULL_NAME": "Vuk Bogdanović",
+        "DOB": "2002-04-03",
+        "NATIONALITY": "Serbia",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "4",
+        "TEAM": "Vojvodina",
+        "WEIGHT": "81",
+        "HEIGHT": "190"
+      },
+      "source_row": "186"
+    },
+    {
+      "PLAYER_ID": "ply737",
+      "before": {
+        "FIRST_NAME": "Warren",
+        "LAST_NAME": "Zaire-Emery",
+        "FULL_NAME": "Warren Zaire-Emery",
+        "DOB": "2006-03-08 00:00:00",
+        "NATIONALITY": "France",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "33",
+        "TEAM": "Paris Saint-Germain",
+        "WEIGHT": null,
+        "HEIGHT": "178"
+      },
+      "after": {
+        "FIRST_NAME": "Warren",
+        "LAST_NAME": "Zaïre-Emery",
+        "FULL_NAME": "Warren Zaïre-Emery",
+        "DOB": "2006-03-08",
+        "NATIONALITY": "France",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "33",
+        "TEAM": "Paris Saint-Germain",
+        "WEIGHT": "73",
+        "HEIGHT": "178"
+      },
+      "source_row": "187"
+    },
+    {
+      "PLAYER_ID": "ply1413",
+      "before": {
+        "FIRST_NAME": "Yakine Said",
+        "LAST_NAME": "M'Madi",
+        "FULL_NAME": "Yakine Said M'Madi",
+        "DOB": "2004-03-11 00:00:00",
+        "NATIONALITY": "France",
+        "FOOT": "Right",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "42",
+        "TEAM": "Olympique Marseille",
+        "WEIGHT": null,
+        "HEIGHT": "183"
+      },
+      "after": {
+        "FIRST_NAME": "Yakine",
+        "LAST_NAME": "Said M'Madi",
+        "FULL_NAME": "Yakine Said M'Madi",
+        "DOB": "2004-03-11",
+        "NATIONALITY": "Comoros",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "42",
+        "TEAM": "Olympique Marseille",
+        "WEIGHT": "77",
+        "HEIGHT": "184"
+      },
+      "source_row": "188"
+    },
+    {
+      "PLAYER_ID": "ply4284",
+      "before": {
+        "FIRST_NAME": "Yan",
+        "LAST_NAME": "Diomandé",
+        "FULL_NAME": "Yan Diomandé",
+        "DOB": "2006-01-01 00:00:00",
+        "NATIONALITY": "Ivory Coast",
+        "FOOT": "Right",
+        "POSITION": "ST/W",
+        "JERSEY_NUMBER": "25",
+        "TEAM": "Real Madrid",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Yan",
+        "LAST_NAME": "Diomandé",
+        "FULL_NAME": "Yan Diomandé",
+        "DOB": "2006-11-14",
+        "NATIONALITY": "Ivory Coast",
+        "FOOT": "R",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "17",
+        "TEAM": "Leganés",
+        "WEIGHT": "72",
+        "HEIGHT": "180"
+      },
+      "source_row": "189"
+    },
+    {
+      "PLAYER_ID": "ply1839",
+      "before": {
+        "FIRST_NAME": "Yellu",
+        "LAST_NAME": "Yellu",
+        "FULL_NAME": "Yellu Yellu",
+        "DOB": "2004-05-25 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": "Right",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "35",
+        "TEAM": "Valencia CF",
+        "WEIGHT": null,
+        "HEIGHT": "192"
+      },
+      "after": {
+        "FIRST_NAME": "Jesús",
+        "LAST_NAME": "Santiago Pérez (Yellu)",
+        "FULL_NAME": "Jesús Santiago Pérez (Yellu)",
+        "DOB": "2004-05-25",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "20",
+        "TEAM": "Getafe",
+        "WEIGHT": "78",
+        "HEIGHT": "188"
+      },
+      "source_row": "190"
+    },
+    {
+      "PLAYER_ID": "ply2802",
+      "before": {
+        "FIRST_NAME": "Yuri",
+        "LAST_NAME": "Zhirkov",
+        "FULL_NAME": "Yuri Zhirkov",
+        "DOB": "1948-03-05 00:00:00",
+        "NATIONALITY": "Russia",
+        "FOOT": "Left",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Zenit St. Petersburg",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Yuri",
+        "LAST_NAME": "Valentinovich Zhirkov",
+        "FULL_NAME": "Yuri Valentinovich Zhirkov",
+        "DOB": "1983-08-20",
+        "NATIONALITY": "Russia",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "75",
+        "HEIGHT": "180"
+      },
+      "source_row": "191"
+    },
+    {
+      "PLAYER_ID": "ply1983",
+      "before": {
+        "FIRST_NAME": null,
+        "LAST_NAME": "Zini",
+        "FULL_NAME": "Zini",
+        "DOB": "2002-07-03 00:00:00",
+        "NATIONALITY": "Angola",
+        "FOOT": "Right",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "AEK Athens",
+        "WEIGHT": null,
+        "HEIGHT": "181"
+      },
+      "after": {
+        "FIRST_NAME": "Ambrósio",
+        "LAST_NAME": "António Cabaça Salvador",
+        "FULL_NAME": "Ambrósio António Cabaça Salvador",
+        "DOB": "2002-07-03",
+        "NATIONALITY": "Angola",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Levadiakos",
+        "WEIGHT": "76",
+        "HEIGHT": "181"
+      },
+      "source_row": "192"
+    },
+    {
+      "PLAYER_ID": "ply2578",
+      "before": {
+        "FIRST_NAME": "Ísak",
+        "LAST_NAME": "Jóhannesson",
+        "FULL_NAME": "Ísak Jóhannesson",
+        "DOB": "2003-03-23 00:00:00",
+        "NATIONALITY": "Iceland",
+        "FOOT": "Left",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "København FC",
+        "WEIGHT": null,
+        "HEIGHT": "184"
+      },
+      "after": {
+        "FIRST_NAME": "Ísak",
+        "LAST_NAME": "Bergmann Jóhannesson",
+        "FULL_NAME": "Ísak Bergmann Jóhannesson",
+        "DOB": "2003-03-23",
+        "NATIONALITY": "Iceland",
+        "FOOT": "L",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "Fortuna Düsseldorf",
+        "WEIGHT": "74",
+        "HEIGHT": "181"
+      },
+      "source_row": "193"
+    },
+    {
+      "PLAYER_ID": "ply4255",
+      "before": {
+        "FIRST_NAME": "Aden",
+        "LAST_NAME": "McCarthy",
+        "FULL_NAME": "Aden McCarthy",
+        "DOB": "2003-12-04 00:00:00",
+        "NATIONALITY": "South Africa",
+        "FOOT": null,
+        "POSITION": "DF",
+        "JERSEY_NUMBER": "4",
+        "TEAM": "Sabah FK",
+        "WEIGHT": null,
+        "HEIGHT": "186"
+      },
+      "after": {
+        "FIRST_NAME": "Aden",
+        "LAST_NAME": "McCarthy",
+        "FULL_NAME": "Aden McCarthy",
+        "DOB": "2003-12-24",
+        "NATIONALITY": "South Africa",
+        "FOOT": "L",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "35",
+        "TEAM": "Kaizer Chiefs",
+        "WEIGHT": "76",
+        "HEIGHT": "184"
+      },
+      "source_row": "194"
+    },
+    {
+      "PLAYER_ID": "ply840",
+      "before": {
+        "FIRST_NAME": "Alberto",
+        "LAST_NAME": "Flores",
+        "FULL_NAME": "Alberto Flores",
+        "DOB": "2003-11-10 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "31",
+        "TEAM": "Sevilla FC",
+        "WEIGHT": null,
+        "HEIGHT": "186"
+      },
+      "after": {
+        "FIRST_NAME": "Alberto",
+        "LAST_NAME": "Flores López",
+        "FULL_NAME": "Alberto Flores López",
+        "DOB": "2003-11-10",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "31",
+        "TEAM": "Sevilla",
+        "WEIGHT": "81",
+        "HEIGHT": "189"
+      },
+      "source_row": "195"
+    },
+    {
+      "PLAYER_ID": "ply2681",
+      "before": {
+        "FIRST_NAME": "Aleksandar",
+        "LAST_NAME": "Ganchev",
+        "FULL_NAME": "Aleksandar Ganchev",
+        "DOB": "2001-07-09 00:00:00",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": null,
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "91",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": null,
+        "HEIGHT": "185"
+      },
+      "after": {
+        "FIRST_NAME": "Aleksandar",
+        "LAST_NAME": "Ganchev",
+        "FULL_NAME": "Aleksandar Ganchev",
+        "DOB": "2004-04-19",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "22",
+        "TEAM": "CSKA 1948",
+        "WEIGHT": "73",
+        "HEIGHT": "179"
+      },
+      "source_row": "196"
+    },
+    {
+      "PLAYER_ID": "ply4254",
+      "before": {
+        "FIRST_NAME": "Alysson",
+        "LAST_NAME": null,
+        "FULL_NAME": "Alysson",
+        "DOB": "2006-05-05 00:00:00",
+        "NATIONALITY": "Brazil",
+        "FOOT": null,
+        "POSITION": "W",
+        "JERSEY_NUMBER": "47",
+        "TEAM": "Aston Villa",
+        "WEIGHT": null,
+        "HEIGHT": "182"
+      },
+      "after": {
+        "FIRST_NAME": "Alysson",
+        "LAST_NAME": "Edward Franco da Rocha dos Santos",
+        "FULL_NAME": "Alysson Edward Franco da Rocha dos Santos",
+        "DOB": "2006-05-05",
+        "NATIONALITY": "Brazil",
+        "FOOT": "L",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "47",
+        "TEAM": "Grêmio",
+        "WEIGHT": "71",
+        "HEIGHT": "181"
+      },
+      "source_row": "197"
+    },
+    {
+      "PLAYER_ID": "ply1360",
+      "before": {
+        "FIRST_NAME": "Athanasios-Theologos",
+        "LAST_NAME": "Papadoudis",
+        "FULL_NAME": "Athanasios-Theologos Papadoudis",
+        "DOB": "2003-09-06 00:00:00",
+        "NATIONALITY": "Greece",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "99",
+        "TEAM": "Olympiakos Piraeus",
+        "WEIGHT": null,
+        "HEIGHT": "192"
+      },
+      "after": {
+        "FIRST_NAME": "Athanasios-Theologos",
+        "LAST_NAME": "Papadoudis",
+        "FULL_NAME": "Athanasios-Theologos Papadoudis",
+        "DOB": "2003-09-06",
+        "NATIONALITY": "Greece",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "99",
+        "TEAM": "Pafos",
+        "WEIGHT": "83",
+        "HEIGHT": "190"
+      },
+      "source_row": "198"
+    },
+    {
+      "PLAYER_ID": "ply4252",
+      "before": {
+        "FIRST_NAME": "Carlos",
+        "LAST_NAME": "Espí",
+        "FULL_NAME": "Carlos Espí",
+        "DOB": "2005-07-24 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "19",
+        "TEAM": "Real Madrid",
+        "WEIGHT": null,
+        "HEIGHT": "194"
+      },
+      "after": {
+        "FIRST_NAME": "Carlos",
+        "LAST_NAME": "Espí Escrihuela",
+        "FULL_NAME": "Carlos Espí Escrihuela",
+        "DOB": "2005-07-24",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "19",
+        "TEAM": "Levante",
+        "WEIGHT": "84",
+        "HEIGHT": "194"
+      },
+      "source_row": "199"
+    },
+    {
+      "PLAYER_ID": "ply4250",
+      "before": {
+        "FIRST_NAME": "Cucho",
+        "LAST_NAME": "Hernández",
+        "FULL_NAME": "Cucho Hernández",
+        "DOB": "1999-04-22 00:00:00",
+        "NATIONALITY": "Colombia",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Real Betis",
+        "WEIGHT": null,
+        "HEIGHT": "175"
+      },
+      "after": {
+        "FIRST_NAME": "Juan",
+        "LAST_NAME": "Camilo Hernández Suárez",
+        "FULL_NAME": "Juan Camilo Hernández Suárez",
+        "DOB": "1999-04-20",
+        "NATIONALITY": "Colombia",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Columbus Crew",
+        "WEIGHT": "73",
+        "HEIGHT": "175"
+      },
+      "source_row": "200"
+    },
+    {
+      "PLAYER_ID": "ply4264",
+      "before": {
+        "FIRST_NAME": "Daniele",
+        "LAST_NAME": "Ghilardi",
+        "FULL_NAME": "Daniele Ghilardi",
+        "DOB": "2003-01-06 00:00:00",
+        "NATIONALITY": "Italy",
+        "FOOT": null,
+        "POSITION": "DF",
+        "JERSEY_NUMBER": "87",
+        "TEAM": "AS Roma",
+        "WEIGHT": null,
+        "HEIGHT": "189"
+      },
+      "after": {
+        "FIRST_NAME": "Daniele",
+        "LAST_NAME": "Ghilardi",
+        "FULL_NAME": "Daniele Ghilardi",
+        "DOB": "2003-01-06",
+        "NATIONALITY": "Italy",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "87",
+        "TEAM": "Hellas Verona",
+        "WEIGHT": "80",
+        "HEIGHT": "189"
+      },
+      "source_row": "201"
+    },
+    {
+      "PLAYER_ID": "ply462",
+      "before": {
+        "FIRST_NAME": "Danil",
+        "LAST_NAME": "Ankudinov",
+        "FULL_NAME": "Danil Ankudinov",
+        "DOB": "2003-07-31 00:00:00",
+        "NATIONALITY": "Kazakhstan",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "23",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "188"
+      },
+      "after": {
+        "FIRST_NAME": "Danil",
+        "LAST_NAME": "Anatolyevich Ankudinov",
+        "FULL_NAME": "Danil Anatolyevich Ankudinov",
+        "DOB": "2003-07-31",
+        "NATIONALITY": "Kazakhstan",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "19",
+        "TEAM": "Mensajero",
+        "WEIGHT": "75",
+        "HEIGHT": "183"
+      },
+      "source_row": "202"
+    },
+    {
+      "PLAYER_ID": "ply4370",
+      "before": {
+        "FIRST_NAME": "Dominik",
+        "LAST_NAME": "Takáč",
+        "FULL_NAME": "Dominik Takáč",
+        "DOB": "1999-01-12 00:00:00",
+        "NATIONALITY": "Slovakia",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "71",
+        "TEAM": "Slovan Bratislava",
+        "WEIGHT": null,
+        "HEIGHT": "195"
+      },
+      "after": {
+        "FIRST_NAME": "Dominik",
+        "LAST_NAME": "Takáč",
+        "FULL_NAME": "Dominik Takáč",
+        "DOB": "1999-01-12",
+        "NATIONALITY": "Slovakia",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "71",
+        "TEAM": "Slovan Bratislava",
+        "WEIGHT": "84",
+        "HEIGHT": "193"
+      },
+      "source_row": "203"
+    },
+    {
+      "PLAYER_ID": "ply1159",
+      "before": {
+        "FIRST_NAME": "Elías",
+        "LAST_NAME": "Ólafsson",
+        "FULL_NAME": "Elías Ólafsson",
+        "DOB": "2000-03-11 00:00:00",
+        "NATIONALITY": "Iceland",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "16",
+        "TEAM": "Midtjylland FC",
+        "WEIGHT": null,
+        "HEIGHT": "201"
+      },
+      "after": {
+        "FIRST_NAME": "Elías",
+        "LAST_NAME": "Rafn Ólafsson",
+        "FULL_NAME": "Elías Rafn Ólafsson",
+        "DOB": "2000-03-11",
+        "NATIONALITY": "Iceland",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "16",
+        "TEAM": "Midtjylland",
+        "WEIGHT": "88",
+        "HEIGHT": "200"
+      },
+      "source_row": "204"
+    },
+    {
+      "PLAYER_ID": "ply1740",
+      "before": {
+        "FIRST_NAME": "Erik",
+        "LAST_NAME": "Biegon",
+        "FULL_NAME": "Erik Biegon",
+        "DOB": "2004-04-29 00:00:00",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "44",
+        "TEAM": "Slavia Praha",
+        "WEIGHT": null,
+        "HEIGHT": "179"
+      },
+      "after": {
+        "FIRST_NAME": "Erik",
+        "LAST_NAME": "Biegon",
+        "FULL_NAME": "Erik Biegon",
+        "DOB": "2004-08-11",
+        "NATIONALITY": "Poland",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "4",
+        "TEAM": "Lech Poznań II",
+        "WEIGHT": "79",
+        "HEIGHT": "187"
+      },
+      "source_row": "205"
+    },
+    {
+      "PLAYER_ID": "ply456",
+      "before": {
+        "FIRST_NAME": "Eugeniu",
+        "LAST_NAME": "Gliga",
+        "FULL_NAME": "Eugeniu Gliga",
+        "DOB": "2001-01-30 00:00:00",
+        "NATIONALITY": "Moldova",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "24",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "171"
+      },
+      "after": {
+        "FIRST_NAME": "Eugeniu",
+        "LAST_NAME": "Gliga",
+        "FULL_NAME": "Eugeniu Gliga",
+        "DOB": "2001-05-12",
+        "NATIONALITY": "Moldova",
+        "FOOT": "R",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "11",
+        "TEAM": "Sheriff Tiraspol",
+        "WEIGHT": "70",
+        "HEIGHT": "176"
+      },
+      "source_row": "206"
+    },
+    {
+      "PLAYER_ID": "ply1842",
+      "before": {
+        "FIRST_NAME": "Fran",
+        "LAST_NAME": "Pérez",
+        "FULL_NAME": "Fran Pérez",
+        "DOB": "2002-09-09 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "29",
+        "TEAM": "Valencia CF",
+        "WEIGHT": null,
+        "HEIGHT": "176"
+      },
+      "after": {
+        "FIRST_NAME": "Francisco",
+        "LAST_NAME": "Pérez Martínez",
+        "FULL_NAME": "Francisco Pérez Martínez",
+        "DOB": "2002-09-09",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "23",
+        "TEAM": "Valencia",
+        "WEIGHT": "71",
+        "HEIGHT": "177"
+      },
+      "source_row": "207"
+    },
+    {
+      "PLAYER_ID": "ply2701",
+      "before": {
+        "FIRST_NAME": "Hyusein",
+        "LAST_NAME": "Kelyovluev",
+        "FULL_NAME": "Hyusein Kelyovluev",
+        "DOB": "2000-05-11 00:00:00",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "74",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": null,
+        "HEIGHT": "167"
+      },
+      "after": {
+        "FIRST_NAME": "Hyusein",
+        "LAST_NAME": "Kelyovluev",
+        "FULL_NAME": "Hyusein Kelyovluev",
+        "DOB": "2000-05-11",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": "14",
+        "TEAM": "Ludogorets Razgrad II",
+        "WEIGHT": "72",
+        "HEIGHT": "178"
+      },
+      "source_row": "208"
+    },
+    {
+      "PLAYER_ID": "ply467",
+      "before": {
+        "FIRST_NAME": "Ibrahim",
+        "LAST_NAME": "Rasheed",
+        "FULL_NAME": "Ibrahim Rasheed",
+        "DOB": "1999-05-09 00:00:00",
+        "NATIONALITY": "Nigeria",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "61",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "186"
+      },
+      "after": {
+        "FIRST_NAME": "Ibrahim",
+        "LAST_NAME": "Rasheed",
+        "FULL_NAME": "Ibrahim Rasheed",
+        "DOB": "2003-03-17",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Slavia Prague B",
+        "WEIGHT": "76",
+        "HEIGHT": "182"
+      },
+      "source_row": "209"
+    },
+    {
+      "PLAYER_ID": "ply2648",
+      "before": {
+        "FIRST_NAME": "Igor",
+        "LAST_NAME": "Strzalek",
+        "FULL_NAME": "Igor Strzalek",
+        "DOB": "2004-01-19 00:00:00",
+        "NATIONALITY": "Poland",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "86",
+        "TEAM": "Legia Warszawa",
+        "WEIGHT": null,
+        "HEIGHT": "183"
+      },
+      "after": {
+        "FIRST_NAME": "Igor",
+        "LAST_NAME": "Strzałek",
+        "FULL_NAME": "Igor Strzałek",
+        "DOB": "2004-01-19",
+        "NATIONALITY": "Poland",
+        "FOOT": "R",
+        "POSITION": "CAM",
+        "JERSEY_NUMBER": "86",
+        "TEAM": "Bruk-Bet Termalica",
+        "WEIGHT": "72",
+        "HEIGHT": "180"
+      },
+      "source_row": "210"
+    },
+    {
+      "PLAYER_ID": "ply1384",
+      "before": {
+        "FIRST_NAME": "Ioannis",
+        "LAST_NAME": "Kosti",
+        "FULL_NAME": "Ioannis Kosti",
+        "DOB": "2000-03-17 00:00:00",
+        "NATIONALITY": "Cyprus",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "79",
+        "TEAM": "Olympiakos Piraeus",
+        "WEIGHT": null,
+        "HEIGHT": "170"
+      },
+      "after": {
+        "FIRST_NAME": "Ioannis",
+        "LAST_NAME": "Kosti",
+        "FULL_NAME": "Ioannis Kosti",
+        "DOB": "2000-03-17",
+        "NATIONALITY": "Cyprus",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "16",
+        "TEAM": "Levadiakos",
+        "WEIGHT": "71",
+        "HEIGHT": "177"
+      },
+      "source_row": "211"
+    },
+    {
+      "PLAYER_ID": "ply2553",
+      "before": {
+        "FIRST_NAME": "Iñaki",
+        "LAST_NAME": "Caña",
+        "FULL_NAME": "Iñaki Caña",
+        "DOB": "1975-09-19 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Arsenal FC",
+        "WEIGHT": null,
+        "HEIGHT": "175"
+      },
+      "after": {
+        "FIRST_NAME": "Iñaki",
+        "LAST_NAME": "Caña Pavón",
+        "FULL_NAME": "Iñaki Caña Pavón",
+        "DOB": "1975-09-19",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Murabbiy (Arsenal)",
+        "WEIGHT": "82",
+        "HEIGHT": "184"
+      },
+      "source_row": "212"
+    },
+    {
+      "PLAYER_ID": "ply1717",
+      "before": {
+        "FIRST_NAME": "Jan",
+        "LAST_NAME": "Sirotník",
+        "FULL_NAME": "Jan Sirotník",
+        "DOB": "2002-02-16 00:00:00",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "34",
+        "TEAM": "Slavia Praha",
+        "WEIGHT": null,
+        "HEIGHT": "188"
+      },
+      "after": {
+        "FIRST_NAME": "Jan",
+        "LAST_NAME": "Sirotník",
+        "FULL_NAME": "Jan Sirotník",
+        "DOB": "2002-04-16",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "30",
+        "TEAM": "Slavia Prague",
+        "WEIGHT": "84",
+        "HEIGHT": "191"
+      },
+      "source_row": "213"
+    },
+    {
+      "PLAYER_ID": "ply1185",
+      "before": {
+        "FIRST_NAME": "Juan",
+        "LAST_NAME": "Moreno",
+        "FULL_NAME": "Juan Moreno",
+        "DOB": "2002-09-21 00:00:00",
+        "NATIONALITY": "Denmark",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "23",
+        "TEAM": "Midtjylland FC",
+        "WEIGHT": null,
+        "HEIGHT": "188"
+      },
+      "after": {
+        "FIRST_NAME": "Juan",
+        "LAST_NAME": "Moreno Fernández",
+        "FULL_NAME": "Juan Moreno Fernández",
+        "DOB": "1997-05-11",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "LW",
+        "JERSEY_NUMBER": "7",
+        "TEAM": "Rayo Majadahonda",
+        "WEIGHT": "70",
+        "HEIGHT": "174"
+      },
+      "source_row": "214"
+    },
+    {
+      "PLAYER_ID": "ply2367",
+      "before": {
+        "FIRST_NAME": "Marcos",
+        "LAST_NAME": "Tavares",
+        "FULL_NAME": "Marcos Tavares",
+        "DOB": "2004-06-01 00:00:00",
+        "NATIONALITY": "Slovenia",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "90",
+        "TEAM": "NK Maribor",
+        "WEIGHT": null,
+        "HEIGHT": "184"
+      },
+      "after": {
+        "FIRST_NAME": "Marcos",
+        "LAST_NAME": "Magno Morales Tavares",
+        "FULL_NAME": "Marcos Magno Morales Tavares",
+        "DOB": "1984-03-30",
+        "NATIONALITY": "Brazil",
+        "FOOT": "L",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": null,
+        "TEAM": "Faoliyatini yakunlagan",
+        "WEIGHT": "82",
+        "HEIGHT": "180"
+      },
+      "source_row": "215"
+    },
+    {
+      "PLAYER_ID": "ply1835",
+      "before": {
+        "FIRST_NAME": "Mario",
+        "LAST_NAME": "Domínguez",
+        "FULL_NAME": "Mario Domínguez",
+        "DOB": "2004-02-10 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "46",
+        "TEAM": "Valencia CF",
+        "WEIGHT": null,
+        "HEIGHT": "175"
+      },
+      "after": {
+        "FIRST_NAME": "Mario",
+        "LAST_NAME": "Domínguez Franco",
+        "FULL_NAME": "Mario Domínguez Franco",
+        "DOB": "2004-02-10",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "30",
+        "TEAM": "Valencia Mestalla",
+        "WEIGHT": "75",
+        "HEIGHT": "181"
+      },
+      "source_row": "216"
+    },
+    {
+      "PLAYER_ID": "ply4410",
+      "before": {
+        "FIRST_NAME": "Mubarak",
+        "LAST_NAME": "Suleiman",
+        "FULL_NAME": "Mubarak Suleiman",
+        "DOB": "2007-04-13 00:00:00",
+        "NATIONALITY": "Nigeria",
+        "FOOT": null,
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "Slavia Praha",
+        "WEIGHT": null,
+        "HEIGHT": "175"
+      },
+      "after": {
+        "FIRST_NAME": "Mubarak",
+        "LAST_NAME": "Suleiman",
+        "FULL_NAME": "Mubarak Suleiman",
+        "DOB": "2006-02-15",
+        "NATIONALITY": "Nigeria",
+        "FOOT": "R",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "17",
+        "TEAM": "Right2Win",
+        "WEIGHT": "69",
+        "HEIGHT": "175"
+      },
+      "source_row": "217"
+    },
+    {
+      "PLAYER_ID": "ply461",
+      "before": {
+        "FIRST_NAME": "Mudasiru",
+        "LAST_NAME": "Salifu",
+        "FULL_NAME": "Mudasiru Salifu",
+        "DOB": "1997-04-01 00:00:00",
+        "NATIONALITY": "Ghana",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "17",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "177"
+      },
+      "after": {
+        "FIRST_NAME": "Mudasiru",
+        "LAST_NAME": "Salifu",
+        "FULL_NAME": "Mudasiru Salifu",
+        "DOB": "1997-04-01",
+        "NATIONALITY": "Ghana",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "Birkirkara",
+        "WEIGHT": "74",
+        "HEIGHT": "178"
+      },
+      "source_row": "218"
+    },
+    {
+      "PLAYER_ID": "ply4268",
+      "before": {
+        "FIRST_NAME": "Nathan",
+        "LAST_NAME": "Saliba",
+        "FULL_NAME": "Nathan Saliba",
+        "DOB": "2004-02-07 00:00:00",
+        "NATIONALITY": "Canada",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "24",
+        "TEAM": "Villarreal CF",
+        "WEIGHT": null,
+        "HEIGHT": "174"
+      },
+      "after": {
+        "FIRST_NAME": "Nathan-Dylan",
+        "LAST_NAME": "Saliba",
+        "FULL_NAME": "Nathan-Dylan Saliba",
+        "DOB": "2004-02-07",
+        "NATIONALITY": "Canada",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "19",
+        "TEAM": "CF Montréal",
+        "WEIGHT": "75",
+        "HEIGHT": "181"
+      },
+      "source_row": "219"
+    },
+    {
+      "PLAYER_ID": "ply469",
+      "before": {
+        "FIRST_NAME": "Nikolaos",
+        "LAST_NAME": "Botis",
+        "FULL_NAME": "Nikolaos Botis",
+        "DOB": "2004-03-31 00:00:00",
+        "NATIONALITY": "Greece",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "40",
+        "TEAM": "Inter",
+        "WEIGHT": null,
+        "HEIGHT": "191"
+      },
+      "after": {
+        "FIRST_NAME": "Nikolaos",
+        "LAST_NAME": "Botis",
+        "FULL_NAME": "Nikolaos Botis",
+        "DOB": "2004-03-31",
+        "NATIONALITY": "Greece",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "31",
+        "TEAM": "Olympiacos",
+        "WEIGHT": "86",
+        "HEIGHT": "196"
+      },
+      "source_row": "220"
+    },
+    {
+      "PLAYER_ID": "ply4263",
+      "before": {
+        "FIRST_NAME": "Odin",
+        "LAST_NAME": "Bjørtuft",
+        "FULL_NAME": "Odin Bjørtuft",
+        "DOB": "1998-12-19 00:00:00",
+        "NATIONALITY": "Norway",
+        "FOOT": null,
+        "POSITION": "DF",
+        "JERSEY_NUMBER": "4",
+        "TEAM": "Bodø/Glimt",
+        "WEIGHT": null,
+        "HEIGHT": "185"
+      },
+      "after": {
+        "FIRST_NAME": "Odin",
+        "LAST_NAME": "Luraas Bjørtuft",
+        "FULL_NAME": "Odin Luraas Bjørtuft",
+        "DOB": "1998-12-19",
+        "NATIONALITY": "Norway",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "4",
+        "TEAM": "Bodø/Glimt",
+        "WEIGHT": "82",
+        "HEIGHT": "189"
+      },
+      "source_row": "221"
+    },
+    {
+      "PLAYER_ID": "ply4406",
+      "before": {
+        "FIRST_NAME": "Oskar",
+        "LAST_NAME": "Kubiak",
+        "FULL_NAME": "Oskar Kubiak",
+        "DOB": "2006-09-25 00:00:00",
+        "NATIONALITY": "Poland",
+        "FOOT": null,
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "Slavia Praha",
+        "WEIGHT": null,
+        "HEIGHT": "173"
+      },
+      "after": {
+        "FIRST_NAME": "Oskar",
+        "LAST_NAME": "Kubiak",
+        "FULL_NAME": "Oskar Kubiak",
+        "DOB": "2006-09-12",
+        "NATIONALITY": "Poland",
+        "FOOT": "L",
+        "POSITION": "LB",
+        "JERSEY_NUMBER": "21",
+        "TEAM": "Warta Poznań",
+        "WEIGHT": "71",
+        "HEIGHT": "178"
+      },
+      "source_row": "222"
+    },
+    {
+      "PLAYER_ID": "ply2691",
+      "before": {
+        "FIRST_NAME": "Petar",
+        "LAST_NAME": "Georgiev",
+        "FULL_NAME": "Petar Georgiev",
+        "DOB": "2002-05-10 00:00:00",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "75",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": null,
+        "HEIGHT": "170"
+      },
+      "after": {
+        "FIRST_NAME": "Petar",
+        "LAST_NAME": "Georgiev",
+        "FULL_NAME": "Petar Georgiev",
+        "DOB": "2002-05-10",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "19",
+        "TEAM": "Slavia Sofia",
+        "WEIGHT": "76",
+        "HEIGHT": "182"
+      },
+      "source_row": "223"
+    },
+    {
+      "PLAYER_ID": "ply2390",
+      "before": {
+        "FIRST_NAME": "Qara",
+        "LAST_NAME": "Qarayev",
+        "FULL_NAME": "Qara Qarayev",
+        "DOB": "1992-10-12 00:00:00",
+        "NATIONALITY": "Azerbaijan",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "2",
+        "TEAM": "Qarabağ FK",
+        "WEIGHT": null,
+        "HEIGHT": "177"
+      },
+      "after": {
+        "FIRST_NAME": "Qara",
+        "LAST_NAME": "Elxan oğlu Qarayev",
+        "FULL_NAME": "Qara Elxan oğlu Qarayev",
+        "DOB": "1992-10-12",
+        "NATIONALITY": "Azerbaijan",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "2",
+        "TEAM": "Araz-Naxçıvan",
+        "WEIGHT": "71",
+        "HEIGHT": "175"
+      },
+      "source_row": "224"
+    },
+    {
+      "PLAYER_ID": "ply437",
+      "before": {
+        "FIRST_NAME": "Roman",
+        "LAST_NAME": "Dumenco",
+        "FULL_NAME": "Roman Dumenco",
+        "DOB": "2004-07-30 00:00:00",
+        "NATIONALITY": "Moldova",
+        "FOOT": null,
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "25",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "185"
+      },
+      "after": {
+        "FIRST_NAME": "Roman",
+        "LAST_NAME": "Dumenco",
+        "FULL_NAME": "Roman Dumenco",
+        "DOB": "2004-07-30",
+        "NATIONALITY": "Moldova",
+        "FOOT": "R",
+        "POSITION": "GK",
+        "JERSEY_NUMBER": "1",
+        "TEAM": "Sheriff Tiraspol",
+        "WEIGHT": "81",
+        "HEIGHT": "188"
+      },
+      "source_row": "225"
+    },
+    {
+      "PLAYER_ID": "ply4248",
+      "before": {
+        "FIRST_NAME": "Samu",
+        "LAST_NAME": "Aghehowa",
+        "FULL_NAME": "Samu Aghehowa",
+        "DOB": "2004-05-05 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "Porto FC",
+        "WEIGHT": null,
+        "HEIGHT": "193"
+      },
+      "after": {
+        "FIRST_NAME": "Samuel",
+        "LAST_NAME": "Omorodion Aghehowa",
+        "FULL_NAME": "Samuel Omorodion Aghehowa",
+        "DOB": "2004-05-05",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "9",
+        "TEAM": "FC Porto",
+        "WEIGHT": "85",
+        "HEIGHT": "193"
+      },
+      "source_row": "226"
+    },
+    {
+      "PLAYER_ID": "ply440",
+      "before": {
+        "FIRST_NAME": "Serafim",
+        "LAST_NAME": "Cojocari",
+        "FULL_NAME": "Serafim Cojocari",
+        "DOB": "2001-01-07 00:00:00",
+        "NATIONALITY": "Moldova",
+        "FOOT": null,
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "19",
+        "TEAM": "Sheriff FC",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Serafim",
+        "LAST_NAME": "Cojocari",
+        "FULL_NAME": "Serafim Cojocari",
+        "DOB": "2001-01-07",
+        "NATIONALITY": "Moldova",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "Zimbru Chișinău",
+        "WEIGHT": "74",
+        "HEIGHT": "180"
+      },
+      "source_row": "227"
+    },
+    {
+      "PLAYER_ID": "ply949",
+      "before": {
+        "FIRST_NAME": "Sotirios",
+        "LAST_NAME": "Alexandropoulos",
+        "FULL_NAME": "Sotirios Alexandropoulos",
+        "DOB": "2001-11-26 00:00:00",
+        "NATIONALITY": "Greece",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "Sporting CP",
+        "WEIGHT": null,
+        "HEIGHT": "179"
+      },
+      "after": {
+        "FIRST_NAME": "Sotirios-Polykarpos",
+        "LAST_NAME": "Alexandropoulos",
+        "FULL_NAME": "Sotirios-Polykarpos Alexandropoulos",
+        "DOB": "2001-11-26",
+        "NATIONALITY": "Greece",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "8",
+        "TEAM": "Standard Liège",
+        "WEIGHT": "77",
+        "HEIGHT": "186"
+      },
+      "source_row": "228"
+    },
+    {
+      "PLAYER_ID": "ply565",
+      "before": {
+        "FIRST_NAME": "Stefan",
+        "LAST_NAME": "Bajčetić",
+        "FULL_NAME": "Stefan Bajčetić",
+        "DOB": "2004-10-22 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "43",
+        "TEAM": "Liverpool FC",
+        "WEIGHT": null,
+        "HEIGHT": "185"
+      },
+      "after": {
+        "FIRST_NAME": "Stefan",
+        "LAST_NAME": "Bajčetić Maquieira",
+        "FULL_NAME": "Stefan Bajčetić Maquieira",
+        "DOB": "2004-10-22",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "19",
+        "TEAM": "Red Bull Salzburg",
+        "WEIGHT": "75",
+        "HEIGHT": "185"
+      },
+      "source_row": "229"
+    },
+    {
+      "PLAYER_ID": "ply4418",
+      "before": {
+        "FIRST_NAME": "Steve",
+        "LAST_NAME": "Solvet",
+        "FULL_NAME": "Steve Solvet",
+        "DOB": "1996-03-20 00:00:00",
+        "NATIONALITY": "France",
+        "FOOT": null,
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "Sabah FK",
+        "WEIGHT": null,
+        "HEIGHT": "191"
+      },
+      "after": {
+        "FIRST_NAME": "Steve",
+        "LAST_NAME": "Solvet",
+        "FULL_NAME": "Steve Solvet",
+        "DOB": "1996-03-20",
+        "NATIONALITY": "Guadeloupe",
+        "FOOT": "R",
+        "POSITION": "CB",
+        "JERSEY_NUMBER": "5",
+        "TEAM": "Martigues",
+        "WEIGHT": "82",
+        "HEIGHT": "189"
+      },
+      "source_row": "230"
+    },
+    {
+      "PLAYER_ID": "ply4417",
+      "before": {
+        "FIRST_NAME": "Veljko",
+        "LAST_NAME": "Simić",
+        "FULL_NAME": "Veljko Simić",
+        "DOB": "1995-02-17 00:00:00",
+        "NATIONALITY": "Serbia",
+        "FOOT": null,
+        "POSITION": null,
+        "JERSEY_NUMBER": null,
+        "TEAM": "Sabah FK",
+        "WEIGHT": null,
+        "HEIGHT": "180"
+      },
+      "after": {
+        "FIRST_NAME": "Veljko",
+        "LAST_NAME": "Simić",
+        "FULL_NAME": "Veljko Simić",
+        "DOB": "1995-02-17",
+        "NATIONALITY": "Serbia",
+        "FOOT": "R",
+        "POSITION": "CAM",
+        "JERSEY_NUMBER": "21",
+        "TEAM": "Omonia Nicosia",
+        "WEIGHT": "73",
+        "HEIGHT": "180"
+      },
+      "source_row": "231"
+    },
+    {
+      "PLAYER_ID": "ply2702",
+      "before": {
+        "FIRST_NAME": "Vladislav",
+        "LAST_NAME": "Naydenov",
+        "FULL_NAME": "Vladislav Naydenov",
+        "DOB": "2001-11-29 00:00:00",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": null,
+        "POSITION": "ST",
+        "JERSEY_NUMBER": "38",
+        "TEAM": "PFC Ludogorets Razgrad",
+        "WEIGHT": null,
+        "HEIGHT": "167"
+      },
+      "after": {
+        "FIRST_NAME": "Vladislav",
+        "LAST_NAME": "Naydenov",
+        "FULL_NAME": "Vladislav Naydenov",
+        "DOB": "2001-11-29",
+        "NATIONALITY": "Bulgaria",
+        "FOOT": "R",
+        "POSITION": "RW",
+        "JERSEY_NUMBER": "77",
+        "TEAM": "Ludogorets Razgrad",
+        "WEIGHT": "71",
+        "HEIGHT": "177"
+      },
+      "source_row": "232"
+    },
+    {
+      "PLAYER_ID": "ply4260",
+      "before": {
+        "FIRST_NAME": "Xavi",
+        "LAST_NAME": "Espart",
+        "FULL_NAME": "Xavi Espart",
+        "DOB": "2007-05-21 00:00:00",
+        "NATIONALITY": "Spain",
+        "FOOT": null,
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "12",
+        "TEAM": "Barcelona FC",
+        "WEIGHT": null,
+        "HEIGHT": "175"
+      },
+      "after": {
+        "FIRST_NAME": "Xavi",
+        "LAST_NAME": "Espart",
+        "FULL_NAME": "Xavi Espart",
+        "DOB": "2007-05-21",
+        "NATIONALITY": "Spain",
+        "FOOT": "R",
+        "POSITION": "CDM",
+        "JERSEY_NUMBER": "6",
+        "TEAM": "Barcelona Juvenil A",
+        "WEIGHT": "69",
+        "HEIGHT": "176"
+      },
+      "source_row": "233"
+    },
+    {
+      "PLAYER_ID": "ply1739",
+      "before": {
+        "FIRST_NAME": "Štěpán",
+        "LAST_NAME": "Beran",
+        "FULL_NAME": "Štěpán Beran",
+        "DOB": "2004-03-10 00:00:00",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": null,
+        "POSITION": "AM",
+        "JERSEY_NUMBER": "53",
+        "TEAM": "Slavia Praha",
+        "WEIGHT": null,
+        "HEIGHT": "176"
+      },
+      "after": {
+        "FIRST_NAME": "Štěpán",
+        "LAST_NAME": "Beran",
+        "FULL_NAME": "Štěpán Beran",
+        "DOB": "2004-03-10",
+        "NATIONALITY": "Czech Republic",
+        "FOOT": "R",
+        "POSITION": "CM",
+        "JERSEY_NUMBER": "26",
+        "TEAM": "Slavia Prague B",
+        "WEIGHT": "72",
+        "HEIGHT": "179"
+      },
+      "source_row": "234"
+    }
+  ]
+}

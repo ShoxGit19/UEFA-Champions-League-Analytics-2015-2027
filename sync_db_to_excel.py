@@ -49,6 +49,7 @@ def sync_sheet(sheet, columns: list[str], rows: list[tuple[object, ...]], key_co
         raise ValueError(f"{sheet.title} is missing database columns: {missing_columns}")
 
     key_index = columns.index(key_column)
+    database_keys = {key(row[key_index]) for row in rows}
     existing: dict[str, int] = {}
     for row_number in range(2, sheet.max_row + 1):
         row_key = key(sheet.cell(row_number, headers[key_column]).value)
@@ -75,7 +76,23 @@ def sync_sheet(sheet, columns: list[str], rows: list[tuple[object, ...]], key_co
         for index, column in enumerate(columns):
             sheet.cell(row_number, headers[column]).value = row[index]
 
-    return {"database_rows": len(rows), "updated": updated, "inserted": inserted, "excel_rows_after": len(existing)}
+    # Keep the workbook an exact mirror of the database: remove stale rows
+    # that are no longer present in the source table (for example, merged
+    # duplicate players).
+    deleted = 0
+    for row_number in range(sheet.max_row, 1, -1):
+        row_key = key(sheet.cell(row_number, headers[key_column]).value)
+        if row_key and row_key not in database_keys:
+            sheet.delete_rows(row_number, 1)
+            deleted += 1
+
+    return {
+        "database_rows": len(rows),
+        "updated": updated,
+        "inserted": inserted,
+        "deleted": deleted,
+        "excel_rows_after": len(database_keys),
+    }
 
 
 def run() -> dict[str, object]:
