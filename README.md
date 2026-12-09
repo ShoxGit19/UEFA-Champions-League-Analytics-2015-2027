@@ -59,6 +59,35 @@ Apply changes transactionally only after reviewing the report:
 
 Rows are matched by `MATCH_ID`, `GOAL_ID`, `MANAGER_ID` and `PLAYER_ID`. New rows are inserted, changed rows are updated, and rows removed from Excel are deleted from the corresponding public table. Duplicate or blank IDs abort the run before any commit. Railway uses `--apply`; a failed sync rolls back and prevents the prediction run.
 
+### Standard goal descriptions
+
+`public.goals.GOAL_DESC` uses these categories: `Penalty`, `Right Foot`,
+`Header`, `Left Foot`, `Own Goal`, `Free Kick`, `Bicycle Kick`, `Back Heel`,
+and `Volley`. `Other`, `Unknown`, and `Outside Foot` are migrated into the
+two foot categories in the cleanup script. An assist or an earlier saved shot
+does not determine the method of the final goal; an unclassified new
+description uses the stable `Right Foot` fallback.
+
+Excel synchronization applies the same rules through `goal_descriptions.py`;
+the original workbook descriptions stay available as source material.
+
+Preview existing database values:
+
+```powershell
+.\.venv\Scripts\python.exe -B normalize_goal_descriptions.py --show-mapping
+```
+
+Apply only description changes:
+
+```powershell
+.\.venv\Scripts\python.exe -B normalize_goal_descriptions.py --apply
+```
+
+Apply writes the previous and new values by `GOAL_ID` to
+`reports/goals_desc_backup_<UTC timestamp>.json` before updating. The transaction
+verifies all rows and other columns before commit. Rerunning after cleanup
+reports zero updates.
+
 ### Power BI connection
 
 Use the Neon PostgreSQL connector in Power BI and select **Import** storage mode. Import the base public tables `matches`, `goals`, `players` and `managers`. After publishing the PBIX to Power BI Service, configure PostgreSQL credentials and Scheduled Refresh (for example, every 30 minutes). Refresh queries Neon; report visuals then read the imported semantic model instead of querying Neon on every interaction.

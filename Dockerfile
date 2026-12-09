@@ -9,7 +9,7 @@ WORKDIR /app
 COPY requirements.txt ./requirements.txt
 RUN python -m pip install --upgrade pip && pip install -r requirements.txt
 
-COPY sync_excel_to_db.py ./sync_excel_to_db.py
+COPY sync_excel_to_db.py goal_descriptions.py ./
 COPY UEFA*.xlsx ./
 
 CMD ["python", "sync_excel_to_db.py", "--apply"]

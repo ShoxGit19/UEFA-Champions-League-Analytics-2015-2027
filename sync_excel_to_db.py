@@ -18,6 +18,8 @@ import pandas as pd
 import psycopg
 from psycopg import sql
 
+from goal_descriptions import normalize_goal_description
+
 ROOT = Path(__file__).resolve().parent
 WORKBOOK = ROOT / "UEFA Champions League 2015-2027.xlsx"
 TABLES = (
@@ -69,6 +71,8 @@ def key_value(value: Any) -> str:
 
 def normalize_column_value(column: str, value: Any) -> Any:
     value = clean(value)
+    if column.upper() == "GOAL_DESC":
+        return normalize_goal_description(value)
     if value is not None and column.upper() in TEXT_ID_COLUMNS:
         return str(value).strip()
     return value

@@ -17,3 +17,6 @@ _inspect_db.py
 _migrate_excel_to_postgres.py
 _update_predictions.py
 _verify_migration.py
+reports/goals_desc_backup_*.json
+reports/goals_deprecated_backup_*.json
+excel_nusxalar/*before_db_sync*
