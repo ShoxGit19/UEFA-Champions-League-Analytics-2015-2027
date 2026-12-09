@@ -1,0 +1,486 @@
+{
+  "rows": [
+    {
+      "PLAYER_ID": "ply95",
+      "FULL_NAME": "Fran González",
+      "values": {
+        "WEIGHT": 81
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply244",
+      "FULL_NAME": "Leandro Zbinden",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply318",
+      "FULL_NAME": "Raphael Onyedika",
+      "values": {
+        "WEIGHT": 78
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply340",
+      "FULL_NAME": "Ruslan Neshcheret",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply443",
+      "FULL_NAME": "Heron",
+      "values": {
+        "WEIGHT": 73
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply783",
+      "FULL_NAME": "Bryan Okoh",
+      "values": {
+        "FOOT": "L"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply793",
+      "FULL_NAME": "Mamady Diambou",
+      "values": {
+        "WEIGHT": 60
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply970",
+      "FULL_NAME": "Philipp Schulze",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply973",
+      "FULL_NAME": "Kilian Fischer",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply986",
+      "FULL_NAME": "Patrick Wimmer",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply1143",
+      "FULL_NAME": "Rocco Reitz",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply1541",
+      "FULL_NAME": "Ayman Azhil",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply1569",
+      "FULL_NAME": "Nemanja Milunović",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply1585",
+      "FULL_NAME": "Osman Bukari",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply1776",
+      "FULL_NAME": "Giacomo Raspadori",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply1911",
+      "FULL_NAME": "Nahuel Noll",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2066",
+      "FULL_NAME": "Vladislav Yakovlev",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2112",
+      "FULL_NAME": "Fredrik Oppegård",
+      "values": {
+        "WEIGHT": 71
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2127",
+      "FULL_NAME": "Yorbe Vertessen",
+      "values": {
+        "WEIGHT": 68
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2218",
+      "FULL_NAME": "Apostolos Tsilingiris",
+      "values": {
+        "FOOT": "R",
+        "WEIGHT": 83
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2226",
+      "FULL_NAME": "Christos Wheeler",
+      "values": {
+        "WEIGHT": 67
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2239",
+      "FULL_NAME": "Giannis Satsias",
+      "values": {
+        "WEIGHT": 70
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2246",
+      "FULL_NAME": "Anton Maglica",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2273",
+      "FULL_NAME": "Liel Abada",
+      "values": {
+        "WEIGHT": 62
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2297",
+      "FULL_NAME": "Zeki Amdouni",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2401",
+      "FULL_NAME": "Zeno Debast",
+      "values": {
+        "WEIGHT": 83
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2408",
+      "FULL_NAME": "Ishaq Abdulrazak",
+      "values": {
+        "FOOT": "R",
+        "WEIGHT": 70
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2422",
+      "FULL_NAME": "Nilson Angulo",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2475",
+      "FULL_NAME": "Pedro Henrique",
+      "values": {
+        "FOOT": "L",
+        "TEAM": "Demir Grup Sivasspor"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2480",
+      "FULL_NAME": "Iniesta",
+      "values": {
+        "FOOT": "R",
+        "TEAM": "Vissel Kobe"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply4381",
+      "FULL_NAME": "Illia Zabarnyi",
+      "values": {
+        "WEIGHT": 81,
+        "HEIGHT": 186,
+        "DOB": "2002-09-01"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2621",
+      "FULL_NAME": "Cezary Miszta",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2627",
+      "FULL_NAME": "Maik Nawrocki",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2643",
+      "FULL_NAME": "Ernest Muçi",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2644",
+      "FULL_NAME": "Róbert Pich",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2646",
+      "FULL_NAME": "Kacper Skibicki",
+      "values": {
+        "FOOT": "R"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2744",
+      "FULL_NAME": "Thibault Moulin",
+      "values": {
+        "TEAM": "FC Academica Clinceni"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2747",
+      "FULL_NAME": "Michał Kucharczyk",
+      "values": {
+        "TEAM": "Pogoń Szczecin"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2754",
+      "FULL_NAME": "Zanka",
+      "values": {
+        "TEAM": "Brentford"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2915",
+      "FULL_NAME": "Adil Rami",
+      "values": {
+        "TEAM": "ESTAC Troyes"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2940",
+      "FULL_NAME": "Armin Hodžić",
+      "values": {
+        "TEAM": "AD Alcorcón"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2979",
+      "FULL_NAME": "Faride Alidou",
+      "values": {
+        "TEAM": "Hamburger SV"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply2981",
+      "FULL_NAME": "Ansgar Knauff",
+      "values": {
+        "TEAM": "Borussia Dortmund"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply3009",
+      "FULL_NAME": "Serdar Saatçı",
+      "values": {
+        "TEAM": "Beşiktaş JK"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply4380",
+      "FULL_NAME": "Nathan Ngoy",
+      "values": {
+        "WEIGHT": 75,
+        "HEIGHT": 185
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply4257",
+      "FULL_NAME": "Oğuz Aydın",
+      "values": {
+        "FOOT": "R",
+        "WEIGHT": 76,
+        "HEIGHT": 183,
+        "NATIONALITY": "Turkey"
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply4375",
+      "FULL_NAME": "Oussama Targhalline",
+      "values": {
+        "WEIGHT": 71,
+        "HEIGHT": 183
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply308",
+      "FULL_NAME": "Bjorn Meijer",
+      "values": {
+        "WEIGHT": 74
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply1790",
+      "FULL_NAME": "Maksim Paskotši",
+      "values": {
+        "WEIGHT": 76
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply4267",
+      "FULL_NAME": "Sergi Cardona",
+      "values": {
+        "FOOT": "L",
+        "WEIGHT": 76,
+        "HEIGHT": 186
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply4289",
+      "FULL_NAME": "Henrik Heggheim",
+      "values": {
+        "WEIGHT": 75,
+        "HEIGHT": 185
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    },
+    {
+      "PLAYER_ID": "ply4290",
+      "FULL_NAME": "Berke Özer",
+      "values": {
+        "WEIGHT": 73
+      },
+      "source": "FIFA22",
+      "source_url": "https://github.com/ryonce/FIFA-Dataset/raw/refs/heads/main/players_22.csv"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "PLAYER_ID": "ply2737",
+      "FULL_NAME": "Bryan Ruiz",
+      "old": null,
+      "new": "Costa Rica national football team",
+      "source_url": "https://en.wikipedia.org/wiki/Bryan_Ruiz"
+    },
+    {
+      "PLAYER_ID": "ply2718",
+      "FULL_NAME": "Serhiy Rybalka",
+      "old": null,
+      "new": "FC Rukh Lviv",
+      "source_url": "https://en.wikipedia.org/wiki/Serhiy_Rybalka"
+    },
+    {
+      "PLAYER_ID": "ply2926",
+      "FULL_NAME": "Vasilis Torosidis",
+      "old": null,
+      "new": "Right-back",
+      "source_url": "https://en.wikipedia.org/wiki/Vasilis_Torosidis"
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "rows": [
+    {
+      "PLAYER_ID": "ply2741",
+      "FULL_NAME": "Adrián Ramos",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "América de Cali"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Adri%C3%A1n_Ramos"
+    },
+    {
+      "PLAYER_ID": "ply2484",
+      "FULL_NAME": "Bruno César",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "XV de Piracicaba"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Bruno_C%C3%A9sar"
+    },
+    {
+      "PLAYER_ID": "ply2918",
+      "FULL_NAME": "Benoît Trémoulinas",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Bordeaux"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Beno%C3%AEt_Tr%C3%A9moulinas"
+    },
+    {
+      "PLAYER_ID": "ply2128",
+      "FULL_NAME": "Abe Knoop",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "187"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Abe_Knoop"
+    },
+    {
+      "PLAYER_ID": "ply4250",
+      "FULL_NAME": "Cucho Hernández",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "175"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Cucho_Hern%C3%A1ndez"
+    },
+    {
+      "PLAYER_ID": "ply4264",
+      "FULL_NAME": "Daniele Ghilardi",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "189"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Daniele_Ghilardi"
+    },
+    {
+      "PLAYER_ID": "ply4372",
+      "FULL_NAME": "Deniz Gül",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "192"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Deniz_G%C3%BCl"
+    },
+    {
+      "PLAYER_ID": "ply4379",
+      "FULL_NAME": "Christian Nwachukwu",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "178"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Christian_Nwachukwu"
+    },
+    {
+      "PLAYER_ID": "ply2807",
+      "FULL_NAME": "Fernando Torres",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "186"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Fernando_Torres"
+    },
+    {
+      "PLAYER_ID": "ply4384",
+      "FULL_NAME": "Felipe",
+      "old": {
+        "NATIONALITY": null
+      },
+      "new": {
+        "NATIONALITY": "Brazil"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Felipe"
+    },
+    {
+      "PLAYER_ID": "ply4387",
+      "FULL_NAME": "Georgi Shchennikov",
+      "old": {
+        "DOB": null,
+        "HEIGHT": null
+      },
+      "new": {
+        "DOB": "1991-04-27",
+        "HEIGHT": "178"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Georgi_Shchennikov"
+    },
+    {
+      "PLAYER_ID": "ply2752",
+      "FULL_NAME": "Federico Santander",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Luqueño"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Federico_Santander"
+    },
+    {
+      "PLAYER_ID": "ply2722",
+      "FULL_NAME": "Derlis González",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Olimpia"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Derlis_Gonz%C3%A1lez"
+    },
+    {
+      "PLAYER_ID": "ply2481",
+      "FULL_NAME": "Felipe Pardo",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Alianza"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Felipe_Pardo"
+    },
+    {
+      "PLAYER_ID": "ply2996",
+      "FULL_NAME": "Elias Achouri",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "San Diego FC"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Elias_Achouri"
+    },
+    {
+      "PLAYER_ID": "ply2985",
+      "FULL_NAME": "Dolev Haziza",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Maccabi Netanya"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Dolev_Haziza"
+    },
+    {
+      "PLAYER_ID": "ply2923",
+      "FULL_NAME": "Igor Stasevich",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Atyrau"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Igor_Stasevich"
+    },
+    {
+      "PLAYER_ID": "ply2731",
+      "FULL_NAME": "Javier Hernández",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Atlético Dallas"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Javier_Hern%C3%A1ndez"
+    },
+    {
+      "PLAYER_ID": "ply2498",
+      "FULL_NAME": "Jasmin Mešanović",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Kisvárda"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Jasmin_Me%C5%A1anovi%C4%87"
+    },
+    {
+      "PLAYER_ID": "ply742",
+      "FULL_NAME": "Gianluca Spinelli",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "183"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Gianluca_Spinelli"
+    },
+    {
+      "PLAYER_ID": "ply2701",
+      "FULL_NAME": "Hyusein Kelyovluev",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "167"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Hyusein_Kelyovluev"
+    },
+    {
+      "PLAYER_ID": "ply4413",
+      "FULL_NAME": "Givairo Read",
+      "old": {
+        "DOB": null,
+        "HEIGHT": null
+      },
+      "new": {
+        "DOB": "2006-06-02",
+        "HEIGHT": "7500"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Givairo_Read"
+    },
+    {
+      "PLAYER_ID": "ply2514",
+      "FULL_NAME": "João Moutinho",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "SC Braga"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moutinho"
+    },
+    {
+      "PLAYER_ID": "ply2943",
+      "FULL_NAME": "Joel Campbell",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Inter de San Carlos"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Joel_Campbell"
+    },
+    {
+      "PLAYER_ID": "ply2494",
+      "FULL_NAME": "Lorenzo Melgarejo",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Libertad"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Lorenzo_Melgarejo"
+    },
+    {
+      "PLAYER_ID": "ply4374",
+      "FULL_NAME": "Joane Gadou",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "195"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Joane_Gadou"
+    },
+    {
+      "PLAYER_ID": "ply871",
+      "FULL_NAME": "Juanvi Peinado",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "182"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Juanvi_Peinado"
+    },
+    {
+      "PLAYER_ID": "ply4398",
+      "FULL_NAME": "Mickaël Poté",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "179"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Micka%C3%ABl_Pot%C3%A9"
+    },
+    {
+      "PLAYER_ID": "ply2490",
+      "FULL_NAME": "Martin Kramarič",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Krylia Sovetov Samara"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Martin_Kramari%C4%8D"
+    },
+    {
+      "PLAYER_ID": "ply2801",
+      "FULL_NAME": "Nicolás Gaitán",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "174"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Gait%C3%A1n"
+    },
+    {
+      "PLAYER_ID": "ply4263",
+      "FULL_NAME": "Odin Bjørtuft",
+      "old": {
+        "DOB": null,
+        "HEIGHT": null
+      },
+      "new": {
+        "DOB": "1998-12-19",
+        "HEIGHT": "185"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Odin_Bj%C3%B8rtuft"
+    },
+    {
+      "PLAYER_ID": "ply4382",
+      "FULL_NAME": "Nikola Krstović",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "185"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nikola_Krstovi%C4%87"
+    },
+    {
+      "PLAYER_ID": "ply4268",
+      "FULL_NAME": "Nathan Saliba",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "174"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Nathan_Saliba"
+    },
+    {
+      "PLAYER_ID": "ply4406",
+      "FULL_NAME": "Oskar Kubiak",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "173"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Oskar_Kubiak"
+    },
+    {
+      "PLAYER_ID": "ply4410",
+      "FULL_NAME": "Mubarak Suleiman",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "175"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Mubarak_Suleiman"
+    },
+    {
+      "PLAYER_ID": "ply2730",
+      "FULL_NAME": "Roman Eremenko",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Gnistan"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Roman_Eremenko"
+    },
+    {
+      "PLAYER_ID": "ply2723",
+      "FULL_NAME": "Raúl Jiménez",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Wolverhampton Wanderers"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Jim%C3%A9nez"
+    },
+    {
+      "PLAYER_ID": "ply2991",
+      "FULL_NAME": "Sean Goldberg",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Maccabi Haifa"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Sean_Goldberg"
+    },
+    {
+      "PLAYER_ID": "ply619",
+      "FULL_NAME": "Raymond Adjei",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "7500"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Raymond_Adjei"
+    },
+    {
+      "PLAYER_ID": "ply2803",
+      "FULL_NAME": "Sergio Agüero",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "173"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Sergio_Ag%C3%BCero"
+    },
+    {
+      "PLAYER_ID": "ply2521",
+      "FULL_NAME": "Shinji Kagawa",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Cerezo Osaka"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Shinji_Kagawa"
+    },
+    {
+      "PLAYER_ID": "ply4399",
+      "FULL_NAME": "Thiago Alcántara",
+      "old": {
+        "DOB": null,
+        "HEIGHT": null
+      },
+      "new": {
+        "DOB": "1991-04-11",
+        "HEIGHT": "174"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Thiago_Alc%C3%A2ntara"
+    },
+    {
+      "PLAYER_ID": "ply2984",
+      "FULL_NAME": "Tjaronn Chery",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "NEC"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Tjaronn_Chery"
+    },
+    {
+      "PLAYER_ID": "ply4418",
+      "FULL_NAME": "Steve Solvet",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "191"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Steve_Solvet"
+    },
+    {
+      "PLAYER_ID": "ply4273",
+      "FULL_NAME": "Soriba Diaoune",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "174"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Soriba_Diaoune"
+    },
+    {
+      "PLAYER_ID": "ply2802",
+      "FULL_NAME": "Yuri Zhirkov",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "180"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Yuri_Zhirkov"
+    },
+    {
+      "PLAYER_ID": "ply2510",
+      "FULL_NAME": "Vincent Aboubakar",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Bodrum"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Vincent_Aboubakar"
+    },
+    {
+      "PLAYER_ID": "ply2734",
+      "FULL_NAME": "Vladlen Yurchenko",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Metalist 1925 Kharkiv"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Vladlen_Yurchenko"
+    },
+    {
+      "PLAYER_ID": "ply2479",
+      "FULL_NAME": "Wilde-Donald Guerrier",
+      "old": {
+        "TEAM": null
+      },
+      "new": {
+        "TEAM": "Wolni Kłaj"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Wilde-Donald_Guerrier"
+    },
+    {
+      "PLAYER_ID": "ply4417",
+      "FULL_NAME": "Veljko Simić",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "180"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Veljko_Simi%C4%87"
+    },
+    {
+      "PLAYER_ID": "ply4260",
+      "FULL_NAME": "Xavi Espart",
+      "old": {
+        "HEIGHT": null
+      },
+      "new": {
+        "HEIGHT": "175"
+      },
+      "source_url": "https://en.wikipedia.org/wiki/Xavi_Espart"
+    }
+  ]
+}
