@@ -17,6 +17,7 @@ TABLES = (
     ("teams", "TEAM_ID"),
     ("matches", "MATCH_ID"),
     ("managers", "MANAGER_ID"),
+    ("ucl_season_winners", "season_id"),
     ("goals", "GOAL_ID"),
     ("players", "PLAYER_ID"),
 )

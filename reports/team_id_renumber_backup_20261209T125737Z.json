@@ -1,0 +1,4700 @@
+{
+  "created_at_utc": "20261209T125737Z",
+  "team_columns": [
+    "TEAM_ID",
+    "TEAM_NAME",
+    "COUNTRY",
+    "HOME_STADIUM",
+    "TEAM_URL"
+  ],
+  "teams": [
+    {
+      "TEAM_ID": "t1",
+      "TEAM_NAME": "1899 Hoffenheim",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "PreZero Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t2",
+      "TEAM_NAME": "AC Milan",
+      "COUNTRY": "Italy",
+      "HOME_STADIUM": "Giuseppe Meazza",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Logo_of_AC_Milan_svg.webp?v=1790829987"
+    },
+    {
+      "TEAM_ID": "t3",
+      "TEAM_NAME": "AEK Athen",
+      "COUNTRY": "Greece",
+      "HOME_STADIUM": "Agia Sophia Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/AEK_Athens_FC_logo_svg.webp?v=1793840755"
+    },
+    {
+      "TEAM_ID": "t4",
+      "TEAM_NAME": "AEK Athens",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t5",
+      "TEAM_NAME": "AFC Ajax",
+      "COUNTRY": "Netherlands",
+      "HOME_STADIUM": "Johan Cruijff ArenA",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Ajax_Amsterdam.png?v=1780921066"
+    },
+    {
+      "TEAM_ID": "t6",
+      "TEAM_NAME": "APOEL Nikosia",
+      "COUNTRY": "Cyprus",
+      "HOME_STADIUM": "Neo GSP Stadium",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t8",
+      "TEAM_NAME": "Arsenal FC",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "Emirates Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Arsenal_FC_svg.webp?v=1781594283"
+    },
+    {
+      "TEAM_ID": "t9",
+      "TEAM_NAME": "AS Monaco",
+      "COUNTRY": "France",
+      "HOME_STADIUM": "Stade Louis II",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/AS_Monaco.webp?v=1790847782"
+    },
+    {
+      "TEAM_ID": "t10",
+      "TEAM_NAME": "AS Roma",
+      "COUNTRY": "Italy",
+      "HOME_STADIUM": "Olimpico",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/AS_Roma_bf9c6546-75e4-4a57-8542-62613824c34d.png?v=1791998055"
+    },
+    {
+      "TEAM_ID": "t11",
+      "TEAM_NAME": "Astana",
+      "COUNTRY": "Kazakhstan",
+      "HOME_STADIUM": "Astana Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t12",
+      "TEAM_NAME": "Aston Villa",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "Villa Park",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Aston-Villa-Logo.png?v=1781594806"
+    },
+    {
+      "TEAM_ID": "t13",
+      "TEAM_NAME": "Atalanta",
+      "COUNTRY": "Italy",
+      "HOME_STADIUM": "Gewiss Stadium",
+      "TEAM_URL": "https://images.fotmob.com/image_resources/logo/teamlogo/8524.png"
+    },
+    {
+      "TEAM_ID": "t14",
+      "TEAM_NAME": "Athletic Bilbao",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "San Mamés",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Athletic_Bilbao.webp?v=1790831519"
+    },
+    {
+      "TEAM_ID": "t15",
+      "TEAM_NAME": "Atlético Madrid",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "Wanda Metropolitano",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/atletico-madrid.1acb70ea.png?v=1781594249"
+    },
+    {
+      "TEAM_ID": "t16",
+      "TEAM_NAME": "Barcelona FC",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "Spotify Camp Nou",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/FC_Barcelona__crest.png?v=1780921066"
+    },
+    {
+      "TEAM_ID": "t17",
+      "TEAM_NAME": "Basel FC",
+      "COUNTRY": "Switzerland",
+      "HOME_STADIUM": "St. Jakob-Park",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/FC_Basel.webp?v=1790848640"
+    },
+    {
+      "TEAM_ID": "t18",
+      "TEAM_NAME": "BATE Borisov",
+      "COUNTRY": "Belarus",
+      "HOME_STADIUM": "Borisov Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/BATE_Borisov.png?v=1791998055"
+    },
+    {
+      "TEAM_ID": "t19",
+      "TEAM_NAME": "Bayer 04 Leverkusen",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "BayArena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Bayer_Leverkusen.png?v=1790847783"
+    },
+    {
+      "TEAM_ID": "t20",
+      "TEAM_NAME": "Bayern München",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "Allianz Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Bayern-Munchen-Logo.png?v=1780921066"
+    },
+    {
+      "TEAM_ID": "t21",
+      "TEAM_NAME": "Beşiktaş JK",
+      "COUNTRY": "Turkey",
+      "HOME_STADIUM": "Vodafone Park",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Be_ikta.jpg?v=1790829754"
+    },
+    {
+      "TEAM_ID": "t22",
+      "TEAM_NAME": "Bodø/Glimt",
+      "COUNTRY": "Norway",
+      "HOME_STADIUM": "Aspmyra Stadion",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Bod__Glimt.png?v=1790847782"
+    },
+    {
+      "TEAM_ID": "t23",
+      "TEAM_NAME": "Bologna FC 1909",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t24",
+      "TEAM_NAME": "Bor. Mönchengladbach",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "Borussia-Park",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Bor._M_nchengladbach.png?v=1790831099"
+    },
+    {
+      "TEAM_ID": "t25",
+      "TEAM_NAME": "Borussia Dortmund",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "Signal Iduna Park",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Borussia_Dortmund_logo.png?v=1780921067"
+    },
+    {
+      "TEAM_ID": "t26",
+      "TEAM_NAME": "BSC Young Boys",
+      "COUNTRY": "Switzerland",
+      "HOME_STADIUM": "Stadion Wankdorf",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/BSC_Young_Boys.webp?v=1790829911"
+    },
+    {
+      "TEAM_ID": "t27",
+      "TEAM_NAME": "Celtic FC",
+      "COUNTRY": "Scotland",
+      "HOME_STADIUM": "Celtic Park",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Celtic-logo.png?v=1781594806"
+    },
+    {
+      "TEAM_ID": "t28",
+      "TEAM_NAME": "Chelsea FC",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "Stamford Bridge",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/chelsea.2cba05ff.png?v=1780921066"
+    },
+    {
+      "TEAM_ID": "t30",
+      "TEAM_NAME": "Club Brugge KV",
+      "COUNTRY": "Belgium",
+      "HOME_STADIUM": "Jan Breydel Stadion",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/club-brugge.fd6c7f8b.png?v=1792000423"
+    },
+    {
+      "TEAM_ID": "t31",
+      "TEAM_NAME": "Como",
+      "COUNTRY": "Italy",
+      "HOME_STADIUM": "Stadio Giuseppe Sinigaglia",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Como.webp?v=1791998054"
+    },
+    {
+      "TEAM_ID": "t32",
+      "TEAM_NAME": "Crvena Zvezda",
+      "COUNTRY": "Serbia",
+      "HOME_STADIUM": "Marakana",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Ragbi_liga_klub__Crvena_Zvezda.png?v=1781594806"
+    },
+    {
+      "TEAM_ID": "t33",
+      "TEAM_NAME": "CSKA Moskva",
+      "COUNTRY": "Russia",
+      "HOME_STADIUM": "VEB Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t34",
+      "TEAM_NAME": "Dinamo Kiev",
+      "COUNTRY": "Ukraine",
+      "HOME_STADIUM": "Olimpiyskyi",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Dinamo_Kiev.jpg?v=1790830341"
+    },
+    {
+      "TEAM_ID": "t35",
+      "TEAM_NAME": "Dinamo Zagreb",
+      "COUNTRY": "Croatia",
+      "HOME_STADIUM": "Maksimir",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t36",
+      "TEAM_NAME": "Draw",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t37",
+      "TEAM_NAME": "Eintracht Frankfurt",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "Waldstadion",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Eintracht_Frankfurt.png?v=1790849456"
+    },
+    {
+      "TEAM_ID": "t38",
+      "TEAM_NAME": "FC Barcelona",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t39",
+      "TEAM_NAME": "FC Basel",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t40",
+      "TEAM_NAME": "FC København",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t41",
+      "TEAM_NAME": "FC Midtjylland",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t42",
+      "TEAM_NAME": "FC Porto",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t43",
+      "TEAM_NAME": "FC Schalke 04",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t44",
+      "TEAM_NAME": "FC Sheriff",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t45",
+      "TEAM_NAME": "Fenerbahçe",
+      "COUNTRY": "Turkey",
+      "HOME_STADIUM": "Ülker Stadyumu",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Fenerbah_e.webp?v=1791998055"
+    },
+    {
+      "TEAM_ID": "t46",
+      "TEAM_NAME": "Ferencvárosi TC",
+      "COUNTRY": "Hungary",
+      "HOME_STADIUM": "Groupama Aréna",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t47",
+      "TEAM_NAME": "Feyenoord",
+      "COUNTRY": "Netherlands",
+      "HOME_STADIUM": "De Kuip",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Feyenoord_logo_since_2024_svg.png?v=1781594807"
+    },
+    {
+      "TEAM_ID": "t48",
+      "TEAM_NAME": "FK Krasnodar",
+      "COUNTRY": "Russia",
+      "HOME_STADIUM": "Krasnodar Stadium",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t49",
+      "TEAM_NAME": "FK Rostov",
+      "COUNTRY": "Russia",
+      "HOME_STADIUM": "Rostov Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t50",
+      "TEAM_NAME": "Galatasaray",
+      "COUNTRY": "Turkey",
+      "HOME_STADIUM": "Nef Stadyumu",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Galatasaray.png?v=1790848638"
+    },
+    {
+      "TEAM_ID": "t51",
+      "TEAM_NAME": "Girona",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t52",
+      "TEAM_NAME": "Hamburger SV",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t53",
+      "TEAM_NAME": "Hannover 96",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t54",
+      "TEAM_NAME": "Inter",
+      "COUNTRY": "Italy",
+      "HOME_STADIUM": "Giuseppe Meazza",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/inter.png?v=1780921066"
+    },
+    {
+      "TEAM_ID": "t55",
+      "TEAM_NAME": "İstanbul Başakşehir",
+      "COUNTRY": "Turkey",
+      "HOME_STADIUM": "Fatih Terim Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/stanbul_Ba_ak_ehir.webp?v=1791998055"
+    },
+    {
+      "TEAM_ID": "t56",
+      "TEAM_NAME": "Juventus",
+      "COUNTRY": "Italy",
+      "HOME_STADIUM": "Allianz Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Juventus_FC_2017_logo.png?v=1780921066"
+    },
+    {
+      "TEAM_ID": "t57",
+      "TEAM_NAME": "KAA Gent",
+      "COUNTRY": "Belgium",
+      "HOME_STADIUM": "Ghelamco Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/KAA_Gent.webp?v=1790848845"
+    },
+    {
+      "TEAM_ID": "t58",
+      "TEAM_NAME": "Kairat Almaty",
+      "COUNTRY": "Kazakhstan",
+      "HOME_STADIUM": "Central Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Kairat.png?v=1790831519"
+    },
+    {
+      "TEAM_ID": "t59",
+      "TEAM_NAME": "KRC Genk",
+      "COUNTRY": "Belgium",
+      "HOME_STADIUM": "Cegeka Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t60",
+      "TEAM_NAME": "København FC",
+      "COUNTRY": "Denmark",
+      "HOME_STADIUM": "Telia Parken",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/FC_K_benhavn.webp?v=1790848639"
+    },
+    {
+      "TEAM_ID": "t61",
+      "TEAM_NAME": "LASK",
+      "COUNTRY": "Austria",
+      "HOME_STADIUM": "Raiffeisen Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/LASK.png?v=1791998598"
+    },
+    {
+      "TEAM_ID": "t62",
+      "TEAM_NAME": "Lazio Roma",
+      "COUNTRY": "Italy",
+      "HOME_STADIUM": "Olimpico",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Lazio_Roma.webp?v=1790848844"
+    },
+    {
+      "TEAM_ID": "t63",
+      "TEAM_NAME": "Legia Warszawa",
+      "COUNTRY": "Poland",
+      "HOME_STADIUM": "Stadion Wojska Polskiego",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t64",
+      "TEAM_NAME": "Leicester City",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "King Power Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Leicester_City.png?v=1790848845"
+    },
+    {
+      "TEAM_ID": "t65",
+      "TEAM_NAME": "Leipzig",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t66",
+      "TEAM_NAME": "Lens",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t67",
+      "TEAM_NAME": "Lille",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t68",
+      "TEAM_NAME": "Lille OSC",
+      "COUNTRY": "France",
+      "HOME_STADIUM": "Stade Pierre Mauroy",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Lille_OSC.png?v=1790830342"
+    },
+    {
+      "TEAM_ID": "t69",
+      "TEAM_NAME": "Liverpool FC",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "Anfield",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/liverpool-fc.png?v=1780921066"
+    },
+    {
+      "TEAM_ID": "t70",
+      "TEAM_NAME": "Lokomotiv Moskva",
+      "COUNTRY": "Russia",
+      "HOME_STADIUM": "RŽD-Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t71",
+      "TEAM_NAME": "Maccabi Haifa",
+      "COUNTRY": "Israel",
+      "HOME_STADIUM": "Sammy Ofer Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Maccabi_Haifa.png?v=1790831522"
+    },
+    {
+      "TEAM_ID": "t72",
+      "TEAM_NAME": "Maccabi Tel Aviv",
+      "COUNTRY": "Israel",
+      "HOME_STADIUM": "Sammy Ofer Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Maccabi_Tel_Aviv.png?v=1790831520"
+    },
+    {
+      "TEAM_ID": "t73",
+      "TEAM_NAME": "Malmö FF",
+      "COUNTRY": "Sweden",
+      "HOME_STADIUM": "Nya Malmö Stadion",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Malm_FF.webp?v=1790830341"
+    },
+    {
+      "TEAM_ID": "t74",
+      "TEAM_NAME": "Manchester City",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "Etihad Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Manchester_City_FC_badge.svg?v=1781169528"
+    },
+    {
+      "TEAM_ID": "t75",
+      "TEAM_NAME": "Manchester United",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "Old Trafford",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Manchester_United_FC_crest.png?v=1780921066"
+    },
+    {
+      "TEAM_ID": "t76",
+      "TEAM_NAME": "Midtjylland FC",
+      "COUNTRY": "Denmark",
+      "HOME_STADIUM": "MCH Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t77",
+      "TEAM_NAME": "Napoli",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t78",
+      "TEAM_NAME": "Newcastle United",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "St James' Park",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Newcastle_United.png?v=1790849456"
+    },
+    {
+      "TEAM_ID": "t79",
+      "TEAM_NAME": "NK Maribor",
+      "COUNTRY": "Slovenia",
+      "HOME_STADIUM": "Ljudski vrt",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t80",
+      "TEAM_NAME": "Nottingham Forest",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t81",
+      "TEAM_NAME": "Olympiakos Piraeus",
+      "COUNTRY": "Greece",
+      "HOME_STADIUM": "Georgios Karaiskakis",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t82",
+      "TEAM_NAME": "Olympique Lyon",
+      "COUNTRY": "France",
+      "HOME_STADIUM": "Groupama Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Olympique_Lyon.png?v=1790849455"
+    },
+    {
+      "TEAM_ID": "t83",
+      "TEAM_NAME": "Olympique Marseille",
+      "COUNTRY": "France",
+      "HOME_STADIUM": "Vélodrome",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Olympique_Marseille_Logo_svg.png?v=1790829988"
+    },
+    {
+      "TEAM_ID": "t84",
+      "TEAM_NAME": "Pafos FC",
+      "COUNTRY": "Cyprus",
+      "HOME_STADIUM": "Alphamega Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Pafos_FC.png?v=1790831521"
+    },
+    {
+      "TEAM_ID": "t85",
+      "TEAM_NAME": "Paris Saint-Germain",
+      "COUNTRY": "France",
+      "HOME_STADIUM": "Parc des Princes",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/PSG-emblem.png?v=1781169943"
+    },
+    {
+      "TEAM_ID": "t86",
+      "TEAM_NAME": "PFC Ludogorets Razgrad",
+      "COUNTRY": "Bulgaria",
+      "HOME_STADIUM": "Huvepharma Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t87",
+      "TEAM_NAME": "Porto FC",
+      "COUNTRY": "Portugal",
+      "HOME_STADIUM": "Estádio do Dragão",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/FC_Porto.png?v=1780921067"
+    },
+    {
+      "TEAM_ID": "t88",
+      "TEAM_NAME": "PSV",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t89",
+      "TEAM_NAME": "PSV Eindhoven",
+      "COUNTRY": "Netherlands",
+      "HOME_STADIUM": "Philips Stadion",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/PSV_Eindhoven_svg.png?v=1781594806"
+    },
+    {
+      "TEAM_ID": "t90",
+      "TEAM_NAME": "Qarabağ FK",
+      "COUNTRY": "Azerbaijan",
+      "HOME_STADIUM": "Qarabağ Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Qaraba_FK.webp?v=1791998055"
+    },
+    {
+      "TEAM_ID": "t91",
+      "TEAM_NAME": "Rangers",
+      "COUNTRY": "Scotland",
+      "HOME_STADIUM": "Ibrox Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Rangers.png?v=1790831523"
+    },
+    {
+      "TEAM_ID": "t92",
+      "TEAM_NAME": "RB Leipzig",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "Red Bull Arena (Leipzig)",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/RB_Leipzig.jpg?v=1790830341"
+    },
+    {
+      "TEAM_ID": "t93",
+      "TEAM_NAME": "RB Salzburg",
+      "COUNTRY": "Austria",
+      "HOME_STADIUM": "Red Bull Arena (Salzburg)",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/RB_Salzburg.jpg?v=1790830341"
+    },
+    {
+      "TEAM_ID": "t94",
+      "TEAM_NAME": "RC Lens",
+      "COUNTRY": "France",
+      "HOME_STADIUM": "Stade Bollaert-Delelis",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/RC_Lens.webp?v=1790831519"
+    },
+    {
+      "TEAM_ID": "t95",
+      "TEAM_NAME": "Real Betis",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "Estadio Benito Villamarín",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Real_Betis.webp?v=1791998598"
+    },
+    {
+      "TEAM_ID": "t96",
+      "TEAM_NAME": "Real Madrid",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "Santiago Bernabéu",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Real_Madrid_CF_svg.webp?v=1792000199"
+    },
+    {
+      "TEAM_ID": "t97",
+      "TEAM_NAME": "Real Sociedad",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "Anoeta",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Real_Sociedad.webp?v=1790848292"
+    },
+    {
+      "TEAM_ID": "t98",
+      "TEAM_NAME": "Roma",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t99",
+      "TEAM_NAME": "Royal Antwerp FC",
+      "COUNTRY": "Belgium",
+      "HOME_STADIUM": "Bosuilstadion",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t100",
+      "TEAM_NAME": "RSC Anderlecht",
+      "COUNTRY": "Belgium",
+      "HOME_STADIUM": "Lotto Park",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t101",
+      "TEAM_NAME": "Sabah",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t102",
+      "TEAM_NAME": "Sabah FK",
+      "COUNTRY": "Azerbaijan",
+      "HOME_STADIUM": "Bank Respublika Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Sabah_FK.png?v=1791998054"
+    },
+    {
+      "TEAM_ID": "t103",
+      "TEAM_NAME": "SC Braga",
+      "COUNTRY": "Portugal",
+      "HOME_STADIUM": "Estádio Municipal de Braga",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/SC_Braga.png?v=1790831522"
+    },
+    {
+      "TEAM_ID": "t104",
+      "TEAM_NAME": "Schalke 04 FC",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "Veltins-Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/FC_Schalke_04.webp?v=1790848639"
+    },
+    {
+      "TEAM_ID": "t105",
+      "TEAM_NAME": "Sevilla FC",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "Ramón Sánchez Pizjuán",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Sevilla_FC.jpg?v=1790830341"
+    },
+    {
+      "TEAM_ID": "t106",
+      "TEAM_NAME": "Shakhtar Donetsk",
+      "COUNTRY": "Ukraine",
+      "HOME_STADIUM": "Donbass Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Shakhtar_Donetsk.jpg?v=1790830341"
+    },
+    {
+      "TEAM_ID": "t107",
+      "TEAM_NAME": "Sheriff FC",
+      "COUNTRY": "Moldova",
+      "HOME_STADIUM": "Sheriff Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/FC_Sheriff.png?v=1790830341"
+    },
+    {
+      "TEAM_ID": "t108",
+      "TEAM_NAME": "SL Benfica",
+      "COUNTRY": "Portugal",
+      "HOME_STADIUM": "Estádio da Luz",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/SL_Benfica_logo.png?v=1780921067"
+    },
+    {
+      "TEAM_ID": "t109",
+      "TEAM_NAME": "Slavia Praha",
+      "COUNTRY": "Czech Republic",
+      "HOME_STADIUM": "Sinobo Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Slavia_Prague.png?v=1790831521"
+    },
+    {
+      "TEAM_ID": "t110",
+      "TEAM_NAME": "Slovan Bratislava",
+      "COUNTRY": "Slovakia",
+      "HOME_STADIUM": "Tehelné pole",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Slovan_Bratislava.webp?v=1791998597"
+    },
+    {
+      "TEAM_ID": "t111",
+      "TEAM_NAME": "Sparta Praha",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t112",
+      "TEAM_NAME": "Spartak Moskva",
+      "COUNTRY": "Russia",
+      "HOME_STADIUM": "Otkrytie Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t113",
+      "TEAM_NAME": "Sporting CP",
+      "COUNTRY": "Portugal",
+      "HOME_STADIUM": "Estádio José Alvalade",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Storting.png?v=1792000199"
+    },
+    {
+      "TEAM_ID": "t114",
+      "TEAM_NAME": "SSC Napoli",
+      "COUNTRY": "Italy",
+      "HOME_STADIUM": "Diego Maradona",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/SSC_Napoli.webp?v=1790848291"
+    },
+    {
+      "TEAM_ID": "t115",
+      "TEAM_NAME": "Stade Brestois 29",
+      "COUNTRY": "France",
+      "HOME_STADIUM": "Stade Francis-Le Blé",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t116",
+      "TEAM_NAME": "Stade Rennes",
+      "COUNTRY": "France",
+      "HOME_STADIUM": "Roazhon Park",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t117",
+      "TEAM_NAME": "Steaua București",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t118",
+      "TEAM_NAME": "Sturm Graz",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t119",
+      "TEAM_NAME": "Stuttgart",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "MHPArena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Stuttgart.webp?v=1791998598"
+    },
+    {
+      "TEAM_ID": "t120",
+      "TEAM_NAME": "Tottenham Hotspur",
+      "COUNTRY": "England",
+      "HOME_STADIUM": "Tottenham Hotspur Stadium",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/1011/2185/1524/files/Tottenham_Hotspur.png?v=1781602193"
+    },
+    {
+      "TEAM_ID": "t121",
+      "TEAM_NAME": "Union Berlin FC",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "Stadion An der Alten Försterei",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/FC_Union_Berlin.png?v=1790831521"
+    },
+    {
+      "TEAM_ID": "t122",
+      "TEAM_NAME": "Union Saint-Gilloise",
+      "COUNTRY": "Belgium",
+      "HOME_STADIUM": "Stade Joseph Marien",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Union_Saint-Gilloise.webp?v=1790831520"
+    },
+    {
+      "TEAM_ID": "t123",
+      "TEAM_NAME": "Valencia CF",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "Estadio de Mestalla",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Valencia_CF.png?v=1790848292"
+    },
+    {
+      "TEAM_ID": "t124",
+      "TEAM_NAME": "VfL Wolfsburg",
+      "COUNTRY": "Germany",
+      "HOME_STADIUM": "Volkswagen Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/VfL_Wolfsburg.jpg?v=1790831098"
+    },
+    {
+      "TEAM_ID": "t125",
+      "TEAM_NAME": "Viking",
+      "COUNTRY": "Norway",
+      "HOME_STADIUM": "SR-Bank Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Viking.png?v=1791998598"
+    },
+    {
+      "TEAM_ID": "t126",
+      "TEAM_NAME": "Viktoria Plzeň",
+      "COUNTRY": "Czech Republic",
+      "HOME_STADIUM": "Doosan Arena",
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t127",
+      "TEAM_NAME": "Villarreal",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t128",
+      "TEAM_NAME": "Villarreal CF",
+      "COUNTRY": "Spain",
+      "HOME_STADIUM": "Estadio de la Cerámica",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/villarreal.f47fae64.png?v=1792000330"
+    },
+    {
+      "TEAM_ID": "t129",
+      "TEAM_NAME": "Zenit St. Petersburg",
+      "COUNTRY": "Russia",
+      "HOME_STADIUM": "Gazprom Arena",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/Zenit_St._Petersburg.png?v=1790831098"
+    },
+    {
+      "TEAM_ID": "team_extra_001",
+      "TEAM_NAME": "1. FC Köln",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_002",
+      "TEAM_NAME": "1. FC Nürnberg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_004",
+      "TEAM_NAME": "1.FC Nürnberg II",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_005",
+      "TEAM_NAME": "1.FC Slovácko",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_006",
+      "TEAM_NAME": "1.FC Union Berlin",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_007",
+      "TEAM_NAME": "1.FSV Mainz 05",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_008",
+      "TEAM_NAME": "AC Monza",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_009",
+      "TEAM_NAME": "AC Reggiana 1919",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_010",
+      "TEAM_NAME": "AC Sparta Prague",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_011",
+      "TEAM_NAME": "ACF Fiorentina",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_012",
+      "TEAM_NAME": "AD Alcorcón",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_013",
+      "TEAM_NAME": "AEK Athens B",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_014",
+      "TEAM_NAME": "AEL Limassol",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_015",
+      "TEAM_NAME": "AFC Bournemouth",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_016",
+      "TEAM_NAME": "AFC UTA Arad",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_017",
+      "TEAM_NAME": "AIK",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_018",
+      "TEAM_NAME": "APOEL",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_019",
+      "TEAM_NAME": "APOEL Nicosia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_020",
+      "TEAM_NAME": "AVS Futebol SAD",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_021",
+      "TEAM_NAME": "Akhisarspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_022",
+      "TEAM_NAME": "Akron Togliatti",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_023",
+      "TEAM_NAME": "Aktobe",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_024",
+      "TEAM_NAME": "Al Ahly FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_026",
+      "TEAM_NAME": "Al Shabab",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_027",
+      "TEAM_NAME": "Al-Arabi",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_028",
+      "TEAM_NAME": "Al-Diraiyah FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_029",
+      "TEAM_NAME": "Al-Ettifaq FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_030",
+      "TEAM_NAME": "Al-Gharafa",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_031",
+      "TEAM_NAME": "Al-Gharafa SC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_032",
+      "TEAM_NAME": "Al-Hilal SFC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_033",
+      "TEAM_NAME": "Al-Ittihad",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_034",
+      "TEAM_NAME": "Al-Jazira Club",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_035",
+      "TEAM_NAME": "Al-Khaleej",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_036",
+      "TEAM_NAME": "Al-Khor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_037",
+      "TEAM_NAME": "Al-Khor SC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_038",
+      "TEAM_NAME": "Al-Najma",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_039",
+      "TEAM_NAME": "Al-Nasr SC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_040",
+      "TEAM_NAME": "Al-Nassr FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_041",
+      "TEAM_NAME": "Al-Orobah FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_042",
+      "TEAM_NAME": "Al-Qadsiah FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_043",
+      "TEAM_NAME": "Al-Sadd",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_044",
+      "TEAM_NAME": "Al-Shabab FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_045",
+      "TEAM_NAME": "Al-Wahda FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_046",
+      "TEAM_NAME": "Al-Wakrah SC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_047",
+      "TEAM_NAME": "Alanyaspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_048",
+      "TEAM_NAME": "Alianza",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_049",
+      "TEAM_NAME": "Amed SK",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_050",
+      "TEAM_NAME": "Amiens SC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_051",
+      "TEAM_NAME": "América de Cali",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_052",
+      "TEAM_NAME": "Angers SCO",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_053",
+      "TEAM_NAME": "Anorthosis Famagusta",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_054",
+      "TEAM_NAME": "Antalyaspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_055",
+      "TEAM_NAME": "Araz-Naxçıvan",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_056",
+      "TEAM_NAME": "Arda Kardzhali",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_057",
+      "TEAM_NAME": "Aris Thessaloniki",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_058",
+      "TEAM_NAME": "Athens Kallithea",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_059",
+      "TEAM_NAME": "Athletico Paranaense",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_060",
+      "TEAM_NAME": "Atlanta United FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_061",
+      "TEAM_NAME": "Atlético Dallas",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_062",
+      "TEAM_NAME": "Atlético Nacional",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_063",
+      "TEAM_NAME": "Atyrau",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_064",
+      "TEAM_NAME": "Augsburg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_065",
+      "TEAM_NAME": "Austin FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_066",
+      "TEAM_NAME": "Avaí",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_067",
+      "TEAM_NAME": "B36 Tórshavn",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_068",
+      "TEAM_NAME": "Bahia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_069",
+      "TEAM_NAME": "Baltika Kaliningrad",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_071",
+      "TEAM_NAME": "Barcelona Juvenil A",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_073",
+      "TEAM_NAME": "Beerschot VA",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_074",
+      "TEAM_NAME": "Beitar Jerusalem",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_075",
+      "TEAM_NAME": "Benfica",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_077",
+      "TEAM_NAME": "Birkirkara",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_078",
+      "TEAM_NAME": "Birmingham Legion",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_079",
+      "TEAM_NAME": "Blackburn Rovers",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_080",
+      "TEAM_NAME": "Blau-Weiß Linz",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_081",
+      "TEAM_NAME": "Boca Juniors",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_082",
+      "TEAM_NAME": "Bodrum",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_083",
+      "TEAM_NAME": "Bohemians Prague 1905",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_085",
+      "TEAM_NAME": "Borac Banja Luka",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_086",
+      "TEAM_NAME": "Bordeaux",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_087",
+      "TEAM_NAME": "Borussia Mönchengladbach",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_089",
+      "TEAM_NAME": "Botafogo FR",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_090",
+      "TEAM_NAME": "Botev Plovdiv",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_091",
+      "TEAM_NAME": "Botoșani",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_092",
+      "TEAM_NAME": "Brann",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_093",
+      "TEAM_NAME": "Brentford",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_094",
+      "TEAM_NAME": "Brest",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_095",
+      "TEAM_NAME": "Brighton & Hove Albion",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_096",
+      "TEAM_NAME": "Bruk-Bet Termalica",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_097",
+      "TEAM_NAME": "Brøndby IF",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_098",
+      "TEAM_NAME": "Bukovyna Chernivtsi",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_099",
+      "TEAM_NAME": "CA Osasuna",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_100",
+      "TEAM_NAME": "CD Leganés",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_101",
+      "TEAM_NAME": "CD Mafra",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_102",
+      "TEAM_NAME": "CF Montréal",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_103",
+      "TEAM_NAME": "CF Pachuca",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_104",
+      "TEAM_NAME": "CR Flamengo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_105",
+      "TEAM_NAME": "CR Vasco da Gama",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_106",
+      "TEAM_NAME": "CSKA 1948",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_107",
+      "TEAM_NAME": "CSKA Moscow",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_108",
+      "TEAM_NAME": "Cardiff City",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_109",
+      "TEAM_NAME": "Celta de Vigo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_110",
+      "TEAM_NAME": "Celtic",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_111",
+      "TEAM_NAME": "Cerezo Osaka",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_112",
+      "TEAM_NAME": "Chicago Fire",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_113",
+      "TEAM_NAME": "Chornomorets",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_114",
+      "TEAM_NAME": "Club Atlético Lanús",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_115",
+      "TEAM_NAME": "Club Atlético River Plate",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_116",
+      "TEAM_NAME": "Club Atlético Talleres",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_117",
+      "TEAM_NAME": "Club León",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_118",
+      "TEAM_NAME": "Club NXT",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_119",
+      "TEAM_NAME": "Clube Sport Marítimo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_120",
+      "TEAM_NAME": "Colo-Colo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_121",
+      "TEAM_NAME": "Columbus Crew",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_122",
+      "TEAM_NAME": "Coritiba",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_123",
+      "TEAM_NAME": "Cruzeiro",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_124",
+      "TEAM_NAME": "Crystal Palace",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_125",
+      "TEAM_NAME": "DAC Dunajská Streda",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_126",
+      "TEAM_NAME": "Deceased (Tottenham)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_127",
+      "TEAM_NAME": "Demir Grup Sivasspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_128",
+      "TEAM_NAME": "Deportivo Alavés",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_129",
+      "TEAM_NAME": "Deportivo La Coruña",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_130",
+      "TEAM_NAME": "Deportivo Maipú",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_131",
+      "TEAM_NAME": "Dinamo Brest",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_132",
+      "TEAM_NAME": "Dubai United FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_133",
+      "TEAM_NAME": "Dynamo Kyiv",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_134",
+      "TEAM_NAME": "Dynamo Moscow",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_135",
+      "TEAM_NAME": "EC Bahia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_136",
+      "TEAM_NAME": "ESTAC Troyes",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_137",
+      "TEAM_NAME": "Egnatia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_138",
+      "TEAM_NAME": "Eintracht Braunschweig",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_139",
+      "TEAM_NAME": "Emelec",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_140",
+      "TEAM_NAME": "Empoli",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_141",
+      "TEAM_NAME": "En Avant de Guingamp",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_142",
+      "TEAM_NAME": "Esenler Erokspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_143",
+      "TEAM_NAME": "Estudiantes de La Plata",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_144",
+      "TEAM_NAME": "Eupen",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_145",
+      "TEAM_NAME": "Everton",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_146",
+      "TEAM_NAME": "Everton FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_147",
+      "TEAM_NAME": "Excelsior Rotterdam",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_148",
+      "TEAM_NAME": "Eyüpspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_149",
+      "TEAM_NAME": "FC Academica Clinceni",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_150",
+      "TEAM_NAME": "FC Aktobe",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_151",
+      "TEAM_NAME": "FC Augsburg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_152",
+      "TEAM_NAME": "FC Baník Ostrava",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_153",
+      "TEAM_NAME": "FC Basel 1893",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_154",
+      "TEAM_NAME": "FC Bayern Munich",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_155",
+      "TEAM_NAME": "FC Copenhagen",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_156",
+      "TEAM_NAME": "FC Girondins de Bordeaux",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_157",
+      "TEAM_NAME": "FC Liefering",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_158",
+      "TEAM_NAME": "FC Lugano",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_159",
+      "TEAM_NAME": "FC Luzern",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_160",
+      "TEAM_NAME": "FC Red Bull Salzburg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_161",
+      "TEAM_NAME": "FC Rot-Weiß Erfurt",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_162",
+      "TEAM_NAME": "FC Rukh Lviv",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_163",
+      "TEAM_NAME": "FC Sellier & Bellot Vlašim",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_164",
+      "TEAM_NAME": "FC Seoul",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_165",
+      "TEAM_NAME": "FC Sheriff Tiraspol",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_166",
+      "TEAM_NAME": "FC Sion",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_167",
+      "TEAM_NAME": "FC Spartak Trnava",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_168",
+      "TEAM_NAME": "FC St. Pauli",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_169",
+      "TEAM_NAME": "FC Twente",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_170",
+      "TEAM_NAME": "FC Utrecht",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_171",
+      "TEAM_NAME": "FC Viktoria Plzeň",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_172",
+      "TEAM_NAME": "FC Winterthur",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_173",
+      "TEAM_NAME": "FC Zürich",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_174",
+      "TEAM_NAME": "FK Teplice",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_175",
+      "TEAM_NAME": "FK Čukarički",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_176",
+      "TEAM_NAME": "Fakel Voronezh",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_177",
+      "TEAM_NAME": "Faoliyatini yakunlagan",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_178",
+      "TEAM_NAME": "Fatih Karagümrük",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_179",
+      "TEAM_NAME": "Floriana",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_180",
+      "TEAM_NAME": "Fluminense",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_181",
+      "TEAM_NAME": "Fortuna Düsseldorf",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_182",
+      "TEAM_NAME": "Free Agent",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_183",
+      "TEAM_NAME": "Freelance",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_184",
+      "TEAM_NAME": "Fulham FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_185",
+      "TEAM_NAME": "Galatasaray SK",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_186",
+      "TEAM_NAME": "Gangwon FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_187",
+      "TEAM_NAME": "Genoa CFC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_188",
+      "TEAM_NAME": "Germany National Team",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_189",
+      "TEAM_NAME": "Getafe",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_190",
+      "TEAM_NAME": "Getafe CF",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_191",
+      "TEAM_NAME": "Gnistan",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_192",
+      "TEAM_NAME": "Goczałkowice-Zdrój",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_193",
+      "TEAM_NAME": "Granada CF",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_194",
+      "TEAM_NAME": "Grasshopper Club Zurich",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_195",
+      "TEAM_NAME": "Grêmio",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_196",
+      "TEAM_NAME": "Grêmio FBPA",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_197",
+      "TEAM_NAME": "Guangxi Hengchen",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_198",
+      "TEAM_NAME": "Guangzhou Evergrande Taobao FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_199",
+      "TEAM_NAME": "Guangzhou R&F FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_200",
+      "TEAM_NAME": "Górnik Zabrze",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_201",
+      "TEAM_NAME": "Göztepe",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_202",
+      "TEAM_NAME": "Göztepe SK",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_203",
+      "TEAM_NAME": "Hatayspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_204",
+      "TEAM_NAME": "Hellas Verona",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_205",
+      "TEAM_NAME": "Helmond Sport",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_206",
+      "TEAM_NAME": "Heracles Almelo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_207",
+      "TEAM_NAME": "Hertha Berlin",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_208",
+      "TEAM_NAME": "Houston Dynamo FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_209",
+      "TEAM_NAME": "IF Elfsborg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_210",
+      "TEAM_NAME": "IFK Göteborg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_211",
+      "TEAM_NAME": "IK Sirius",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_212",
+      "TEAM_NAME": "Inter Miami CF",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_213",
+      "TEAM_NAME": "Inter Milan",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_214",
+      "TEAM_NAME": "Inter de San Carlos",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_215",
+      "TEAM_NAME": "Internacional",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_216",
+      "TEAM_NAME": "Ipswich Town",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_217",
+      "TEAM_NAME": "Ironi Kiryat Shmona",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_218",
+      "TEAM_NAME": "Isloch",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_219",
+      "TEAM_NAME": "Jong AZ",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_220",
+      "TEAM_NAME": "Juve Stabia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_221",
+      "TEAM_NAME": "Juventus Next Gen",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_222",
+      "TEAM_NAME": "KAS Eupen",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_223",
+      "TEAM_NAME": "KVC Westerlo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_224",
+      "TEAM_NAME": "Kaizer Chiefs",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_225",
+      "TEAM_NAME": "Karpaty Lviv",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_226",
+      "TEAM_NAME": "Kecskeméti TE",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_227",
+      "TEAM_NAME": "Khimki",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_228",
+      "TEAM_NAME": "Kisvárda",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_229",
+      "TEAM_NAME": "Kisvárda FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_230",
+      "TEAM_NAME": "Kolos Kovalivka",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_231",
+      "TEAM_NAME": "Krasnodar",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_232",
+      "TEAM_NAME": "Krasnodar-2",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_233",
+      "TEAM_NAME": "Krylia Sovetov Samara",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_234",
+      "TEAM_NAME": "Kuban Krasnodar",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_235",
+      "TEAM_NAME": "Kuwait SC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_236",
+      "TEAM_NAME": "LOSC Lille",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_237",
+      "TEAM_NAME": "Lamia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_238",
+      "TEAM_NAME": "Le Havre",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_239",
+      "TEAM_NAME": "Le Havre AC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_240",
+      "TEAM_NAME": "Lecce",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_241",
+      "TEAM_NAME": "Lech Poznań II",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_242",
+      "TEAM_NAME": "Leeds United",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_243",
+      "TEAM_NAME": "Leganés",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_244",
+      "TEAM_NAME": "Levadiakos",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_245",
+      "TEAM_NAME": "Levante",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_246",
+      "TEAM_NAME": "Levante UD",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_247",
+      "TEAM_NAME": "Libertad",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_248",
+      "TEAM_NAME": "Lille U19",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_249",
+      "TEAM_NAME": "Liverpool",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_250",
+      "TEAM_NAME": "Lokomotiv Moscow",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_251",
+      "TEAM_NAME": "Ludogorets Razgrad",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_252",
+      "TEAM_NAME": "Ludogorets Razgrad II",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_253",
+      "TEAM_NAME": "Lugano",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_254",
+      "TEAM_NAME": "Luqueño",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_255",
+      "TEAM_NAME": "Lyon",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_256",
+      "TEAM_NAME": "MFK Karviná",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_257",
+      "TEAM_NAME": "Maccabi Netanya",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_258",
+      "TEAM_NAME": "Maktaaral",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_259",
+      "TEAM_NAME": "Manchester City U18",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_260",
+      "TEAM_NAME": "Marbella FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_261",
+      "TEAM_NAME": "Maribor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_262",
+      "TEAM_NAME": "Marseille",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_263",
+      "TEAM_NAME": "Martigues",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_264",
+      "TEAM_NAME": "Maxline Vitebsk",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_265",
+      "TEAM_NAME": "Medipol Başakşehir FK",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_266",
+      "TEAM_NAME": "Mensajero",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_267",
+      "TEAM_NAME": "Metalist 1925",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_268",
+      "TEAM_NAME": "Metalist 1925 Kharkiv",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_269",
+      "TEAM_NAME": "Midtjylland",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_270",
+      "TEAM_NAME": "Millonarios",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_271",
+      "TEAM_NAME": "Monaco",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_272",
+      "TEAM_NAME": "Monterrey",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_273",
+      "TEAM_NAME": "Montpellier HSC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_274",
+      "TEAM_NAME": "Mura",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_275",
+      "TEAM_NAME": "Murabbiy",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_276",
+      "TEAM_NAME": "Murabbiy (Al-Ettifaq)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_277",
+      "TEAM_NAME": "Murabbiy (Arsenal)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_278",
+      "TEAM_NAME": "Murabbiy (Atlético Madrid B)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_279",
+      "TEAM_NAME": "Murabbiy (Barcelona)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_280",
+      "TEAM_NAME": "Murabbiy (Borussia Dortmund)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_281",
+      "TEAM_NAME": "Murabbiy (Burnley)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_282",
+      "TEAM_NAME": "Murabbiy (Celtic)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_283",
+      "TEAM_NAME": "Murabbiy (Club Brugge)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_284",
+      "TEAM_NAME": "Murabbiy (Dynamo Kyiv)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_285",
+      "TEAM_NAME": "Murabbiy (Fiorentina)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_286",
+      "TEAM_NAME": "Murabbiy (Liverpool)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_287",
+      "TEAM_NAME": "Murabbiy (Malmö FF)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_288",
+      "TEAM_NAME": "Murabbiy (Manchester City)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_289",
+      "TEAM_NAME": "Murabbiy (Mönchengladbach)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_290",
+      "TEAM_NAME": "Murabbiy (PSV)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_291",
+      "TEAM_NAME": "Murabbiy (RB Leipzig)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_292",
+      "TEAM_NAME": "Murabbiy (Ural)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_293",
+      "TEAM_NAME": "Murabbiy (Valencia)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_294",
+      "TEAM_NAME": "Murabbiy (VfL Wolfsburg)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_295",
+      "TEAM_NAME": "Murabbiy (Zenit)",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_296",
+      "TEAM_NAME": "Málaga",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_297",
+      "TEAM_NAME": "NEC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_298",
+      "TEAM_NAME": "NEC Nijmegen",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_299",
+      "TEAM_NAME": "NK Domžale",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_300",
+      "TEAM_NAME": "NK Lokomotiva Zagreb",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_301",
+      "TEAM_NAME": "NK Osijek",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_302",
+      "TEAM_NAME": "NK Radomlje",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_303",
+      "TEAM_NAME": "Nafta 1903",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_304",
+      "TEAM_NAME": "Nea Salamina Famagusta",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_305",
+      "TEAM_NAME": "Necaxa",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_306",
+      "TEAM_NAME": "Neom SC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_307",
+      "TEAM_NAME": "New York City FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_308",
+      "TEAM_NAME": "Norwich City",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_309",
+      "TEAM_NAME": "OGC Nice",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_310",
+      "TEAM_NAME": "Olimpia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_311",
+      "TEAM_NAME": "Olimpija Ljubljana",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_312",
+      "TEAM_NAME": "Olympiacos",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_313",
+      "TEAM_NAME": "Olympiacos Piraeus",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_314",
+      "TEAM_NAME": "Olympique de Marseille",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_315",
+      "TEAM_NAME": "Omonia Nicosia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_316",
+      "TEAM_NAME": "Ordabasy Shymkent",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_317",
+      "TEAM_NAME": "PAOK",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_318",
+      "TEAM_NAME": "PAOK Thessaloniki",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_319",
+      "TEAM_NAME": "PAS Lamia 1964",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_320",
+      "TEAM_NAME": "PFC CSKA Moscow",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_321",
+      "TEAM_NAME": "Pafos",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_322",
+      "TEAM_NAME": "Panachaiki GE",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_323",
+      "TEAM_NAME": "Panathinaikos",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_324",
+      "TEAM_NAME": "Panathinaikos FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_325",
+      "TEAM_NAME": "Panetolikos GFS",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_326",
+      "TEAM_NAME": "Panionios Athens",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_327",
+      "TEAM_NAME": "Pannaxiakos AO",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_328",
+      "TEAM_NAME": "Pardubice",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_329",
+      "TEAM_NAME": "Pari Nizhny Novgorod",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_330",
+      "TEAM_NAME": "Parma",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_331",
+      "TEAM_NAME": "Partizan",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_332",
+      "TEAM_NAME": "Petrocub Hîncești",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_333",
+      "TEAM_NAME": "Philadelphia Union",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_334",
+      "TEAM_NAME": "Piast Gliwice",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_335",
+      "TEAM_NAME": "Pogoń Szczecin",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_336",
+      "TEAM_NAME": "Portimonense",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_337",
+      "TEAM_NAME": "Puszcza Niepołomice",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_338",
+      "TEAM_NAME": "Qarabağ",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_339",
+      "TEAM_NAME": "Qatar SC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_340",
+      "TEAM_NAME": "RC Celta",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_341",
+      "TEAM_NAME": "RC Strasbourg Alsace",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_342",
+      "TEAM_NAME": "RCD Espanyol",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_343",
+      "TEAM_NAME": "RCD Mallorca",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_344",
+      "TEAM_NAME": "Racing Club de Lens",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_345",
+      "TEAM_NAME": "Randers FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_346",
+      "TEAM_NAME": "Rayo Majadahonda",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_347",
+      "TEAM_NAME": "Rayo Vallecano",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_348",
+      "TEAM_NAME": "Reading",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_349",
+      "TEAM_NAME": "Real Madrid Castilla",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_350",
+      "TEAM_NAME": "Real Murcia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_351",
+      "TEAM_NAME": "Real Valladolid CF",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_352",
+      "TEAM_NAME": "Red Bull Salzburg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_353",
+      "TEAM_NAME": "Retired",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_354",
+      "TEAM_NAME": "Right2Win",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_355",
+      "TEAM_NAME": "Rijeka",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_356",
+      "TEAM_NAME": "Rio Ave FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_357",
+      "TEAM_NAME": "River Plate",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_358",
+      "TEAM_NAME": "Rodina Moskva",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_359",
+      "TEAM_NAME": "Rostov",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_360",
+      "TEAM_NAME": "Royal Excel Mouscron",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_361",
+      "TEAM_NAME": "Royale Union Saint-Gilloise",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_362",
+      "TEAM_NAME": "Ruch Chorzów",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_363",
+      "TEAM_NAME": "SC Corinthians",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_364",
+      "TEAM_NAME": "SK Dynamo České Budějovice",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_365",
+      "TEAM_NAME": "SK Rapid Wien",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_366",
+      "TEAM_NAME": "SK Slavia Prague",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_367",
+      "TEAM_NAME": "SK Slavia Prague B",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_368",
+      "TEAM_NAME": "SS Lazio",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_369",
+      "TEAM_NAME": "SV 07 Elversberg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_370",
+      "TEAM_NAME": "SV Waldhof Mannheim",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_371",
+      "TEAM_NAME": "SV Werder Bremen",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_372",
+      "TEAM_NAME": "SV Zulte Waregem",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_373",
+      "TEAM_NAME": "Sakaryaspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_374",
+      "TEAM_NAME": "Sampdoria",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_375",
+      "TEAM_NAME": "Samsunspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_376",
+      "TEAM_NAME": "San Diego FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_377",
+      "TEAM_NAME": "Sarajevo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_378",
+      "TEAM_NAME": "Sassuolo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_379",
+      "TEAM_NAME": "Seattle Sounders FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_380",
+      "TEAM_NAME": "Sepahan",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_381",
+      "TEAM_NAME": "Sepahan FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_382",
+      "TEAM_NAME": "Sepsi OSK Sf. Gheorghe",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_383",
+      "TEAM_NAME": "Sevilla",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_384",
+      "TEAM_NAME": "Shabab Al-Ahli",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_385",
+      "TEAM_NAME": "Sharjah",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_386",
+      "TEAM_NAME": "Sharjah FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_387",
+      "TEAM_NAME": "Sheffield United",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_388",
+      "TEAM_NAME": "Sheffield Wednesday",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_389",
+      "TEAM_NAME": "Sheriff Tiraspol",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_390",
+      "TEAM_NAME": "Shinnik Yaroslavl",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_391",
+      "TEAM_NAME": "Sint-Truidense VV",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_392",
+      "TEAM_NAME": "Slavia Prague",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_393",
+      "TEAM_NAME": "Slavia Prague B",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_394",
+      "TEAM_NAME": "Slavia Sofia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_395",
+      "TEAM_NAME": "Southampton",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_396",
+      "TEAM_NAME": "Southampton FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_397",
+      "TEAM_NAME": "SpVgg Greuther Fürth",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_398",
+      "TEAM_NAME": "Spartak Moscow",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_399",
+      "TEAM_NAME": "Sport Club Internacional",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_400",
+      "TEAM_NAME": "Sporting CP B",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_401",
+      "TEAM_NAME": "Sportivo Luqueño",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_402",
+      "TEAM_NAME": "Stade Lausanne-Ouchy",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_403",
+      "TEAM_NAME": "Stade de Reims",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_404",
+      "TEAM_NAME": "Stal Rzeszów",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_405",
+      "TEAM_NAME": "Standard Liège",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_406",
+      "TEAM_NAME": "Strasbourg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_407",
+      "TEAM_NAME": "Sumgayit PFK",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_408",
+      "TEAM_NAME": "Swansea City",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_409",
+      "TEAM_NAME": "Sydney FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_410",
+      "TEAM_NAME": "São Paulo FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_411",
+      "TEAM_NAME": "Sønderjyske",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_412",
+      "TEAM_NAME": "TSC Backa Topola",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_413",
+      "TEAM_NAME": "TSG Hoffenheim",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_414",
+      "TEAM_NAME": "TSG Hoffenheim II",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_415",
+      "TEAM_NAME": "TSV Hartberg",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_416",
+      "TEAM_NAME": "Telavi",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_417",
+      "TEAM_NAME": "Teplice",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_418",
+      "TEAM_NAME": "Tianjin TEDA FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_419",
+      "TEAM_NAME": "Tigres U.A.N.L.",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_420",
+      "TEAM_NAME": "Torino",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_421",
+      "TEAM_NAME": "Torino FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_422",
+      "TEAM_NAME": "Toronto FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_423",
+      "TEAM_NAME": "Trabzonspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_424",
+      "TEAM_NAME": "US Cremonese",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_425",
+      "TEAM_NAME": "US Salernitana 1919",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_426",
+      "TEAM_NAME": "USL Dunkerque",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_427",
+      "TEAM_NAME": "Udinese Calcio",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_428",
+      "TEAM_NAME": "Union Berlin",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_429",
+      "TEAM_NAME": "Valencia",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_430",
+      "TEAM_NAME": "Valencia Mestalla",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_431",
+      "TEAM_NAME": "Vancouver Whitecaps FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_432",
+      "TEAM_NAME": "Vasco da Gama",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_433",
+      "TEAM_NAME": "Verein für Bewegungsspiele Stuttgart",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_434",
+      "TEAM_NAME": "Veres Rivne",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_435",
+      "TEAM_NAME": "VfB Stuttgart",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_436",
+      "TEAM_NAME": "Viking Fotballklubb",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_437",
+      "TEAM_NAME": "Villarreal B",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_438",
+      "TEAM_NAME": "Villarreal CF B",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_439",
+      "TEAM_NAME": "Vissel Kobe",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_440",
+      "TEAM_NAME": "Vitesse",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_441",
+      "TEAM_NAME": "Vitesse Arnhem",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_442",
+      "TEAM_NAME": "Vitória",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_443",
+      "TEAM_NAME": "Vitória Guimarães",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_444",
+      "TEAM_NAME": "Vojvodina",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_445",
+      "TEAM_NAME": "WSG Tirol",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_446",
+      "TEAM_NAME": "Warta Poznań",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_447",
+      "TEAM_NAME": "Watford",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_448",
+      "TEAM_NAME": "Watford FC",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_449",
+      "TEAM_NAME": "West Bromwich Albion",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_450",
+      "TEAM_NAME": "West Ham United",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_451",
+      "TEAM_NAME": "Westerlo",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_452",
+      "TEAM_NAME": "Wisła Płock",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_453",
+      "TEAM_NAME": "Wolni Kłaj",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_454",
+      "TEAM_NAME": "Wolverhampton Wanderers",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_455",
+      "TEAM_NAME": "XV de Piracicaba",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_456",
+      "TEAM_NAME": "Young Boys",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_457",
+      "TEAM_NAME": "Zagłębie Lubin",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_458",
+      "TEAM_NAME": "Zenit",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_459",
+      "TEAM_NAME": "Zimbru Chișinău",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_460",
+      "TEAM_NAME": "Zira FK",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_461",
+      "TEAM_NAME": "İstanbulspor",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "team_extra_462",
+      "TEAM_NAME": "ŠK Slovan Bratislava",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    }
+  ],
+  "old_to_new": {
+    "t1": "t1",
+    "t2": "t2",
+    "t3": "t3",
+    "t4": "t4",
+    "t5": "t5",
+    "t6": "t6",
+    "t8": "t7",
+    "t9": "t8",
+    "t10": "t9",
+    "t11": "t10",
+    "t12": "t11",
+    "t13": "t12",
+    "t14": "t13",
+    "t15": "t14",
+    "t16": "t15",
+    "t17": "t16",
+    "t18": "t17",
+    "t19": "t18",
+    "t20": "t19",
+    "t21": "t20",
+    "t22": "t21",
+    "t23": "t22",
+    "t24": "t23",
+    "t25": "t24",
+    "t26": "t25",
+    "t27": "t26",
+    "t28": "t27",
+    "t30": "t28",
+    "t31": "t29",
+    "t32": "t30",
+    "t33": "t31",
+    "t34": "t32",
+    "t35": "t33",
+    "t36": "t34",
+    "t37": "t35",
+    "t38": "t36",
+    "t39": "t37",
+    "t40": "t38",
+    "t41": "t39",
+    "t42": "t40",
+    "t43": "t41",
+    "t44": "t42",
+    "t45": "t43",
+    "t46": "t44",
+    "t47": "t45",
+    "t48": "t46",
+    "t49": "t47",
+    "t50": "t48",
+    "t51": "t49",
+    "t52": "t50",
+    "t53": "t51",
+    "t54": "t52",
+    "t55": "t53",
+    "t56": "t54",
+    "t57": "t55",
+    "t58": "t56",
+    "t59": "t57",
+    "t60": "t58",
+    "t61": "t59",
+    "t62": "t60",
+    "t63": "t61",
+    "t64": "t62",
+    "t65": "t63",
+    "t66": "t64",
+    "t67": "t65",
+    "t68": "t66",
+    "t69": "t67",
+    "t70": "t68",
+    "t71": "t69",
+    "t72": "t70",
+    "t73": "t71",
+    "t74": "t72",
+    "t75": "t73",
+    "t76": "t74",
+    "t77": "t75",
+    "t78": "t76",
+    "t79": "t77",
+    "t80": "t78",
+    "t81": "t79",
+    "t82": "t80",
+    "t83": "t81",
+    "t84": "t82",
+    "t85": "t83",
+    "t86": "t84",
+    "t87": "t85",
+    "t88": "t86",
+    "t89": "t87",
+    "t90": "t88",
+    "t91": "t89",
+    "t92": "t90",
+    "t93": "t91",
+    "t94": "t92",
+    "t95": "t93",
+    "t96": "t94",
+    "t97": "t95",
+    "t98": "t96",
+    "t99": "t97",
+    "t100": "t98",
+    "t101": "t99",
+    "t102": "t100",
+    "t103": "t101",
+    "t104": "t102",
+    "t105": "t103",
+    "t106": "t104",
+    "t107": "t105",
+    "t108": "t106",
+    "t109": "t107",
+    "t110": "t108",
+    "t111": "t109",
+    "t112": "t110",
+    "t113": "t111",
+    "t114": "t112",
+    "t115": "t113",
+    "t116": "t114",
+    "t117": "t115",
+    "t118": "t116",
+    "t119": "t117",
+    "t120": "t118",
+    "t121": "t119",
+    "t122": "t120",
+    "t123": "t121",
+    "t124": "t122",
+    "t125": "t123",
+    "t126": "t124",
+    "t127": "t125",
+    "t128": "t126",
+    "t129": "t127",
+    "team_extra_001": "t128",
+    "team_extra_002": "t129",
+    "team_extra_004": "t130",
+    "team_extra_005": "t131",
+    "team_extra_006": "t132",
+    "team_extra_007": "t133",
+    "team_extra_008": "t134",
+    "team_extra_009": "t135",
+    "team_extra_010": "t136",
+    "team_extra_011": "t137",
+    "team_extra_012": "t138",
+    "team_extra_013": "t139",
+    "team_extra_014": "t140",
+    "team_extra_015": "t141",
+    "team_extra_016": "t142",
+    "team_extra_017": "t143",
+    "team_extra_018": "t144",
+    "team_extra_019": "t145",
+    "team_extra_020": "t146",
+    "team_extra_021": "t147",
+    "team_extra_022": "t148",
+    "team_extra_023": "t149",
+    "team_extra_024": "t150",
+    "team_extra_026": "t151",
+    "team_extra_027": "t152",
+    "team_extra_028": "t153",
+    "team_extra_029": "t154",
+    "team_extra_030": "t155",
+    "team_extra_031": "t156",
+    "team_extra_032": "t157",
+    "team_extra_033": "t158",
+    "team_extra_034": "t159",
+    "team_extra_035": "t160",
+    "team_extra_036": "t161",
+    "team_extra_037": "t162",
+    "team_extra_038": "t163",
+    "team_extra_039": "t164",
+    "team_extra_040": "t165",
+    "team_extra_041": "t166",
+    "team_extra_042": "t167",
+    "team_extra_043": "t168",
+    "team_extra_044": "t169",
+    "team_extra_045": "t170",
+    "team_extra_046": "t171",
+    "team_extra_047": "t172",
+    "team_extra_048": "t173",
+    "team_extra_049": "t174",
+    "team_extra_050": "t175",
+    "team_extra_051": "t176",
+    "team_extra_052": "t177",
+    "team_extra_053": "t178",
+    "team_extra_054": "t179",
+    "team_extra_055": "t180",
+    "team_extra_056": "t181",
+    "team_extra_057": "t182",
+    "team_extra_058": "t183",
+    "team_extra_059": "t184",
+    "team_extra_060": "t185",
+    "team_extra_061": "t186",
+    "team_extra_062": "t187",
+    "team_extra_063": "t188",
+    "team_extra_064": "t189",
+    "team_extra_065": "t190",
+    "team_extra_066": "t191",
+    "team_extra_067": "t192",
+    "team_extra_068": "t193",
+    "team_extra_069": "t194",
+    "team_extra_071": "t195",
+    "team_extra_073": "t196",
+    "team_extra_074": "t197",
+    "team_extra_075": "t198",
+    "team_extra_077": "t199",
+    "team_extra_078": "t200",
+    "team_extra_079": "t201",
+    "team_extra_080": "t202",
+    "team_extra_081": "t203",
+    "team_extra_082": "t204",
+    "team_extra_083": "t205",
+    "team_extra_085": "t206",
+    "team_extra_086": "t207",
+    "team_extra_087": "t208",
+    "team_extra_089": "t209",
+    "team_extra_090": "t210",
+    "team_extra_091": "t211",
+    "team_extra_092": "t212",
+    "team_extra_093": "t213",
+    "team_extra_094": "t214",
+    "team_extra_095": "t215",
+    "team_extra_096": "t216",
+    "team_extra_097": "t217",
+    "team_extra_098": "t218",
+    "team_extra_099": "t219",
+    "team_extra_100": "t220",
+    "team_extra_101": "t221",
+    "team_extra_102": "t222",
+    "team_extra_103": "t223",
+    "team_extra_104": "t224",
+    "team_extra_105": "t225",
+    "team_extra_106": "t226",
+    "team_extra_107": "t227",
+    "team_extra_108": "t228",
+    "team_extra_109": "t229",
+    "team_extra_110": "t230",
+    "team_extra_111": "t231",
+    "team_extra_112": "t232",
+    "team_extra_113": "t233",
+    "team_extra_114": "t234",
+    "team_extra_115": "t235",
+    "team_extra_116": "t236",
+    "team_extra_117": "t237",
+    "team_extra_118": "t238",
+    "team_extra_119": "t239",
+    "team_extra_120": "t240",
+    "team_extra_121": "t241",
+    "team_extra_122": "t242",
+    "team_extra_123": "t243",
+    "team_extra_124": "t244",
+    "team_extra_125": "t245",
+    "team_extra_126": "t246",
+    "team_extra_127": "t247",
+    "team_extra_128": "t248",
+    "team_extra_129": "t249",
+    "team_extra_130": "t250",
+    "team_extra_131": "t251",
+    "team_extra_132": "t252",
+    "team_extra_133": "t253",
+    "team_extra_134": "t254",
+    "team_extra_135": "t255",
+    "team_extra_136": "t256",
+    "team_extra_137": "t257",
+    "team_extra_138": "t258",
+    "team_extra_139": "t259",
+    "team_extra_140": "t260",
+    "team_extra_141": "t261",
+    "team_extra_142": "t262",
+    "team_extra_143": "t263",
+    "team_extra_144": "t264",
+    "team_extra_145": "t265",
+    "team_extra_146": "t266",
+    "team_extra_147": "t267",
+    "team_extra_148": "t268",
+    "team_extra_149": "t269",
+    "team_extra_150": "t270",
+    "team_extra_151": "t271",
+    "team_extra_152": "t272",
+    "team_extra_153": "t273",
+    "team_extra_154": "t274",
+    "team_extra_155": "t275",
+    "team_extra_156": "t276",
+    "team_extra_157": "t277",
+    "team_extra_158": "t278",
+    "team_extra_159": "t279",
+    "team_extra_160": "t280",
+    "team_extra_161": "t281",
+    "team_extra_162": "t282",
+    "team_extra_163": "t283",
+    "team_extra_164": "t284",
+    "team_extra_165": "t285",
+    "team_extra_166": "t286",
+    "team_extra_167": "t287",
+    "team_extra_168": "t288",
+    "team_extra_169": "t289",
+    "team_extra_170": "t290",
+    "team_extra_171": "t291",
+    "team_extra_172": "t292",
+    "team_extra_173": "t293",
+    "team_extra_174": "t294",
+    "team_extra_175": "t295",
+    "team_extra_176": "t296",
+    "team_extra_177": "t297",
+    "team_extra_178": "t298",
+    "team_extra_179": "t299",
+    "team_extra_180": "t300",
+    "team_extra_181": "t301",
+    "team_extra_182": "t302",
+    "team_extra_183": "t303",
+    "team_extra_184": "t304",
+    "team_extra_185": "t305",
+    "team_extra_186": "t306",
+    "team_extra_187": "t307",
+    "team_extra_188": "t308",
+    "team_extra_189": "t309",
+    "team_extra_190": "t310",
+    "team_extra_191": "t311",
+    "team_extra_192": "t312",
+    "team_extra_193": "t313",
+    "team_extra_194": "t314",
+    "team_extra_195": "t315",
+    "team_extra_196": "t316",
+    "team_extra_197": "t317",
+    "team_extra_198": "t318",
+    "team_extra_199": "t319",
+    "team_extra_200": "t320",
+    "team_extra_201": "t321",
+    "team_extra_202": "t322",
+    "team_extra_203": "t323",
+    "team_extra_204": "t324",
+    "team_extra_205": "t325",
+    "team_extra_206": "t326",
+    "team_extra_207": "t327",
+    "team_extra_208": "t328",
+    "team_extra_209": "t329",
+    "team_extra_210": "t330",
+    "team_extra_211": "t331",
+    "team_extra_212": "t332",
+    "team_extra_213": "t333",
+    "team_extra_214": "t334",
+    "team_extra_215": "t335",
+    "team_extra_216": "t336",
+    "team_extra_217": "t337",
+    "team_extra_218": "t338",
+    "team_extra_219": "t339",
+    "team_extra_220": "t340",
+    "team_extra_221": "t341",
+    "team_extra_222": "t342",
+    "team_extra_223": "t343",
+    "team_extra_224": "t344",
+    "team_extra_225": "t345",
+    "team_extra_226": "t346",
+    "team_extra_227": "t347",
+    "team_extra_228": "t348",
+    "team_extra_229": "t349",
+    "team_extra_230": "t350",
+    "team_extra_231": "t351",
+    "team_extra_232": "t352",
+    "team_extra_233": "t353",
+    "team_extra_234": "t354",
+    "team_extra_235": "t355",
+    "team_extra_236": "t356",
+    "team_extra_237": "t357",
+    "team_extra_238": "t358",
+    "team_extra_239": "t359",
+    "team_extra_240": "t360",
+    "team_extra_241": "t361",
+    "team_extra_242": "t362",
+    "team_extra_243": "t363",
+    "team_extra_244": "t364",
+    "team_extra_245": "t365",
+    "team_extra_246": "t366",
+    "team_extra_247": "t367",
+    "team_extra_248": "t368",
+    "team_extra_249": "t369",
+    "team_extra_250": "t370",
+    "team_extra_251": "t371",
+    "team_extra_252": "t372",
+    "team_extra_253": "t373",
+    "team_extra_254": "t374",
+    "team_extra_255": "t375",
+    "team_extra_256": "t376",
+    "team_extra_257": "t377",
+    "team_extra_258": "t378",
+    "team_extra_259": "t379",
+    "team_extra_260": "t380",
+    "team_extra_261": "t381",
+    "team_extra_262": "t382",
+    "team_extra_263": "t383",
+    "team_extra_264": "t384",
+    "team_extra_265": "t385",
+    "team_extra_266": "t386",
+    "team_extra_267": "t387",
+    "team_extra_268": "t388",
+    "team_extra_269": "t389",
+    "team_extra_270": "t390",
+    "team_extra_271": "t391",
+    "team_extra_272": "t392",
+    "team_extra_273": "t393",
+    "team_extra_274": "t394",
+    "team_extra_275": "t395",
+    "team_extra_276": "t396",
+    "team_extra_277": "t397",
+    "team_extra_278": "t398",
+    "team_extra_279": "t399",
+    "team_extra_280": "t400",
+    "team_extra_281": "t401",
+    "team_extra_282": "t402",
+    "team_extra_283": "t403",
+    "team_extra_284": "t404",
+    "team_extra_285": "t405",
+    "team_extra_286": "t406",
+    "team_extra_287": "t407",
+    "team_extra_288": "t408",
+    "team_extra_289": "t409",
+    "team_extra_290": "t410",
+    "team_extra_291": "t411",
+    "team_extra_292": "t412",
+    "team_extra_293": "t413",
+    "team_extra_294": "t414",
+    "team_extra_295": "t415",
+    "team_extra_296": "t416",
+    "team_extra_297": "t417",
+    "team_extra_298": "t418",
+    "team_extra_299": "t419",
+    "team_extra_300": "t420",
+    "team_extra_301": "t421",
+    "team_extra_302": "t422",
+    "team_extra_303": "t423",
+    "team_extra_304": "t424",
+    "team_extra_305": "t425",
+    "team_extra_306": "t426",
+    "team_extra_307": "t427",
+    "team_extra_308": "t428",
+    "team_extra_309": "t429",
+    "team_extra_310": "t430",
+    "team_extra_311": "t431",
+    "team_extra_312": "t432",
+    "team_extra_313": "t433",
+    "team_extra_314": "t434",
+    "team_extra_315": "t435",
+    "team_extra_316": "t436",
+    "team_extra_317": "t437",
+    "team_extra_318": "t438",
+    "team_extra_319": "t439",
+    "team_extra_320": "t440",
+    "team_extra_321": "t441",
+    "team_extra_322": "t442",
+    "team_extra_323": "t443",
+    "team_extra_324": "t444",
+    "team_extra_325": "t445",
+    "team_extra_326": "t446",
+    "team_extra_327": "t447",
+    "team_extra_328": "t448",
+    "team_extra_329": "t449",
+    "team_extra_330": "t450",
+    "team_extra_331": "t451",
+    "team_extra_332": "t452",
+    "team_extra_333": "t453",
+    "team_extra_334": "t454",
+    "team_extra_335": "t455",
+    "team_extra_336": "t456",
+    "team_extra_337": "t457",
+    "team_extra_338": "t458",
+    "team_extra_339": "t459",
+    "team_extra_340": "t460",
+    "team_extra_341": "t461",
+    "team_extra_342": "t462",
+    "team_extra_343": "t463",
+    "team_extra_344": "t464",
+    "team_extra_345": "t465",
+    "team_extra_346": "t466",
+    "team_extra_347": "t467",
+    "team_extra_348": "t468",
+    "team_extra_349": "t469",
+    "team_extra_350": "t470",
+    "team_extra_351": "t471",
+    "team_extra_352": "t472",
+    "team_extra_353": "t473",
+    "team_extra_354": "t474",
+    "team_extra_355": "t475",
+    "team_extra_356": "t476",
+    "team_extra_357": "t477",
+    "team_extra_358": "t478",
+    "team_extra_359": "t479",
+    "team_extra_360": "t480",
+    "team_extra_361": "t481",
+    "team_extra_362": "t482",
+    "team_extra_363": "t483",
+    "team_extra_364": "t484",
+    "team_extra_365": "t485",
+    "team_extra_366": "t486",
+    "team_extra_367": "t487",
+    "team_extra_368": "t488",
+    "team_extra_369": "t489",
+    "team_extra_370": "t490",
+    "team_extra_371": "t491",
+    "team_extra_372": "t492",
+    "team_extra_373": "t493",
+    "team_extra_374": "t494",
+    "team_extra_375": "t495",
+    "team_extra_376": "t496",
+    "team_extra_377": "t497",
+    "team_extra_378": "t498",
+    "team_extra_379": "t499",
+    "team_extra_380": "t500",
+    "team_extra_381": "t501",
+    "team_extra_382": "t502",
+    "team_extra_383": "t503",
+    "team_extra_384": "t504",
+    "team_extra_385": "t505",
+    "team_extra_386": "t506",
+    "team_extra_387": "t507",
+    "team_extra_388": "t508",
+    "team_extra_389": "t509",
+    "team_extra_390": "t510",
+    "team_extra_391": "t511",
+    "team_extra_392": "t512",
+    "team_extra_393": "t513",
+    "team_extra_394": "t514",
+    "team_extra_395": "t515",
+    "team_extra_396": "t516",
+    "team_extra_397": "t517",
+    "team_extra_398": "t518",
+    "team_extra_399": "t519",
+    "team_extra_400": "t520",
+    "team_extra_401": "t521",
+    "team_extra_402": "t522",
+    "team_extra_403": "t523",
+    "team_extra_404": "t524",
+    "team_extra_405": "t525",
+    "team_extra_406": "t526",
+    "team_extra_407": "t527",
+    "team_extra_408": "t528",
+    "team_extra_409": "t529",
+    "team_extra_410": "t530",
+    "team_extra_411": "t531",
+    "team_extra_412": "t532",
+    "team_extra_413": "t533",
+    "team_extra_414": "t534",
+    "team_extra_415": "t535",
+    "team_extra_416": "t536",
+    "team_extra_417": "t537",
+    "team_extra_418": "t538",
+    "team_extra_419": "t539",
+    "team_extra_420": "t540",
+    "team_extra_421": "t541",
+    "team_extra_422": "t542",
+    "team_extra_423": "t543",
+    "team_extra_424": "t544",
+    "team_extra_425": "t545",
+    "team_extra_426": "t546",
+    "team_extra_427": "t547",
+    "team_extra_428": "t548",
+    "team_extra_429": "t549",
+    "team_extra_430": "t550",
+    "team_extra_431": "t551",
+    "team_extra_432": "t552",
+    "team_extra_433": "t553",
+    "team_extra_434": "t554",
+    "team_extra_435": "t555",
+    "team_extra_436": "t556",
+    "team_extra_437": "t557",
+    "team_extra_438": "t558",
+    "team_extra_439": "t559",
+    "team_extra_440": "t560",
+    "team_extra_441": "t561",
+    "team_extra_442": "t562",
+    "team_extra_443": "t563",
+    "team_extra_444": "t564",
+    "team_extra_445": "t565",
+    "team_extra_446": "t566",
+    "team_extra_447": "t567",
+    "team_extra_448": "t568",
+    "team_extra_449": "t569",
+    "team_extra_450": "t570",
+    "team_extra_451": "t571",
+    "team_extra_452": "t572",
+    "team_extra_453": "t573",
+    "team_extra_454": "t574",
+    "team_extra_455": "t575",
+    "team_extra_456": "t576",
+    "team_extra_457": "t577",
+    "team_extra_458": "t578",
+    "team_extra_459": "t579",
+    "team_extra_460": "t580",
+    "team_extra_461": "t581",
+    "team_extra_462": "t582"
+  },
+  "reference_columns": [
+    [
+      "public.managers",
+      "TEAM_ID"
+    ],
+    [
+      "public.matches",
+      "HOME_TEAM_ID"
+    ],
+    [
+      "public.matches",
+      "AWAY_TEAM_ID"
+    ],
+    [
+      "public.matches",
+      "WIN_TEAM_ID"
+    ],
+    [
+      "public.final_match_player",
+      "HOME_TEAM_ID"
+    ],
+    [
+      "public.final_match_player",
+      "AWAY_TEAM_ID"
+    ],
+    [
+      "public.ucl_season_winners",
+      "TEAM_ID"
+    ]
+  ]
+}
