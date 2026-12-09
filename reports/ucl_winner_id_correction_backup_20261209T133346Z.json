@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "20261209T133346Z",
+  "old": [
+    [
+      "Hamburger SV",
+      "t52"
+    ],
+    [
+      "Nottingham Forest",
+      "t80"
+    ],
+    [
+      "Nottingham Forest",
+      "t80"
+    ],
+    [
+      "Steaua București",
+      "t117"
+    ]
+  ],
+  "new": [
+    [
+      "Hamburger SV",
+      "t50",
+      1
+    ],
+    [
+      "Nottingham Forest",
+      "t78",
+      2
+    ],
+    [
+      "Steaua București",
+      "t115",
+      1
+    ]
+  ]
+}

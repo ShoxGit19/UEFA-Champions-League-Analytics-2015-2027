@@ -1,0 +1,14 @@
+{
+  "created_at_utc": "20261209T133038Z",
+  "source_backup": "excel_nusxalar\\UEFA Champions League 2015-2027_before_db_sync_20261209T131312391574Z.xlsx",
+  "before_team_count": 105,
+  "restored_rows": {
+    "teams": 582,
+    "managers": 154,
+    "matches": 1647,
+    "final_match_player": 265,
+    "ucl_season_winners": 71
+  },
+  "team_count_after": 582,
+  "null_home_or_away_after": 0
+}
