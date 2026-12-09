@@ -13,7 +13,13 @@ import psycopg
 from sync_excel_to_db import WORKBOOK, database_url
 
 ROOT = WORKBOOK.parent
-TABLES = (("matches", "MATCH_ID"), ("goals", "GOAL_ID"), ("players", "PLAYER_ID"))
+TABLES = (
+    ("teams", "TEAM_ID"),
+    ("matches", "MATCH_ID"),
+    ("managers", "MANAGER_ID"),
+    ("goals", "GOAL_ID"),
+    ("players", "PLAYER_ID"),
+)
 
 
 def key(value: object) -> str:

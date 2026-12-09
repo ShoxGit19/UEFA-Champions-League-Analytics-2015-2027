@@ -1,0 +1,109 @@
+{
+  "created_at_utc": "20261209T104913Z",
+  "old_teams": [
+    {
+      "TEAM_ID": "t29",
+      "TEAM_NAME": "Club Brugge",
+      "COUNTRY": null,
+      "HOME_STADIUM": null,
+      "TEAM_URL": null
+    },
+    {
+      "TEAM_ID": "t30",
+      "TEAM_NAME": "Club Brugge KV",
+      "COUNTRY": "Belgium",
+      "HOME_STADIUM": "Jan Breydel Stadion",
+      "TEAM_URL": "https://cdn.shopify.com/s/files/1/0747/2247/6209/files/club-brugge.fd6c7f8b.png?v=1792000423"
+    }
+  ],
+  "old_players": [
+    {
+      "PLAYER_ID": "ply310",
+      "FIRST_NAME": "Kyriani",
+      "LAST_NAME": "Sabbe",
+      "FULL_NAME": "Kyriani Sabbe",
+      "NATIONALITY": "Belgium",
+      "DOB": "2005-01-26 00:00:00",
+      "TEAM": "Club Brugge",
+      "JERSEY_NUMBER": 64,
+      "POSITION": "RB",
+      "HEIGHT": 174,
+      "WEIGHT": 68,
+      "FOOT": "R",
+      "player_url": null
+    },
+    {
+      "PLAYER_ID": "ply312",
+      "FIRST_NAME": "Jorne",
+      "LAST_NAME": "Spileers",
+      "FULL_NAME": "Jorne Spileers",
+      "NATIONALITY": "Belgium",
+      "DOB": "2005-01-21 00:00:00",
+      "TEAM": "Club Brugge",
+      "JERSEY_NUMBER": 58,
+      "POSITION": "CB",
+      "HEIGHT": 188,
+      "WEIGHT": 79,
+      "FOOT": "R",
+      "player_url": null
+    },
+    {
+      "PLAYER_ID": "ply299",
+      "FIRST_NAME": "Will",
+      "LAST_NAME": "Tullett",
+      "FULL_NAME": "Will Tullett",
+      "NATIONALITY": "England",
+      "DOB": "1991-09-07 00:00:00",
+      "TEAM": "Club Brugge",
+      "JERSEY_NUMBER": null,
+      "POSITION": null,
+      "HEIGHT": null,
+      "WEIGHT": null,
+      "FOOT": null,
+      "player_url": null
+    },
+    {
+      "PLAYER_ID": "ply264",
+      "FIRST_NAME": "Jonathan De",
+      "LAST_NAME": "Donno",
+      "FULL_NAME": "Jonathan De Donno",
+      "NATIONALITY": "Belgium",
+      "DOB": "1988-06-19 00:00:00",
+      "TEAM": "Club Brugge",
+      "JERSEY_NUMBER": null,
+      "POSITION": null,
+      "HEIGHT": null,
+      "WEIGHT": null,
+      "FOOT": null,
+      "player_url": null
+    },
+    {
+      "PLAYER_ID": "ply298",
+      "FIRST_NAME": "Matt",
+      "LAST_NAME": "Birnie",
+      "FULL_NAME": "Matt Birnie",
+      "NATIONALITY": "England",
+      "DOB": "1984-02-23 00:00:00",
+      "TEAM": "Club Brugge",
+      "JERSEY_NUMBER": null,
+      "POSITION": null,
+      "HEIGHT": null,
+      "WEIGHT": null,
+      "FOOT": null,
+      "player_url": null
+    }
+  ],
+  "old_managers": [
+    {
+      "MANAGER_ID": "mgr085",
+      "FIRST_NAME": "Ivan",
+      "LAST_NAME": "Leko",
+      "NATIONALITY": "Croatia",
+      "DOB": "1978-02-07 00:00:00",
+      "TEAM_ID": "t29",
+      "manager_url": null
+    }
+  ],
+  "canonical_name": "Club Brugge KV",
+  "deleted_team_id": "t29"
+}
