@@ -1,0 +1,40 @@
+League_Table_HTML =
+VAR SelectedSeasonRaw = SELECTEDVALUE ( 'public vw_matches'[SEASON] )
+VAR LatestSeason = MAXX ( FILTER ( ALL ( 'public vw_matches' ), NOT ISBLANK ( 'public vw_matches'[SEASON] ) && 'public vw_matches'[STAGE] = "League phase" ), 'public vw_matches'[SEASON] )
+VAR SelectedSeason = COALESCE ( SUBSTITUTE ( SelectedSeasonRaw, "/", "-" ), SUBSTITUTE ( LatestSeason, "/", "-" ) )
+VAR Fixtures =
+    FILTER (
+        ALLSELECTED ( 'public vw_matches' ),
+        SUBSTITUTE ( 'public vw_matches'[SEASON], "/", "-" ) = SelectedSeason
+            && 'public vw_matches'[STAGE] = "League phase"
+            && NOT ISBLANK ( 'public vw_matches'[HOME_TEAM_ID] )
+            && NOT ISBLANK ( 'public vw_matches'[AWAY_TEAM_ID] )
+            && NOT ISBLANK ( 'public vw_matches'[HOME_TEAM_SCORE] )
+            && NOT ISBLANK ( 'public vw_matches'[AWAY_TEAM_SCORE] )
+    )
+VAR AllTeams = DISTINCT ( UNION ( SELECTCOLUMNS ( Fixtures, "TeamID", 'public vw_matches'[HOME_TEAM_ID] ), SELECTCOLUMNS ( Fixtures, "TeamID", 'public vw_matches'[AWAY_TEAM_ID] ) ) )
+VAR TeamStats =
+    ADDCOLUMNS (
+        AllTeams,
+        "@MP", VAR T = [TeamID] RETURN COUNTROWS ( FILTER ( Fixtures, 'public vw_matches'[HOME_TEAM_ID] = T || 'public vw_matches'[AWAY_TEAM_ID] = T ) ),
+        "@GF", VAR T = [TeamID] RETURN SUMX ( FILTER ( Fixtures, 'public vw_matches'[HOME_TEAM_ID] = T || 'public vw_matches'[AWAY_TEAM_ID] = T ), IF ( 'public vw_matches'[HOME_TEAM_ID] = T, 'public vw_matches'[HOME_TEAM_SCORE], 'public vw_matches'[AWAY_TEAM_SCORE] ) ),
+        "@GA", VAR T = [TeamID] RETURN SUMX ( FILTER ( Fixtures, 'public vw_matches'[HOME_TEAM_ID] = T || 'public vw_matches'[AWAY_TEAM_ID] = T ), IF ( 'public vw_matches'[HOME_TEAM_ID] = T, 'public vw_matches'[AWAY_TEAM_SCORE], 'public vw_matches'[HOME_TEAM_SCORE] ) ),
+        "@PTS", VAR T = [TeamID] RETURN SUMX ( FILTER ( Fixtures, 'public vw_matches'[HOME_TEAM_ID] = T || 'public vw_matches'[AWAY_TEAM_ID] = T ), VAR HG = 'public vw_matches'[HOME_TEAM_SCORE] VAR AG = 'public vw_matches'[AWAY_TEAM_SCORE] RETURN IF ( 'public vw_matches'[HOME_TEAM_ID] = T, IF ( HG > AG, 3, IF ( HG = AG, 1, 0 ) ), IF ( AG > HG, 3, IF ( AG = HG, 1, 0 ) ) ) )
+    )
+VAR StatsWithGD = ADDCOLUMNS ( TeamStats, "@GD", [@GF] - [@GA] )
+VAR RankedTeams =
+    ADDCOLUMNS (
+        StatsWithGD,
+        "@Rank", VAR P = [@PTS] VAR D = [@GD] VAR G = [@GF] VAR T = [TeamID] RETURN 1 + COUNTROWS ( FILTER ( StatsWithGD, [@PTS] > P || ( [@PTS] = P && [@GD] > D ) || ( [@PTS] = P && [@GD] = D && [@GF] > G ) || ( [@PTS] = P && [@GD] = D && [@GF] = G && [TeamID] < T ) ) ),
+        "@TeamName", VAR T = [TeamID] RETURN MAXX ( FILTER ( ALL ( 'public vw_teams' ), 'public vw_teams'[TEAM_ID] = T ), 'public vw_teams'[TEAM_NAME] ),
+        "@Logo", VAR T = [TeamID] RETURN MAXX ( FILTER ( ALL ( 'public vw_teams' ), 'public vw_teams'[TEAM_ID] = T ), 'public vw_teams'[TEAM_URL] )
+    )
+VAR RowsHTML =
+    CONCATENATEX (
+        RankedTeams,
+        VAR Logo = [@Logo]
+        RETURN "<div style='display:grid;grid-template-columns:30px 28px 1fr 45px 55px 45px;align-items:center;min-height:30px;padding:0 7px;background:#101DBB;border-bottom:1px solid rgba(255,255,255,.12);color:#FFFFFF;'><div style='text-align:center;font-weight:bold;'>" & FORMAT ( [@Rank], "0" ) & "</div><div style='text-align:center;'>" & IF ( NOT ISBLANK ( Logo ) && Logo <> "", "<img src='" & Logo & "' style='width:20px;height:20px;object-fit:contain;'/>", "⚽" ) & "</div><div style='overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:12px;font-weight:bold;'>" & [@TeamName] & "</div><div style='text-align:center;'>" & FORMAT ( [@MP], "0" ) & "</div><div style='text-align:center;'>" & IF ( [@GD] > 0, "+", "" ) & FORMAT ( [@GD], "0" ) & "</div><div style='text-align:center;font-weight:bold;'>" & FORMAT ( [@PTS], "0" ) & "</div></div>",
+        "", [@Rank], ASC
+    )
+RETURN
+    IF ( COUNTROWS ( RankedTeams ) = 0, "<div style='padding:25px;color:#FFFFFF;background:#081159;text-align:center;'>NO MATCHES FOUND</div>", "<div style='width:100%;height:100%;overflow:hidden;background:#0B148D;color:#FFFFFF;font-family:Segoe UI,Arial,sans-serif;'><div style='display:grid;grid-template-columns:30px 28px 1fr 45px 55px 45px;padding:10px;background:#080C64;font-weight:bold;'><div>#</div><div></div><div>TEAM</div><div style='text-align:center;'>MP</div><div style='text-align:center;'>GD</div><div style='text-align:center;'>PTS</div></div><div style='overflow:auto;height:calc(100% - 40px);'>" & RowsHTML & "</div></div>" )

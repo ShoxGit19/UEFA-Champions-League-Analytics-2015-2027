@@ -1,0 +1,667 @@
+﻿UCL_Matchday_Control_Center_HTML = 
+VAR SeasonSelected =
+    COALESCE (
+        SELECTEDVALUE ( 'public vw_matches'[SEASON] ),
+        "2024-2025"
+    )
+
+VAR SeasonLabel =
+    SUBSTITUTE ( SeasonSelected, "-", "/" )
+
+VAR SelectedTeamID =
+    SELECTEDVALUE ( 'public vw_teams'[TEAM_ID] )
+
+VAR SelectedTeamName =
+    SELECTEDVALUE ( 'public vw_teams'[TEAM_NAME] )
+
+VAR SelectedCountry =
+    SELECTEDVALUE ( 'public vw_teams'[COUNTRY] )
+
+VAR BaseMatches =
+    FILTER (
+        ALLSELECTED ( 'public vw_matches' ),
+        'public vw_matches'[SEASON] = SeasonSelected
+            && 'public vw_matches'[STAGE] = "League phase"
+            && NOT ISBLANK ( 'public vw_matches'[DATE_TIME] )
+            && (
+                ISBLANK ( SelectedTeamID )
+                    || 'public vw_matches'[HOME_TEAM_ID] = SelectedTeamID
+                    || 'public vw_matches'[AWAY_TEAM_ID] = SelectedTeamID
+            )
+            && (
+                ISBLANK ( SelectedCountry )
+                    || LOOKUPVALUE (
+                        'public vw_teams'[COUNTRY],
+                        'public vw_teams'[TEAM_ID], 'public vw_matches'[HOME_TEAM_ID]
+                    ) = SelectedCountry
+                    || LOOKUPVALUE (
+                        'public vw_teams'[COUNTRY],
+                        'public vw_teams'[TEAM_ID], 'public vw_matches'[AWAY_TEAM_ID]
+                    ) = SelectedCountry
+            )
+    )
+
+-- Tur sanalari avtomatik: oldingi 3 kunda o'yin bo'lmasa, yangi tur boshlanadi
+VAR SeasonLeague =
+    FILTER (
+        ALL ( 'public vw_matches' ),
+        'public vw_matches'[SEASON] = SeasonSelected
+            && 'public vw_matches'[STAGE] = "League phase"
+            && NOT ISBLANK ( 'public vw_matches'[DATE_TIME] )
+    )
+
+VAR MatchDates =
+    DISTINCT (
+        SELECTCOLUMNS ( SeasonLeague, "@D", INT ( 'public vw_matches'[DATE_TIME] ) )
+    )
+
+VAR RoundStarts =
+    FILTER (
+        MatchDates,
+        VAR D = [@D]
+        RETURN
+            ISEMPTY ( FILTER ( MatchDates, [@D] < D && [@D] >= D - 3 ) )
+    )
+
+VAR VisibleMinDate =
+    MINX (
+        FILTER (
+            ALLSELECTED ( 'public vw_matches' ),
+            'public vw_matches'[SEASON] = SeasonSelected
+                && 'public vw_matches'[STAGE] = "League phase"
+                && NOT ISBLANK ( 'public vw_matches'[DATE_TIME] )
+        ),
+        INT ( 'public vw_matches'[DATE_TIME] )
+    )
+
+VAR AnchorDate =
+    COALESCE ( VisibleMinDate, MINX ( MatchDates, [@D] ) )
+
+VAR RoundStart =
+    MAXX ( FILTER ( RoundStarts, [@D] <= AnchorDate ), [@D] )
+
+VAR NextRoundStart =
+    MINX ( FILTER ( RoundStarts, [@D] > RoundStart ), [@D] )
+
+VAR RoundNumber =
+    COUNTROWS ( FILTER ( RoundStarts, [@D] <= RoundStart ) )
+
+VAR RoundCount =
+    COUNTROWS ( RoundStarts )
+
+VAR SelectedMatchday =
+    "MD" & RoundNumber
+
+VAR DisplayMatches =
+    FILTER (
+        BaseMatches,
+        INT ( 'public vw_matches'[DATE_TIME] ) >= RoundStart
+            && (
+                ISBLANK ( NextRoundStart )
+                    || INT ( 'public vw_matches'[DATE_TIME] ) < NextRoundStart
+            )
+    )
+
+VAR MatchCount =
+    COUNTROWS ( DisplayMatches )
+
+VAR TotalGoals =
+    SUMX (
+        DisplayMatches,
+        COALESCE ( 'public vw_matches'[HOME_TEAM_SCORE], 0 )
+            + COALESCE ( 'public vw_matches'[AWAY_TEAM_SCORE], 0 )
+    )
+
+VAR TotalAttendance =
+    SUMX (
+        DisplayMatches,
+        COALESCE ( 'public vw_matches'[ATTENDANCE], 0 )
+    )
+
+VAR AverageGoals =
+    DIVIDE ( TotalGoals, MatchCount )
+
+VAR SelectedMatchID =
+    SELECTEDVALUE ( 'public vw_matches'[MATCH_ID] )
+
+VAR DetailMatch =
+    TOPN (
+        1,
+        FILTER (
+            DisplayMatches,
+            ISBLANK ( SelectedMatchID )
+                || 'public vw_matches'[MATCH_ID] = SelectedMatchID
+        ),
+        'public vw_matches'[DATE_TIME], ASC,
+        'public vw_matches'[MATCH_ID], ASC
+    )
+
+VAR DetailMatchID =
+    MAXX ( DetailMatch, 'public vw_matches'[MATCH_ID] )
+
+VAR DetailHomeTeam =
+    MAXX ( DetailMatch, 'public vw_matches'[HOME_TEAM_ID] )
+
+VAR DetailAwayTeam =
+    MAXX ( DetailMatch, 'public vw_matches'[AWAY_TEAM_ID] )
+
+VAR DetailHomeScore =
+    MAXX ( DetailMatch, 'public vw_matches'[HOME_TEAM_SCORE] )
+
+VAR DetailAwayScore =
+    MAXX ( DetailMatch, 'public vw_matches'[AWAY_TEAM_SCORE] )
+
+VAR DetailDateTime =
+    MAXX ( DetailMatch, 'public vw_matches'[DATE_TIME] )
+
+VAR DetailStadium =
+    MAXX ( DetailMatch, 'public vw_matches'[STADIUM] )
+
+VAR DetailAttendance =
+    MAXX ( DetailMatch, 'public vw_matches'[ATTENDANCE] )
+
+VAR DetailHomeLogo =
+    LOOKUPVALUE (
+        'public vw_teams'[TEAM_URL],
+        'public vw_teams'[TEAM_ID], DetailHomeTeam
+    )
+
+VAR DetailHomeName =
+    LOOKUPVALUE (
+        'public vw_teams'[TEAM_NAME],
+        'public vw_teams'[TEAM_ID], DetailHomeTeam
+    )
+
+VAR DetailAwayLogo =
+    LOOKUPVALUE (
+        'public vw_teams'[TEAM_URL],
+        'public vw_teams'[TEAM_ID], DetailAwayTeam
+    )
+
+VAR DetailAwayName =
+    LOOKUPVALUE (
+        'public vw_teams'[TEAM_NAME],
+        'public vw_teams'[TEAM_ID], DetailAwayTeam
+    )
+
+
+
+VAR SeasonGoals =
+    FILTER (
+        ALL ( 'public vw_goals' ),
+        'public vw_goals'[SEASON] = SeasonSelected
+    )
+
+VAR GoalRows =
+    FILTER (
+        SeasonGoals,
+        'public vw_goals'[MATCH_ID] = DetailMatchID
+    )
+
+-- O'yinchi jamoasi: shu mavsumda gol/assist qilgan o'yinlarida qaysi jamoa ko'proq qatnashgan
+VAR GoalRowsWithSide =
+    ADDCOLUMNS (
+        GoalRows,
+        "__SCORER_NAME",
+            LOOKUPVALUE (
+                'public vw_players'[FULL_NAME],
+                'public vw_players'[PLAYER_ID], 'public vw_goals'[PID]
+            ),
+        "__ASSIST_NAME",
+            LOOKUPVALUE (
+                'public vw_players'[FULL_NAME],
+                'public vw_players'[PLAYER_ID], 'public vw_goals'[ASSIST]
+            ),
+        "__SIDE",
+            VAR Player = 'public vw_goals'[PID]
+            VAR IsOwnGoal = 'public vw_goals'[GOAL_DESC] = "Own Goal"
+            VAR PlayerMatchIDs =
+                SELECTCOLUMNS (
+                    FILTER (
+                        SeasonGoals,
+                        'public vw_goals'[PID] = Player
+                            || 'public vw_goals'[ASSIST] = Player
+                    ),
+                    "@ID", 'public vw_goals'[MATCH_ID]
+                )
+            VAR PlayerMatches =
+                FILTER (
+                    ALL ( 'public vw_matches' ),
+                    'public vw_matches'[MATCH_ID] IN PlayerMatchIDs
+                )
+            VAR HomeHits =
+                COUNTROWS (
+                    FILTER (
+                        PlayerMatches,
+                        'public vw_matches'[HOME_TEAM_ID] = DetailHomeTeam
+                            || 'public vw_matches'[AWAY_TEAM_ID] = DetailHomeTeam
+                    )
+                ) + 0
+            VAR AwayHits =
+                COUNTROWS (
+                    FILTER (
+                        PlayerMatches,
+                        'public vw_matches'[HOME_TEAM_ID] = DetailAwayTeam
+                            || 'public vw_matches'[AWAY_TEAM_ID] = DetailAwayTeam
+                    )
+                ) + 0
+            VAR CurrentClub =
+                LOOKUPVALUE (
+                    'public vw_players'[TEAM],
+                    'public vw_players'[PLAYER_ID], Player
+                )
+            VAR PlayerSide =
+                SWITCH (
+                    TRUE (),
+                    HomeHits > AwayHits, "H",
+                    AwayHits > HomeHits, "A",
+                    CurrentClub = DetailHomeName, "H",
+                    CurrentClub = DetailAwayName, "A",
+                    ""
+                )
+            RETURN
+                SWITCH (
+                    TRUE (),
+                    IsOwnGoal && PlayerSide = "H", "A",
+                    IsOwnGoal && PlayerSide = "A", "H",
+                    PlayerSide
+                )
+    )
+
+VAR KnownHome =
+    COUNTROWS ( FILTER ( GoalRowsWithSide, [__SIDE] = "H" ) ) + 0
+
+VAR KnownAway =
+    COUNTROWS ( FILTER ( GoalRowsWithSide, [__SIDE] = "A" ) ) + 0
+
+-- Aniqlanmagan gol: bir tomonning hisobi to'lgan bo'lsa, ikkinchisiga yoziladi
+VAR GoalRowsEnriched =
+    ADDCOLUMNS (
+        GoalRowsWithSide,
+        "__GOAL_SIDE",
+            SWITCH (
+                TRUE (),
+                [__SIDE] <> "", [__SIDE],
+                KnownHome >= DetailHomeScore, "A",
+                KnownAway >= DetailAwayScore, "H",
+                ""
+            ),
+        "__TYPE_LABEL",
+            SWITCH (
+                'public vw_goals'[GOAL_DESC],
+                "Own Goal", "OG",
+                "Penalty", "PEN",
+                ""
+            )
+    )
+
+VAR HomeGoals =
+    FILTER (
+        GoalRowsEnriched,
+        [__GOAL_SIDE] = "H"
+    )
+
+VAR AwayGoals =
+    FILTER (
+        GoalRowsEnriched,
+        [__GOAL_SIDE] = "A"
+    )
+
+VAR HomeGoalsHTML =
+    CONCATENATEX (
+        HomeGoals,
+        VAR Scorer =
+            COALESCE ( [__SCORER_NAME], "Unknown" )
+        VAR AssistName =
+            [__ASSIST_NAME]
+        VAR AssistText =
+            IF (
+                ISBLANK ( AssistName )
+                    || AssistName = "",
+                "Assist: &#8212;",
+                "Assist: " & AssistName
+            )
+        VAR GoalType =
+            IF (
+                [__TYPE_LABEL] = "",
+                "",
+                " (" & [__TYPE_LABEL] & ")"
+            )
+        RETURN
+            "<div style='display:flex;gap:5px;align-items:flex-start;padding:3px 4px;border-bottom:1px solid rgba(175,200,255,.14);font-size:11px;line-height:13px;'>"
+                & "<span style='min-width:24px;color:#00D9FF;font-weight:800;'>"
+                & FORMAT ( 'public vw_goals'[DURATION], "0" )
+                & "'</span>"
+                & "<span style='color:#FFFFFF;'>&#9917;</span>"
+                & "<span style='flex:1;color:#FFFFFF;'>"
+                & Scorer
+                & GoalType
+                & "<br><span style='font-size:9px;color:#9CB8E8;'>"
+                & AssistText
+                & "</span></span></div>",
+        "",
+        'public vw_goals'[DURATION], ASC,
+        'public vw_goals'[GOAL_ID], ASC
+    )
+
+VAR AwayGoalsHTML =
+    CONCATENATEX (
+        AwayGoals,
+        VAR Scorer =
+            COALESCE ( [__SCORER_NAME], "Unknown" )
+        VAR AssistName =
+            [__ASSIST_NAME]
+        VAR AssistText =
+            IF (
+                ISBLANK ( AssistName )
+                    || AssistName = "",
+                "Assist: &#8212;",
+                "Assist: " & AssistName
+            )
+        VAR GoalType =
+            IF (
+                [__TYPE_LABEL] = "",
+                "",
+                " (" & [__TYPE_LABEL] & ")"
+            )
+        RETURN
+            "<div style='display:flex;gap:5px;align-items:flex-start;padding:3px 4px;border-bottom:1px solid rgba(175,200,255,.14);font-size:11px;line-height:13px;'>"
+                & "<span style='min-width:24px;color:#FF4F68;font-weight:800;'>"
+                & FORMAT ( 'public vw_goals'[DURATION], "0" )
+                & "'</span>"
+                & "<span style='color:#FFFFFF;'>&#9917;</span>"
+                & "<span style='flex:1;color:#FFFFFF;'>"
+                & Scorer
+                & GoalType
+                & "<br><span style='font-size:9px;color:#9CB8E8;'>"
+                & AssistText
+                & "</span></span></div>",
+        "",
+        'public vw_goals'[DURATION], ASC,
+        'public vw_goals'[GOAL_ID], ASC
+    )
+
+VAR HomeGoalsFinal =
+    IF (
+        HomeGoalsHTML = "",
+        "<div style='padding:8px;font-size:11px;color:#9CB8E8;'>Gol qayd etilmagan</div>",
+        HomeGoalsHTML
+    )
+
+VAR AwayGoalsFinal =
+    IF (
+        AwayGoalsHTML = "",
+        "<div style='padding:8px;font-size:11px;color:#9CB8E8;'>Gol qayd etilmagan</div>",
+        AwayGoalsHTML
+    )
+
+VAR MatchRowsHTML =
+    CONCATENATEX (
+        DisplayMatches,
+        VAR CurrentMatchID =
+            'public vw_matches'[MATCH_ID]
+        VAR HomeTeamID =
+            'public vw_matches'[HOME_TEAM_ID]
+        VAR HomeTeam =
+            LOOKUPVALUE (
+                'public vw_teams'[TEAM_NAME],
+                'public vw_teams'[TEAM_ID], HomeTeamID
+            )
+        VAR AwayTeamID =
+            'public vw_matches'[AWAY_TEAM_ID]
+        VAR AwayTeam =
+            LOOKUPVALUE (
+                'public vw_teams'[TEAM_NAME],
+                'public vw_teams'[TEAM_ID], AwayTeamID
+            )
+        VAR HomeScore =
+            'public vw_matches'[HOME_TEAM_SCORE]
+        VAR AwayScore =
+            'public vw_matches'[AWAY_TEAM_SCORE]
+        VAR StadiumName =
+            'public vw_matches'[STADIUM]
+        VAR MatchDateTime =
+            'public vw_matches'[DATE_TIME]
+        VAR HomeLogo =
+            LOOKUPVALUE (
+                'public vw_teams'[TEAM_URL],
+                'public vw_teams'[TEAM_ID], HomeTeamID
+            )
+        VAR AwayLogo =
+            LOOKUPVALUE (
+                'public vw_teams'[TEAM_URL],
+                'public vw_teams'[TEAM_ID], AwayTeamID
+            )
+        VAR RowColor =
+            IF ( CurrentMatchID = DetailMatchID, "#183873", "#0C2655" )
+
+        VAR HomeLogoHTML =
+            IF (
+                NOT ISBLANK ( HomeLogo )
+                    && HomeLogo <> "",
+                "<img src='" & HomeLogo
+                    & "' style='width:20px;height:20px;object-fit:contain;'/>",
+                "<span style='font-size:15px;'>&#9917;</span>"
+            )
+        VAR AwayLogoHTML =
+            IF (
+                NOT ISBLANK ( AwayLogo )
+                    && AwayLogo <> "",
+                "<img src='" & AwayLogo
+                    & "' style='width:20px;height:20px;object-fit:contain;'/>",
+                "<span style='font-size:15px;'>&#9917;</span>"
+            )
+        RETURN
+            "<div style='display:grid;grid-template-columns:58px 22px minmax(0,1fr) 46px minmax(0,1fr) 22px minmax(0,78px);align-items:center;gap:5px;min-height:31px;padding:2px 6px;background:"
+                & RowColor
+                & ";border-bottom:1px solid rgba(175,200,255,.14);font-family:Segoe UI,Arial,sans-serif;'>"
+                & "<div style='font-size:9px;line-height:11px;color:#AFC8FF;'>"
+                & FORMAT ( MatchDateTime, "dd MMM yyyy" )
+                & "<br>"
+                & FORMAT ( MatchDateTime, "HH:mm" )
+                & "</div>"
+                & "<div style='text-align:center;'>"
+                & HomeLogoHTML
+                & "</div>"
+                & "<div style='font-size:11px;line-height:13px;font-weight:700;color:#FFFFFF;'>"
+                & HomeTeam
+                & "</div>"
+                & "<div style='text-align:center;color:#FFFFFF;font-size:13px;font-weight:900;'>"
+                & FORMAT ( HomeScore, "0" )
+                & " - "
+                & FORMAT ( AwayScore, "0" )
+                & "</div>"
+                & "<div style='font-size:11px;line-height:13px;font-weight:700;color:#FFFFFF;'>"
+                & AwayTeam
+                & "</div>"
+                & "<div style='text-align:center;'>"
+                & AwayLogoHTML
+                & "</div>"
+                & "<div style='font-size:8px;line-height:10px;color:#9CB8E8;text-align:right;overflow:hidden;'>"
+                & StadiumName
+                & "</div></div>",
+
+        "",
+        'public vw_matches'[DATE_TIME], ASC,
+        'public vw_matches'[MATCH_ID], ASC
+    )
+
+VAR MatchRowsFinal =
+    IF (
+        MatchRowsHTML = "",
+        "<div style='padding:16px;text-align:center;font-size:12px;color:#9CB8E8;'>NO MATCHES FOUND</div>",
+        MatchRowsHTML
+    )
+
+VAR HeaderHTML =
+    "<div style='flex:none;height:56px;display:grid;grid-template-columns:150px minmax(0,1fr) 150px;align-items:center;padding:0 12px;background:linear-gradient(135deg,#06102E 0%,#0A2C68 48%,#06102E 100%);border-bottom:2px solid #2456A2;'>"
+        & "<div style='text-align:center;color:#FFFFFF;'>"
+        & "<div style='font-size:18px;line-height:20px;'>&#9917;</div>"
+        & "<div style='font-size:9px;letter-spacing:1px;font-weight:800;'>UEFA</div>"
+        & "<div style='font-size:10px;letter-spacing:.8px;font-weight:900;'>CHAMPIONS LEAGUE</div>"
+        & "</div>"
+        & "<div style='text-align:center;'>"
+        & "<div style='font-size:20px;font-weight:900;letter-spacing:.8px;color:#FFFFFF;'>MATCHDAY CONTROL CENTER</div>"
+        & "<div style='margin-top:2px;font-size:9px;letter-spacing:1px;color:#00D9FF;'>ALL MATCHES &#8226; RESULTS &#8226; GOALS &#8226; STADIUMS &#8226; KEY STATS</div>"
+        & "</div>"
+        & "<div style='text-align:right;'>"
+        & "<div style='font-size:21px;line-height:23px;font-weight:900;color:#00D9FF;'>"
+        & SeasonLabel
+        & "</div>"
+        & "<div style='font-size:10px;letter-spacing:1px;color:#AFC8FF;font-weight:800;'>LEAGUE PHASE</div>"
+        & "</div></div>"
+
+VAR NavButton =
+    "<span style='display:inline-block;min-width:42px;margin:0 3px;padding:3px 8px;line-height:14px;vertical-align:middle;text-align:center;border-radius:5px;border:1px solid #178BFF;background:#0B2452;color:#FFFFFF;font-size:11px;font-weight:800;'>"
+
+VAR ActiveNavButton =
+    "<span style='display:inline-block;min-width:42px;margin:0 3px;padding:3px 8px;line-height:14px;vertical-align:middle;text-align:center;border-radius:5px;border:1px solid #00D9FF;background:#00D9FF;color:#06102E;font-size:11px;font-weight:900;'>"
+
+VAR NavigationHTML =
+    "<div style='flex:none;height:30px;line-height:28px;text-align:center;background:#07143A;border-bottom:1px solid #2456A2;'>"
+        & CONCATENATEX (
+            GENERATESERIES ( 1, RoundCount ),
+            IF ( [Value] = RoundNumber, ActiveNavButton, NavButton ) & "MD" & [Value] & "</span>",
+            "",
+            [Value], ASC
+        )
+        & "</div>"
+
+VAR SidebarHTML =
+    "<div style='flex:none;padding:7px;background:#091B46;border:1px solid #2456A2;border-radius:8px;box-sizing:border-box;'>"
+        & "<div style='font-size:12px;font-weight:900;color:#00D9FF;margin-bottom:5px;'>FILTERS</div>"
+        & "<div style='margin-bottom:5px;padding:4px 7px;border:1px solid #2456A2;border-radius:6px;background:#0B2452;'>"
+        & "<div style='font-size:9px;color:#AFC8FF;'>Season</div>"
+        & "<div style='font-size:11px;color:#FFFFFF;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>"
+        & SeasonLabel
+        & "</div></div>"
+        & "<div style='margin-bottom:5px;padding:4px 7px;border:1px solid #2456A2;border-radius:6px;background:#0B2452;'>"
+        & "<div style='font-size:9px;color:#AFC8FF;'>Matchday</div>"
+        & "<div style='font-size:11px;color:#FFFFFF;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>"
+        & SelectedMatchday
+        & "</div></div>"
+        & "<div style='margin-bottom:5px;padding:4px 7px;border:1px solid #2456A2;border-radius:6px;background:#0B2452;'>"
+        & "<div style='font-size:9px;color:#AFC8FF;'>Team</div>"
+        & "<div style='font-size:11px;color:#FFFFFF;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>"
+        & COALESCE ( SelectedTeamName, "All" )
+        & "</div></div>"
+        & "<div style='margin-bottom:5px;padding:4px 7px;border:1px solid #2456A2;border-radius:6px;background:#0B2452;'>"
+        & "<div style='font-size:9px;color:#AFC8FF;'>Country</div>"
+        & "<div style='font-size:11px;color:#FFFFFF;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>"
+        & COALESCE ( SelectedCountry, "All" )
+        & "</div></div>"
+        & "</div>"
+
+VAR KPIHTML =
+    "<div style='flex:1;min-height:0;overflow:auto;padding:7px;background:#091B46;border:1px solid #2456A2;border-radius:8px;box-sizing:border-box;'>"
+        & "<div style='font-size:11px;font-weight:900;color:#00D9FF;margin-bottom:3px;'>KEY FIGURES ("
+        & SelectedMatchday
+        & ")</div>"
+        & "<div style='display:flex;justify-content:space-between;align-items:center;gap:4px;padding:5px 1px;border-bottom:1px solid rgba(175,200,255,.18);'><span style='color:#AFC8FF;font-size:10px;'>&#9917; Goals</span><b style='color:#FFFFFF;font-size:13px;'>"
+        & FORMAT ( TotalGoals, "#,##0" )
+        & "</b></div>"
+        & "<div style='display:flex;justify-content:space-between;align-items:center;gap:4px;padding:5px 1px;border-bottom:1px solid rgba(175,200,255,.18);'><span style='color:#AFC8FF;font-size:10px;'>&#9635; Matches</span><b style='color:#FFFFFF;font-size:13px;'>"
+        & FORMAT ( MatchCount, "#,##0" )
+        & "</b></div>"
+        & "<div style='display:flex;justify-content:space-between;align-items:center;gap:4px;padding:5px 1px;border-bottom:1px solid rgba(175,200,255,.18);'><span style='color:#AFC8FF;font-size:10px;'>&#128101; Fans</span><b style='color:#FFFFFF;font-size:13px;'>"
+        & IF ( TotalAttendance = 0, "N/A", FORMAT ( TotalAttendance, "#,##0" ) )
+        & "</b></div>"
+        & "<div style='display:flex;justify-content:space-between;align-items:center;gap:4px;padding:5px 1px;'><span style='color:#AFC8FF;font-size:10px;'>&#8599; Avg Goals</span><b style='color:#00D9FF;font-size:13px;'>"
+        & FORMAT ( AverageGoals, "0.00" )
+        & "</b></div>"
+        & "</div>"
+
+VAR MatchListHTML =
+    "<div style='display:flex;flex-direction:column;min-width:0;min-height:0;padding:7px;background:#091B46;border:1px solid #2456A2;border-radius:8px;box-sizing:border-box;overflow:hidden;'>"
+        & "<div style='flex:none;font-size:12px;font-weight:900;color:#00D9FF;padding:0 2px 5px;'>MATCH LIST ("
+        & SelectedMatchday
+        & ")</div>"
+        & "<div style='flex:none;display:grid;grid-template-columns:58px 22px minmax(0,1fr) 46px minmax(0,1fr) 22px minmax(0,78px);gap:5px;padding:4px 6px;background:#102D63;color:#AFC8FF;font-size:9px;font-weight:800;'>"
+        & "<span>Date</span><span></span><span>Home</span><span style='text-align:center;'>Score</span><span>Away</span><span></span><span style='text-align:right;'>Stadium</span></div>"
+        & "<div style='flex:1;min-height:0;overflow:auto;'>"
+        & MatchRowsFinal
+        & "</div></div>"
+
+VAR DetailHeroHTML =
+    "<div style='flex:none;padding:6px 8px;background:linear-gradient(135deg,#102C60,#07143A 70%);border:1px solid #2456A2;border-radius:8px;box-sizing:border-box;'>"
+        & "<div style='font-size:12px;font-weight:900;color:#00D9FF;margin-bottom:2px;'>MATCH DETAIL</div>"
+        & "<div style='display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:6px;text-align:center;'>"
+        & "<div>"
+        & IF (
+            NOT ISBLANK ( DetailHomeLogo )
+                && DetailHomeLogo <> "",
+            "<img src='" & DetailHomeLogo
+                & "' style='width:40px;height:40px;object-fit:contain;'/>",
+            "<div style='font-size:30px;'>&#9917;</div>"
+        )
+        & "<div style='margin-top:2px;color:#FFFFFF;font-size:11px;line-height:13px;font-weight:900;'>"
+        & COALESCE ( DetailHomeName, "Home Team" )
+        & "</div></div>"
+        & "<div>"
+        & "<div style='font-size:26px;line-height:30px;font-weight:900;color:#FFFFFF;'>"
+        & COALESCE ( FORMAT ( DetailHomeScore, "0" ), "0" )
+        & " - "
+        & COALESCE ( FORMAT ( DetailAwayScore, "0" ), "0" )
+        & "</div>"
+        & "<div style='color:#AFC8FF;font-size:9px;'>"
+        & IF (
+            ISBLANK ( DetailDateTime ),
+            "Date N/A",
+            FORMAT ( DetailDateTime, "dd MMM yyyy  HH:mm" )
+        )
+        & "</div>"
+        & "<div style='color:#FFFFFF;font-size:9px;font-weight:800;'>"
+        & COALESCE ( DetailStadium, "Stadium N/A" )
+        & "</div>"
+        & "</div>"
+
+        & "<div>"
+        & IF (
+            NOT ISBLANK ( DetailAwayLogo )
+                && DetailAwayLogo <> "",
+            "<img src='" & DetailAwayLogo
+                & "' style='width:40px;height:40px;object-fit:contain;'/>",
+            "<div style='font-size:30px;'>&#9917;</div>"
+        )
+        & "<div style='margin-top:2px;color:#FFFFFF;font-size:11px;line-height:13px;font-weight:900;'>"
+        & COALESCE ( DetailAwayName, "Away Team" )
+        & "</div></div></div></div>"
+
+
+
+VAR GoalsPanelHTML =
+    "<div style='flex:1;min-height:0;display:flex;flex-direction:column;padding:7px;background:#091B46;border:1px solid #2456A2;border-radius:8px;box-sizing:border-box;overflow:hidden;'>"
+        & "<div style='flex:none;font-size:12px;font-weight:900;color:#00D9FF;margin-bottom:5px;'>GOALS & ASSISTS</div>"
+        & "<div style='flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:5px;'>"
+        & "<div style='min-height:0;background:#07143A;border:1px solid #2456A2;overflow:auto;'>"
+        & "<div style='padding:3px 5px;background:#102D63;color:#FFFFFF;font-weight:900;font-size:11px;'>"
+        & COALESCE ( DetailHomeName, "Home Team" )
+        & " ("
+        & FORMAT ( DetailHomeScore, "0" )
+        & ")</div>"
+        & HomeGoalsFinal
+        & "</div>"
+        & "<div style='min-height:0;background:#07143A;border:1px solid #2456A2;overflow:auto;'>"
+        & "<div style='padding:3px 5px;background:#102D63;color:#FFFFFF;font-weight:900;font-size:11px;'>"
+        & COALESCE ( DetailAwayName, "Away Team" )
+        & " ("
+        & FORMAT ( DetailAwayScore, "0" )
+        & ")</div>"
+        & AwayGoalsFinal
+        & "</div></div></div>"
+
+RETURN
+    "<div style='width:100%;height:100vh;display:flex;flex-direction:column;background:#07143A;color:#FFFFFF;font-family:Segoe UI,Arial,sans-serif;overflow:hidden;box-sizing:border-box;'>"
+        & HeaderHTML
+        & NavigationHTML
+        & "<div style='flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,140px) minmax(0,1.35fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:7px;padding:7px;box-sizing:border-box;'>"
+        & "<div style='display:flex;flex-direction:column;gap:7px;min-height:0;'>"
+        & SidebarHTML
+        & KPIHTML
+        & "</div>"
+        & MatchListHTML
+        & "<div style='display:flex;flex-direction:column;gap:7px;min-width:0;min-height:0;'>"
+        & DetailHeroHTML
+        & GoalsPanelHTML
+        & "</div>"
+        & "</div></div>"

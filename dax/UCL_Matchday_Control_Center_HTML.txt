@@ -1,7 +1,7 @@
 ﻿UCL_Matchday_Control_Center_HTML = 
 VAR SeasonSelected =
     COALESCE (
-        SELECTEDVALUE ( 'public matches'[SEASON] ),
+        SELECTEDVALUE ( 'public vw_matches'[SEASON] ),
         "2024-2025"
     )
 
@@ -9,34 +9,34 @@ VAR SeasonLabel =
     SUBSTITUTE ( SeasonSelected, "-", "/" )
 
 VAR SelectedTeam =
-    SELECTEDVALUE ( 'public teams'[TEAM_NAME] )
+    SELECTEDVALUE ( 'public vw_teams'[TEAM_NAME] )
 
 VAR SelectedCountry =
-    SELECTEDVALUE ( 'public teams'[COUNTRY] )
+    SELECTEDVALUE ( 'public vw_teams'[COUNTRY] )
 
 VAR BaseMatches =
     FILTER (
-        ALLSELECTED ( 'public matches' ),
-        'public matches'[SEASON] = SeasonSelected
-            && 'public matches'[STAGE] = "League phase"
-            && NOT ISBLANK ( 'public matches'[MATCH_ID] )
-            && NOT ISBLANK ( 'public matches'[HOME_TEAM] )
-            && NOT ISBLANK ( 'public matches'[AWAY_TEAM] )
-            && NOT ISBLANK ( 'public matches'[DATE_TIME] )
+        ALLSELECTED ( 'public vw_matches' ),
+        'public vw_matches'[SEASON] = SeasonSelected
+            && 'public vw_matches'[STAGE] = "League phase"
+            && NOT ISBLANK ( 'public vw_matches'[MATCH_ID] )
+            && NOT ISBLANK ( 'public vw_matches'[HOME_TEAM_ID] )
+            && NOT ISBLANK ( 'public vw_matches'[AWAY_TEAM_ID] )
+            && NOT ISBLANK ( 'public vw_matches'[DATE_TIME] )
             && (
                 ISBLANK ( SelectedTeam )
-                    || 'public matches'[HOME_TEAM] = SelectedTeam
-                    || 'public matches'[AWAY_TEAM] = SelectedTeam
+                    || 'public vw_matches'[HOME_TEAM_ID] = SelectedTeam
+                    || 'public vw_matches'[AWAY_TEAM_ID] = SelectedTeam
             )
             && (
                 ISBLANK ( SelectedCountry )
                     || LOOKUPVALUE (
-                        'public teams'[COUNTRY],
-                        'public teams'[TEAM_NAME], 'public matches'[HOME_TEAM]
+                        'public vw_teams'[COUNTRY],
+                        'public vw_teams'[TEAM_NAME], 'public vw_matches'[HOME_TEAM_ID]
                     ) = SelectedCountry
                     || LOOKUPVALUE (
-                        'public teams'[COUNTRY],
-                        'public teams'[TEAM_NAME], 'public matches'[AWAY_TEAM]
+                        'public vw_teams'[COUNTRY],
+                        'public vw_teams'[TEAM_NAME], 'public vw_matches'[AWAY_TEAM_ID]
                     ) = SelectedCountry
             )
     )
@@ -46,7 +46,7 @@ VAR MatchesWithMatchday =
         BaseMatches,
         "__MATCHDAY",
             VAR MatchDate =
-                INT ( 'public matches'[DATE_TIME] )
+                INT ( 'public vw_matches'[DATE_TIME] )
             RETURN
                 SWITCH (
                     TRUE (),
@@ -71,14 +71,14 @@ VAR MatchesWithMatchday =
 
 VAR VisibleMinDate =
     MINX (
-        ALLSELECTED ( 'public matches' ),
-        INT ( 'public matches'[DATE_TIME] )
+        ALLSELECTED ( 'public vw_matches' ),
+        INT ( 'public vw_matches'[DATE_TIME] )
     )
 
 VAR VisibleMaxDate =
     MAXX (
-        ALLSELECTED ( 'public matches' ),
-        INT ( 'public matches'[DATE_TIME] )
+        ALLSELECTED ( 'public vw_matches' ),
+        INT ( 'public vw_matches'[DATE_TIME] )
     )
 
 VAR SelectedMatchday =
@@ -115,21 +115,21 @@ VAR MatchCount =
 VAR TotalGoals =
     SUMX (
         DisplayMatches,
-        COALESCE ( 'public matches'[HOME_TEAM_SCORE], 0 )
-            + COALESCE ( 'public matches'[AWAY_TEAM_SCORE], 0 )
+        COALESCE ( 'public vw_matches'[HOME_TEAM_SCORE], 0 )
+            + COALESCE ( 'public vw_matches'[AWAY_TEAM_SCORE], 0 )
     )
 
 VAR TotalAttendance =
     SUMX (
         DisplayMatches,
-        COALESCE ( 'public matches'[ATTENDANCE], 0 )
+        COALESCE ( 'public vw_matches'[ATTENDANCE], 0 )
     )
 
 VAR AverageGoals =
     DIVIDE ( TotalGoals, MatchCount )
 
 VAR SelectedMatchID =
-    SELECTEDVALUE ( 'public matches'[MATCH_ID] )
+    SELECTEDVALUE ( 'public vw_matches'[MATCH_ID] )
 
 VAR DetailMatch =
     TOPN (
@@ -137,59 +137,56 @@ VAR DetailMatch =
         FILTER (
             DisplayMatches,
             ISBLANK ( SelectedMatchID )
-                || 'public matches'[MATCH_ID] = SelectedMatchID
+                || 'public vw_matches'[MATCH_ID] = SelectedMatchID
         ),
-        'public matches'[DATE_TIME], ASC,
-        'public matches'[MATCH_ID], ASC
+        'public vw_matches'[DATE_TIME], ASC,
+        'public vw_matches'[MATCH_ID], ASC
     )
 
 VAR DetailMatchID =
-    MAXX ( DetailMatch, 'public matches'[MATCH_ID] )
+    MAXX ( DetailMatch, 'public vw_matches'[MATCH_ID] )
 
 VAR DetailHomeTeam =
-    MAXX ( DetailMatch, 'public matches'[HOME_TEAM] )
+    MAXX ( DetailMatch, 'public vw_matches'[HOME_TEAM_ID] )
 
 VAR DetailAwayTeam =
-    MAXX ( DetailMatch, 'public matches'[AWAY_TEAM] )
+    MAXX ( DetailMatch, 'public vw_matches'[AWAY_TEAM_ID] )
 
 VAR DetailHomeScore =
-    MAXX ( DetailMatch, 'public matches'[HOME_TEAM_SCORE] )
+    MAXX ( DetailMatch, 'public vw_matches'[HOME_TEAM_SCORE] )
 
 VAR DetailAwayScore =
-    MAXX ( DetailMatch, 'public matches'[AWAY_TEAM_SCORE] )
+    MAXX ( DetailMatch, 'public vw_matches'[AWAY_TEAM_SCORE] )
 
 VAR DetailDateTime =
-    MAXX ( DetailMatch, 'public matches'[DATE_TIME] )
+    MAXX ( DetailMatch, 'public vw_matches'[DATE_TIME] )
 
 VAR DetailStadium =
-    MAXX ( DetailMatch, 'public matches'[STADIUM] )
+    MAXX ( DetailMatch, 'public vw_matches'[STADIUM] )
 
 VAR DetailAttendance =
-    MAXX ( DetailMatch, 'public matches'[ATTENDANCE] )
+    MAXX ( DetailMatch, 'public vw_matches'[ATTENDANCE] )
 
 VAR DetailHomeLogo =
     LOOKUPVALUE (
-        'public teams'[TEAM_URL],
-        'public teams'[TEAM_NAME], DetailHomeTeam
+        'public vw_teams'[TEAM_URL],
+        'public vw_teams'[TEAM_NAME], DetailHomeTeam
     )
 
 VAR DetailAwayLogo =
     LOOKUPVALUE (
-        'public teams'[TEAM_URL],
-        'public teams'[TEAM_NAME], DetailAwayTeam
+        'public vw_teams'[TEAM_URL],
+        'public vw_teams'[TEAM_NAME], DetailAwayTeam
     )
 
 VAR DetailCapacity =
-    LOOKUPVALUE (
-        'public stadiums'[CAPACITY],
-        'public stadiums'[NAME], DetailStadium
-    )
+    BLANK ()
 
 VAR GoalRows =
     FILTER (
-        ALL ( 'public goals' ),
-        'public goals'[MATCH_ID] = DetailMatchID
-            && 'public goals'[SEASON] = SeasonSelected
+        ALL ( 'public vw_goals' ),
+        'public vw_goals'[MATCH_ID] = DetailMatchID
+            && 'public vw_goals'[SEASON] = SeasonSelected
     )
 
 VAR GoalRowsWithPlayers =
@@ -197,18 +194,18 @@ VAR GoalRowsWithPlayers =
         GoalRows,
         "__SCORER_NAME",
             LOOKUPVALUE (
-                'public players'[FULL_NAME],
-                'public players'[PLAYER_ID], 'public goals'[PID]
+                'public vw_players'[FULL_NAME],
+                'public vw_players'[PLAYER_ID], 'public vw_goals'[PID]
             ),
         "__ASSIST_NAME",
             LOOKUPVALUE (
-                'public players'[FULL_NAME],
-                'public players'[PLAYER_ID], 'public goals'[ASSIST]
+                'public vw_players'[FULL_NAME],
+                'public vw_players'[PLAYER_ID], 'public vw_goals'[ASSIST]
             ),
         "__SCORER_TEAM",
             LOOKUPVALUE (
-                'public players'[TEAM],
-                'public players'[PLAYER_ID], 'public goals'[PID]
+                'public vw_players'[TEAM],
+                'public vw_players'[PLAYER_ID], 'public vw_goals'[PID]
             )
     )
 
@@ -218,7 +215,7 @@ VAR GoalRowsEnriched =
         "__GOAL_TEAM",
             VAR ScorerTeam = [__SCORER_TEAM]
             VAR GoalDesc =
-                LOWER ( COALESCE ( 'public goals'[GOAL_DESC], "" ) )
+                LOWER ( COALESCE ( 'public vw_goals'[GOAL_DESC], "" ) )
             VAR IsOwnGoal =
                 CONTAINSSTRING ( GoalDesc, "own" )
                     || CONTAINSSTRING ( GoalDesc, "autogol" )
@@ -238,7 +235,7 @@ VAR GoalRowsEnriched =
                 ),
         "__TYPE_LABEL",
             VAR GoalDesc =
-                LOWER ( COALESCE ( 'public goals'[GOAL_DESC], "" ) )
+                LOWER ( COALESCE ( 'public vw_goals'[GOAL_DESC], "" ) )
             RETURN
                 SWITCH (
                     TRUE (),
@@ -284,7 +281,7 @@ VAR HomeGoalsHTML =
         RETURN
             "<div style='display:flex;gap:8px;align-items:flex-start;padding:7px 4px;border-bottom:1px solid rgba(175,200,255,.14);font-size:12px;'>"
                 & "<span style='min-width:38px;color:#00D9FF;font-weight:800;'>"
-                & FORMAT ( 'public goals'[DURATION], "0" )
+                & FORMAT ( 'public vw_goals'[DURATION], "0" )
                 & "'</span>"
                 & "<span style='color:#FFFFFF;'>вљЅ</span>"
                 & "<span style='flex:1;color:#FFFFFF;'>"
@@ -294,8 +291,8 @@ VAR HomeGoalsHTML =
                 & AssistText
                 & "</span></span></div>",
         "",
-        'public goals'[DURATION], ASC,
-        'public goals'[GOAL_ID], ASC
+        'public vw_goals'[DURATION], ASC,
+        'public vw_goals'[GOAL_ID], ASC
     )
 
 VAR AwayGoalsHTML =
@@ -321,7 +318,7 @@ VAR AwayGoalsHTML =
         RETURN
             "<div style='display:flex;gap:8px;align-items:flex-start;padding:7px 4px;border-bottom:1px solid rgba(175,200,255,.14);font-size:12px;'>"
                 & "<span style='min-width:38px;color:#FF4F68;font-weight:800;'>"
-                & FORMAT ( 'public goals'[DURATION], "0" )
+                & FORMAT ( 'public vw_goals'[DURATION], "0" )
                 & "'</span>"
                 & "<span style='color:#FFFFFF;'>вљЅ</span>"
                 & "<span style='flex:1;color:#FFFFFF;'>"
@@ -331,8 +328,8 @@ VAR AwayGoalsHTML =
                 & AssistText
                 & "</span></span></div>",
         "",
-        'public goals'[DURATION], ASC,
-        'public goals'[GOAL_ID], ASC
+        'public vw_goals'[DURATION], ASC,
+        'public vw_goals'[GOAL_ID], ASC
     )
 
 VAR HomeGoalsFinal =
@@ -353,34 +350,31 @@ VAR MatchRowsHTML =
     CONCATENATEX (
         DisplayMatches,
         VAR CurrentMatchID =
-            'public matches'[MATCH_ID]
+            'public vw_matches'[MATCH_ID]
         VAR HomeTeam =
-            'public matches'[HOME_TEAM]
+            'public vw_matches'[HOME_TEAM_ID]
         VAR AwayTeam =
-            'public matches'[AWAY_TEAM]
+            'public vw_matches'[AWAY_TEAM_ID]
         VAR HomeScore =
-            'public matches'[HOME_TEAM_SCORE]
+            'public vw_matches'[HOME_TEAM_SCORE]
         VAR AwayScore =
-            'public matches'[AWAY_TEAM_SCORE]
+            'public vw_matches'[AWAY_TEAM_SCORE]
         VAR StadiumName =
-            'public matches'[STADIUM]
+            'public vw_matches'[STADIUM]
         VAR MatchDateTime =
-            'public matches'[DATE_TIME]
+            'public vw_matches'[DATE_TIME]
         VAR HomeLogo =
             LOOKUPVALUE (
-                'public teams'[TEAM_URL],
-                'public teams'[TEAM_NAME], HomeTeam
+                'public vw_teams'[TEAM_URL],
+                'public vw_teams'[TEAM_NAME], HomeTeam
             )
         VAR AwayLogo =
             LOOKUPVALUE (
-                'public teams'[TEAM_URL],
-                'public teams'[TEAM_NAME], AwayTeam
+                'public vw_teams'[TEAM_URL],
+                'public vw_teams'[TEAM_NAME], AwayTeam
             )
         VAR Capacity =
-            LOOKUPVALUE (
-                'public stadiums'[CAPACITY],
-                'public stadiums'[NAME], StadiumName
-            )
+            BLANK ()
         VAR IsDetail =
             CurrentMatchID = DetailMatchID
         VAR RowColor =
@@ -391,7 +385,7 @@ VAR MatchRowsHTML =
                     MOD (
                         RANKX (
                             DisplayMatches,
-                            'public matches'[DATE_TIME],
+                            'public vw_matches'[DATE_TIME],
                             ,
                             ASC,
                             DENSE
@@ -454,8 +448,8 @@ VAR MatchRowsHTML =
                 )
                 & "</div></div>",
         "",
-        'public matches'[DATE_TIME], ASC,
-        'public matches'[MATCH_ID], ASC
+        'public vw_matches'[DATE_TIME], ASC,
+        'public vw_matches'[MATCH_ID], ASC
     )
 
 VAR MatchRowsFinal =
@@ -673,4 +667,6 @@ RETURN
         & StatsPanelHTML
         & "</div>"
         & "</div></div>"
+
+
 

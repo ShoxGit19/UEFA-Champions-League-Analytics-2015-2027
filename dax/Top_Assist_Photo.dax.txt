@@ -1,5 +1,5 @@
 Top Assist Photo =
-VAR SeasonSelected = SELECTEDVALUE ( 'public matches'[SEASON] )
-VAR PlayerAssists = ADDCOLUMNS ( ALL ( 'public players'[PLAYER_ID], 'public players'[FULL_NAME] ), "@Assists", VAR PlayerID = 'public players'[PLAYER_ID] RETURN COUNTROWS ( FILTER ( ALL ( 'public goals' ), 'public goals'[ASSIST] = PlayerID && NOT ISBLANK ( 'public goals'[ASSIST] ) && ( ISBLANK ( SeasonSelected ) || 'public goals'[SEASON] = SeasonSelected ) ) ) )
+VAR SeasonSelected = SELECTEDVALUE ( 'public vw_goals'[SEASON] )
+VAR PlayerAssists = ADDCOLUMNS ( ALL ( 'public vw_players'[PLAYER_ID], 'public vw_players'[FULL_NAME] ), "@Assists", VAR PlayerID = 'public vw_players'[PLAYER_ID] RETURN COUNTROWS ( FILTER ( ALL ( 'public vw_goals' ), 'public vw_goals'[ASSIST] = PlayerID && NOT ISBLANK ( 'public vw_goals'[ASSIST] ) && ( ISBLANK ( SeasonSelected ) || 'public vw_goals'[SEASON] = SeasonSelected ) ) ) )
 VAR Leader = TOPN ( 1, FILTER ( PlayerAssists, [@Assists] > 0 ), [@Assists], DESC, 'public players'[FULL_NAME], ASC )
-RETURN MAXX ( Leader, CALCULATE ( MAX ( 'public players'[player_url] ) ) )
+RETURN MAXX ( Leader, CALCULATE ( MAX ( 'public vw_players'[player_url] ) ) )

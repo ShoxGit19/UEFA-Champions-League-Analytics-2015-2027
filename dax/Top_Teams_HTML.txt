@@ -1,58 +1,60 @@
 ﻿Top_Teams_HTML = 
 VAR SeasonToShow =
     COALESCE(
-        SELECTEDVALUE('public matches'[SEASON]),
+        SELECTEDVALUE('public vw_matches'[SEASON]),
         MAXX(
             FILTER(
-                ALL('public matches'),
-                NOT ISBLANK('public matches'[HOME_TEAM_SCORE])
-                    && NOT ISBLANK('public matches'[AWAY_TEAM_SCORE])
+                ALL('public vw_matches'),
+                NOT ISBLANK('public vw_matches'[HOME_TEAM_SCORE])
+                    && NOT ISBLANK('public vw_matches'[AWAY_TEAM_SCORE])
             ),
-            'public matches'[SEASON]
+            'public vw_matches'[SEASON]
         )
     )
 
 VAR Games =
     FILTER(
-        ALL('public matches'),
-        'public matches'[SEASON] = SeasonToShow
-            && 'public matches'[STAGE] = "League phase"
-            && NOT ISBLANK('public matches'[HOME_TEAM_SCORE])
-            && NOT ISBLANK('public matches'[AWAY_TEAM_SCORE])
+        ALL('public vw_matches'),
+        'public vw_matches'[SEASON] = SeasonToShow
+            && 'public vw_matches'[STAGE] = "League phase"
+            && NOT ISBLANK('public vw_matches'[HOME_TEAM_SCORE])
+            && NOT ISBLANK('public vw_matches'[AWAY_TEAM_SCORE])
     )
 
 VAR TeamStats =
     ADDCOLUMNS(
-        VALUES('public teams'[TEAM_NAME]),
+        SUMMARIZE ( ALLSELECTED ( 'public vw_teams' ), 'public vw_teams'[TEAM_ID], 'public vw_teams'[TEAM_NAME], 'public vw_teams'[TEAM_URL] ),
 
         "@Logo",
             CALCULATE(
-                SELECTEDVALUE('public teams'[TEAM_URL])
+                SELECTEDVALUE('public vw_teams'[TEAM_URL])
             ),
 
         "@Played",
-            VAR TeamName = 'public teams'[TEAM_NAME]
+            VAR TeamName = 'public vw_teams'[TEAM_NAME]
+            VAR TeamID = 'public vw_teams'[TEAM_ID]
             RETURN
                 COUNTROWS(
                     FILTER(
                         Games,
-                        'public matches'[HOME_TEAM] = TeamName
-                            || 'public matches'[AWAY_TEAM] = TeamName
+                        'public vw_matches'[HOME_TEAM_ID] = TeamID
+                            || 'public vw_matches'[AWAY_TEAM_ID] = TeamID
                     )
                 ),
 
         "@GF",
-            VAR TeamName = 'public teams'[TEAM_NAME]
+            VAR TeamName = 'public vw_teams'[TEAM_NAME]
+            VAR TeamID = 'public vw_teams'[TEAM_ID]
             RETURN
                 COALESCE(
                     SUMX(
                         Games,
                         SWITCH(
                             TRUE(),
-                            'public matches'[HOME_TEAM] = TeamName,
-                                'public matches'[HOME_TEAM_SCORE],
-                            'public matches'[AWAY_TEAM] = TeamName,
-                                'public matches'[AWAY_TEAM_SCORE],
+                            'public vw_matches'[HOME_TEAM_ID] = TeamID,
+                                'public vw_matches'[HOME_TEAM_SCORE],
+                            'public vw_matches'[AWAY_TEAM_ID] = TeamID,
+                                'public vw_matches'[AWAY_TEAM_SCORE],
                             0
                         )
                     ),
@@ -60,17 +62,18 @@ VAR TeamStats =
                 ),
 
         "@GA",
-            VAR TeamName = 'public teams'[TEAM_NAME]
+            VAR TeamName = 'public vw_teams'[TEAM_NAME]
+            VAR TeamID = 'public vw_teams'[TEAM_ID]
             RETURN
                 COALESCE(
                     SUMX(
                         Games,
                         SWITCH(
                             TRUE(),
-                            'public matches'[HOME_TEAM] = TeamName,
-                                'public matches'[AWAY_TEAM_SCORE],
-                            'public matches'[AWAY_TEAM] = TeamName,
-                                'public matches'[HOME_TEAM_SCORE],
+                            'public vw_matches'[HOME_TEAM_ID] = TeamID,
+                                'public vw_matches'[AWAY_TEAM_SCORE],
+                            'public vw_matches'[AWAY_TEAM_ID] = TeamID,
+                                'public vw_matches'[HOME_TEAM_SCORE],
                             0
                         )
                     ),
@@ -78,17 +81,18 @@ VAR TeamStats =
                 ),
 
         "@PTS",
-            VAR TeamName = 'public teams'[TEAM_NAME]
+            VAR TeamName = 'public vw_teams'[TEAM_NAME]
+            VAR TeamID = 'public vw_teams'[TEAM_ID]
             RETURN
                 COALESCE(
                     SUMX(
                         Games,
                         SWITCH(
                             TRUE(),
-                            'public matches'[HOME_TEAM] = TeamName,
-                                'public matches'[HOME_POINT],
-                            'public matches'[AWAY_TEAM] = TeamName,
-                                'public matches'[AWAY_POINT],
+                            'public vw_matches'[HOME_TEAM_ID] = TeamID,
+                                'public vw_matches'[HOME_POINT],
+                            'public vw_matches'[AWAY_TEAM_ID] = TeamID,
+                                'public vw_matches'[AWAY_POINT],
                             0
                         )
                     ),
@@ -113,7 +117,7 @@ VAR Ranked =
         [@PTS], DESC,
         [@GD], DESC,
         [@GF], DESC,
-        'public teams'[TEAM_NAME], ASC
+        'public vw_teams'[TEAM_NAME], ASC
     )
 
 VAR MaxGF =
@@ -126,7 +130,8 @@ VAR Body =
     CONCATENATEX(
         Ranked,
 
-        VAR TeamName = 'public teams'[TEAM_NAME]
+        VAR TeamName = 'public vw_teams'[TEAM_NAME]
+            VAR TeamID = 'public vw_teams'[TEAM_ID]
         VAR Logo = [@Logo]
         VAR GF = [@GF]
         VAR GA = [@GA]
@@ -152,7 +157,7 @@ VAR Body =
                                 [@PTS] = PTS
                                     && [@GD] = GD
                                     && [@GF] = GF
-                                    && 'public teams'[TEAM_NAME] < TeamName
+                                    && 'public vw_teams'[TEAM_NAME] < TeamName
                             )
                     )
                 )
@@ -307,7 +312,7 @@ VAR Body =
         [@PTS], DESC,
         [@GD], DESC,
         [@GF], DESC,
-        'public teams'[TEAM_NAME], ASC
+        'public vw_teams'[TEAM_NAME], ASC
     )
 
 RETURN
@@ -364,4 +369,6 @@ RETURN
         "">GF: scored | GA: conceded | GD: difference</div>"
 
     & "</div>"
+
+
 

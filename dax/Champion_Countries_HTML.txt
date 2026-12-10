@@ -1,0 +1,54 @@
+Champion Countries HTML =
+VAR TopLimit = 10
+VAR CountryData =
+    FILTER (
+        SUMMARIZE (
+            FILTER (
+                ALLSELECTED ( 'public vw_teams' ),
+                NOT ISBLANK ( 'public vw_teams'[COUNTRY] )
+                    && 'public vw_teams'[COUNTRY] <> ""
+            ),
+            'public vw_teams'[COUNTRY],
+            "@ClubCount", CALCULATE ( DISTINCTCOUNT ( 'public vw_teams'[TEAM_NAME] ) ),
+            "@TitleCount",
+                VAR CountryName = 'public vw_teams'[COUNTRY]
+                RETURN
+                    COUNTROWS (
+                        FILTER (
+                            ALL ( 'public vw_ucl_season_winners' ),
+                            LOOKUPVALUE (
+                                'public vw_teams'[COUNTRY],
+                                'public vw_teams'[TEAM_NAME],
+                                'public vw_ucl_season_winners'[team_name]
+                            ) = CountryName
+                        )
+                    )
+        ),
+        [@TitleCount] > 0
+    )
+VAR TopCountries = TOPN ( TopLimit, CountryData, [@TitleCount], DESC, [@ClubCount], DESC, 'public vw_teams'[COUNTRY], ASC )
+VAR MaximumTitles = MAXX ( TopCountries, [@TitleCount] )
+VAR CountryRows =
+    CONCATENATEX (
+        TopCountries,
+        VAR CountryName = 'public vw_teams'[COUNTRY]
+        VAR ClubCount = [@ClubCount]
+        VAR TitleCount = [@TitleCount]
+        VAR BarWidth = DIVIDE ( TitleCount, MaximumTitles, 0 ) * 100
+        RETURN
+            "<div style='display:grid;grid-template-columns:160px 1fr 60px 55px;align-items:center;gap:10px;min-height:28px;margin-bottom:8px;font-family:Arial,sans-serif;'>"
+                & "<div title='" & CountryName & "' style='color:#FFFFFF;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>" & CountryName & "</div>"
+                & "<div style='width:100%;height:17px;background:#111F59;border-radius:9px;overflow:hidden;'><div style='width:" & FORMAT ( BarWidth, "0.0" ) & "%;height:100%;border-radius:9px;background:linear-gradient(90deg,#20D5FF,#3B82F6,#7C3AED);'></div></div>"
+                & "<div style='color:#C7D2FE;font-size:12px;text-align:right;'>" & FORMAT ( ClubCount, "0" ) & "</div>"
+                & "<div style='color:#FFFFFF;font-size:13px;font-weight:bold;text-align:right;'>" & FORMAT ( TitleCount, "0" ) & "</div></div>",
+        "", [@TitleCount], DESC, [@ClubCount], DESC, 'public vw_teams'[COUNTRY], ASC
+    )
+RETURN
+    IF (
+        COUNTROWS ( TopCountries ) = 0,
+        "<div style='padding:20px;background:#07133D;color:#FFFFFF;font-family:Arial,sans-serif;'>No championship data available</div>",
+        "<div style='width:100%;height:100%;padding:16px 20px;box-sizing:border-box;background:linear-gradient(145deg,#0D1B5E,#07133D);border:1px solid #2746A8;border-radius:14px;font-family:Arial,sans-serif;overflow:hidden;'>"
+            & "<div style='color:#FFFFFF;font-size:14px;font-weight:bold;text-align:center;margin:2px 0 12px;'>CHAMPION COUNTRIES</div>"
+            & "<div style='display:grid;grid-template-columns:160px 1fr 60px 55px;gap:10px;color:#94A3B8;font-size:10px;font-weight:bold;text-transform:uppercase;margin-bottom:12px;'><div>Country</div><div>Title Performance</div><div style='text-align:right;'>Clubs</div><div style='text-align:right;'>Titles</div></div>"
+            & CountryRows & "</div>"
+    )

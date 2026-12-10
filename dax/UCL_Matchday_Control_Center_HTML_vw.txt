@@ -1,0 +1,30 @@
+UCL_Matchday_Control_Center_HTML =
+VAR SeasonSelected = COALESCE ( SELECTEDVALUE ( 'public vw_matches'[SEASON] ), "2024-2025" )
+VAR SelectedTeamID = SELECTEDVALUE ( 'public vw_teams'[TEAM_ID] )
+VAR SelectedCountry = SELECTEDVALUE ( 'public vw_teams'[COUNTRY] )
+VAR BaseMatches =
+    FILTER (
+        ALLSELECTED ( 'public vw_matches' ),
+        'public vw_matches'[SEASON] = SeasonSelected
+            && 'public vw_matches'[STAGE] = "League phase"
+            && NOT ISBLANK ( 'public vw_matches'[DATE_TIME] )
+            && ( ISBLANK ( SelectedTeamID ) || 'public vw_matches'[HOME_TEAM_ID] = SelectedTeamID || 'public vw_matches'[AWAY_TEAM_ID] = SelectedTeamID )
+            && ( ISBLANK ( SelectedCountry ) || LOOKUPVALUE ( 'public vw_teams'[COUNTRY], 'public vw_teams'[TEAM_ID], 'public vw_matches'[HOME_TEAM_ID] ) = SelectedCountry || LOOKUPVALUE ( 'public vw_teams'[COUNTRY], 'public vw_teams'[TEAM_ID], 'public vw_matches'[AWAY_TEAM_ID] ) = SelectedCountry )
+    )
+VAR MatchCount = COUNTROWS ( BaseMatches )
+VAR TotalGoals = SUMX ( BaseMatches, COALESCE ( 'public vw_matches'[HOME_TEAM_SCORE], 0 ) + COALESCE ( 'public vw_matches'[AWAY_TEAM_SCORE], 0 ) )
+VAR TotalAttendance = SUMX ( BaseMatches, COALESCE ( 'public vw_matches'[ATTENDANCE], 0 ) )
+VAR RowsHTML =
+    CONCATENATEX (
+        BaseMatches,
+        VAR HomeID = 'public vw_matches'[HOME_TEAM_ID]
+        VAR AwayID = 'public vw_matches'[AWAY_TEAM_ID]
+        VAR HomeName = LOOKUPVALUE ( 'public vw_teams'[TEAM_NAME], 'public vw_teams'[TEAM_ID], HomeID )
+        VAR AwayName = LOOKUPVALUE ( 'public vw_teams'[TEAM_NAME], 'public vw_teams'[TEAM_ID], AwayID )
+        VAR HomeLogo = LOOKUPVALUE ( 'public vw_teams'[TEAM_URL], 'public vw_teams'[TEAM_ID], HomeID )
+        VAR AwayLogo = LOOKUPVALUE ( 'public vw_teams'[TEAM_URL], 'public vw_teams'[TEAM_ID], AwayID )
+        RETURN "<div style='display:grid;grid-template-columns:80px 26px 1fr 70px 1fr 26px;align-items:center;gap:7px;padding:8px;background:#0D2858;color:#FFFFFF;border-bottom:1px solid #274176;font-family:Arial;'><span style='font-size:10px;color:#AFC8FF;'>" & FORMAT ( 'public vw_matches'[DATE_TIME], "dd MMM HH:mm" ) & "</span><span>" & IF ( NOT ISBLANK ( HomeLogo ), "<img src='" & HomeLogo & "' style='width:23px;height:23px;object-fit:contain;'/>", "⚽" ) & "</span><b>" & HomeName & "</b><strong style='text-align:center;">" & FORMAT ( 'public vw_matches'[HOME_TEAM_SCORE], "0" ) & " - " & FORMAT ( 'public vw_matches'[AWAY_TEAM_SCORE], "0" ) & "</strong><b>" & AwayName & "</b><span>" & IF ( NOT ISBLANK ( AwayLogo ), "<img src='" & AwayLogo & "' style='width:23px;height:23px;object-fit:contain;'/>", "⚽" ) & "</span></div>",
+        "", 'public vw_matches'[DATE_TIME], ASC, 'public vw_matches'[MATCH_ID], ASC
+    )
+RETURN
+    "<div style='width:100%;height:100%;overflow:auto;background:#07143A;color:#FFFFFF;font-family:Segoe UI,Arial,sans-serif;padding:14px;box-sizing:border-box;'><h2 style='color:#00D9FF;margin:0 0 12px;'>MATCHDAY CONTROL CENTER</h2><div style='display:flex;gap:10px;margin-bottom:12px;'><span style='padding:8px;background:#0B2452;border:1px solid #2456A2;'>Season: " & SeasonSelected & "</span><span style='padding:8px;background:#0B2452;border:1px solid #2456A2;'>Matches: " & FORMAT ( MatchCount, "#,0" ) & "</span><span style='padding:8px;background:#0B2452;border:1px solid #2456A2;'>Goals: " & FORMAT ( TotalGoals, "#,0" ) & "</span><span style='padding:8px;background:#0B2452;border:1px solid #2456A2;'>Attendance: " & IF ( TotalAttendance = 0, "N/A", FORMAT ( TotalAttendance, "#,0" ) ) & "</span></div>" & IF ( MatchCount = 0, "<div style='padding:24px;text-align:center;'>NO MATCHES FOUND</div>", RowsHTML ) & "</div>"

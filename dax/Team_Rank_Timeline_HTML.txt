@@ -1,23 +1,23 @@
 ﻿Team_Rank_Timeline_HTML = 
 VAR SelectedSeasonRaw =
-    SELECTEDVALUE ( 'public matches'[SEASON] )
+    SELECTEDVALUE ( 'public vw_matches'[SEASON] )
 
 VAR FallbackSeason =
     CONCATENATEX (
         TOPN (
             1,
             FILTER (
-                ALL ( 'public matches' ),
-                'public matches'[STAGE] = "League phase"
-                    && NOT ISBLANK ( 'public matches'[HOME_TEAM_SCORE] )
-                    && NOT ISBLANK ( 'public matches'[AWAY_TEAM_SCORE] )
-                    && NOT ISBLANK ( 'public matches'[DATE_TIME] )
+                ALL ( 'public vw_matches' ),
+                'public vw_matches'[STAGE] = "League phase"
+                    && NOT ISBLANK ( 'public vw_matches'[HOME_TEAM_SCORE] )
+                    && NOT ISBLANK ( 'public vw_matches'[AWAY_TEAM_SCORE] )
+                    && NOT ISBLANK ( 'public vw_matches'[DATE_TIME] )
             ),
-            'public matches'[SEASON], DESC,
-            'public matches'[DATE_TIME], DESC,
-            'public matches'[MATCH_ID], DESC
+            'public vw_matches'[SEASON], DESC,
+            'public vw_matches'[DATE_TIME], DESC,
+            'public vw_matches'[MATCH_ID], DESC
         ),
-        'public matches'[SEASON],
+        'public vw_matches'[SEASON],
         ""
     )
 
@@ -32,22 +32,22 @@ VAR SeasonLabel =
 
 VAR Fixtures =
     FILTER (
-        ALL ( 'public matches' ),
-        SUBSTITUTE ( 'public matches'[SEASON], "/", "-" ) = SeasonKey
-            && 'public matches'[STAGE] = "League phase"
-            && NOT ISBLANK ( 'public matches'[HOME_TEAM] )
-            && NOT ISBLANK ( 'public matches'[AWAY_TEAM] )
-            && 'public matches'[HOME_TEAM] <> ""
-            && 'public matches'[AWAY_TEAM] <> ""
+        ALL ( 'public vw_matches' ),
+        SUBSTITUTE ( 'public vw_matches'[SEASON], "/", "-" ) = SeasonKey
+            && 'public vw_matches'[STAGE] = "League phase"
+            && NOT ISBLANK ( 'public vw_matches'[HOME_TEAM_ID] )
+            && NOT ISBLANK ( 'public vw_matches'[AWAY_TEAM_ID] )
+            && 'public vw_matches'[HOME_TEAM_ID] <> ""
+            && 'public vw_matches'[AWAY_TEAM_ID] <> ""
     )
 
 VAR Played =
     FILTER (
         Fixtures,
-        NOT ISBLANK ( 'public matches'[HOME_TEAM_SCORE] )
-            && NOT ISBLANK ( 'public matches'[AWAY_TEAM_SCORE] )
-            && NOT ISBLANK ( 'public matches'[DATE_TIME] )
-            && NOT ISBLANK ( 'public matches'[MATCH_ID] )
+        NOT ISBLANK ( 'public vw_matches'[HOME_TEAM_SCORE] )
+            && NOT ISBLANK ( 'public vw_matches'[AWAY_TEAM_SCORE] )
+            && NOT ISBLANK ( 'public vw_matches'[DATE_TIME] )
+            && NOT ISBLANK ( 'public vw_matches'[MATCH_ID] )
     )
 
 VAR AllClubs =
@@ -56,11 +56,11 @@ VAR AllClubs =
             UNION (
                 SELECTCOLUMNS (
                     Fixtures,
-                    "Club", 'public matches'[HOME_TEAM]
+                    "Club", 'public vw_matches'[HOME_TEAM_ID]
                 ),
                 SELECTCOLUMNS (
                     Fixtures,
-                    "Club", 'public matches'[AWAY_TEAM]
+                    "Club", 'public vw_matches'[AWAY_TEAM_ID]
                 )
             ),
             NOT ISBLANK ( [Club] )
@@ -82,13 +82,13 @@ VAR FinalStats =
                     SUMX (
                         FILTER (
                             Played,
-                            'public matches'[HOME_TEAM] = ThisClub
-                                || 'public matches'[AWAY_TEAM] = ThisClub
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub
+                                || 'public vw_matches'[AWAY_TEAM_ID] = ThisClub
                         ),
                         IF (
-                            'public matches'[HOME_TEAM] = ThisClub,
-                            'public matches'[HOME_POINT],
-                            'public matches'[AWAY_POINT]
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub,
+                            'public vw_matches'[HOME_POINT],
+                            'public vw_matches'[AWAY_POINT]
                         )
                     ),
                     0
@@ -101,13 +101,13 @@ VAR FinalStats =
                     SUMX (
                         FILTER (
                             Played,
-                            'public matches'[HOME_TEAM] = ThisClub
-                                || 'public matches'[AWAY_TEAM] = ThisClub
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub
+                                || 'public vw_matches'[AWAY_TEAM_ID] = ThisClub
                         ),
                         IF (
-                            'public matches'[HOME_TEAM] = ThisClub,
-                            'public matches'[HOME_TEAM_SCORE],
-                            'public matches'[AWAY_TEAM_SCORE]
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub,
+                            'public vw_matches'[HOME_TEAM_SCORE],
+                            'public vw_matches'[AWAY_TEAM_SCORE]
                         )
                     ),
                     0
@@ -120,13 +120,13 @@ VAR FinalStats =
                     SUMX (
                         FILTER (
                             Played,
-                            'public matches'[HOME_TEAM] = ThisClub
-                                || 'public matches'[AWAY_TEAM] = ThisClub
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub
+                                || 'public vw_matches'[AWAY_TEAM_ID] = ThisClub
                         ),
                         IF (
-                            'public matches'[HOME_TEAM] = ThisClub,
-                            'public matches'[AWAY_TEAM_SCORE],
-                            'public matches'[HOME_TEAM_SCORE]
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub,
+                            'public vw_matches'[AWAY_TEAM_SCORE],
+                            'public vw_matches'[HOME_TEAM_SCORE]
                         )
                     ),
                     0
@@ -154,16 +154,21 @@ VAR ClubDetails =
 
         "@Titles",
             VAR ThisClub = [Club]
-            RETURN
-                COALESCE (
-                    MAXX (
-                        FILTER (
-                            ALL ( 'public teams' ),
-                            'public teams'[TEAM_NAME] = ThisClub
-                        ),
-                        'public teams'[UCL_TITLES]
+            VAR ThisClubName =
+                MAXX (
+                    FILTER (
+                        ALL ( 'public vw_teams' ),
+                        'public vw_teams'[TEAM_ID] = ThisClub
                     ),
-                    0
+                    'public vw_teams'[TEAM_NAME]
+                )
+            RETURN
+                COUNTROWS (
+                    FILTER (
+                        ALL ( 'public vw_ucl_season_winners' ),
+                        LOWER ( TRIM ( 'public vw_ucl_season_winners'[team_name] ) )
+                            = LOWER ( TRIM ( ThisClubName ) )
+                    )
                 ),
 
         "@Logo",
@@ -171,10 +176,10 @@ VAR ClubDetails =
             RETURN
                 MAXX (
                     FILTER (
-                        ALL ( 'public teams' ),
-                        'public teams'[TEAM_NAME] = ThisClub
+                        ALL ( 'public vw_teams' ),
+                        'public vw_teams'[TEAM_ID] = ThisClub
                     ),
-                    'public teams'[TEAM_URL]
+                    'public vw_teams'[TEAM_URL]
                 )
     )
 
@@ -189,8 +194,8 @@ VAR LastRound =
                     COUNTROWS (
                         FILTER (
                             Played,
-                            'public matches'[HOME_TEAM] = ThisClub
-                                || 'public matches'[AWAY_TEAM] = ThisClub
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub
+                                || 'public vw_matches'[AWAY_TEAM_ID] = ThisClub
                         )
                     )
             ),
@@ -222,20 +227,20 @@ VAR Scores =
                     ThisRound,
                     FILTER (
                         Played,
-                        'public matches'[HOME_TEAM] = ThisClub
-                            || 'public matches'[AWAY_TEAM] = ThisClub
+                        'public vw_matches'[HOME_TEAM_ID] = ThisClub
+                            || 'public vw_matches'[AWAY_TEAM_ID] = ThisClub
                     ),
-                    'public matches'[DATE_TIME], ASC,
-                    'public matches'[MATCH_ID], ASC
+                    'public vw_matches'[DATE_TIME], ASC,
+                    'public vw_matches'[MATCH_ID], ASC
                 )
             RETURN
                 COALESCE (
                     SUMX (
                         Games,
                         IF (
-                            'public matches'[HOME_TEAM] = ThisClub,
-                            'public matches'[HOME_POINT],
-                            'public matches'[AWAY_POINT]
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub,
+                            'public vw_matches'[HOME_POINT],
+                            'public vw_matches'[AWAY_POINT]
                         )
                     ),
                     0
@@ -249,20 +254,20 @@ VAR Scores =
                     ThisRound,
                     FILTER (
                         Played,
-                        'public matches'[HOME_TEAM] = ThisClub
-                            || 'public matches'[AWAY_TEAM] = ThisClub
+                        'public vw_matches'[HOME_TEAM_ID] = ThisClub
+                            || 'public vw_matches'[AWAY_TEAM_ID] = ThisClub
                     ),
-                    'public matches'[DATE_TIME], ASC,
-                    'public matches'[MATCH_ID], ASC
+                    'public vw_matches'[DATE_TIME], ASC,
+                    'public vw_matches'[MATCH_ID], ASC
                 )
             RETURN
                 COALESCE (
                     SUMX (
                         Games,
                         IF (
-                            'public matches'[HOME_TEAM] = ThisClub,
-                            'public matches'[HOME_TEAM_SCORE],
-                            'public matches'[AWAY_TEAM_SCORE]
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub,
+                            'public vw_matches'[HOME_TEAM_SCORE],
+                            'public vw_matches'[AWAY_TEAM_SCORE]
                         )
                     ),
                     0
@@ -276,20 +281,20 @@ VAR Scores =
                     ThisRound,
                     FILTER (
                         Played,
-                        'public matches'[HOME_TEAM] = ThisClub
-                            || 'public matches'[AWAY_TEAM] = ThisClub
+                        'public vw_matches'[HOME_TEAM_ID] = ThisClub
+                            || 'public vw_matches'[AWAY_TEAM_ID] = ThisClub
                     ),
-                    'public matches'[DATE_TIME], ASC,
-                    'public matches'[MATCH_ID], ASC
+                    'public vw_matches'[DATE_TIME], ASC,
+                    'public vw_matches'[MATCH_ID], ASC
                 )
             RETURN
                 COALESCE (
                     SUMX (
                         Games,
                         IF (
-                            'public matches'[HOME_TEAM] = ThisClub,
-                            'public matches'[AWAY_TEAM_SCORE],
-                            'public matches'[HOME_TEAM_SCORE]
+                            'public vw_matches'[HOME_TEAM_ID] = ThisClub,
+                            'public vw_matches'[AWAY_TEAM_SCORE],
+                            'public vw_matches'[HOME_TEAM_SCORE]
                         )
                     ),
                     0
@@ -420,8 +425,34 @@ VAR TeamsStyled =
     ADDCOLUMNS (
         InitialRanking,
 
+        "@TeamName",
+            VAR ThisClub = [Club]
+            RETURN
+                COALESCE (
+                    MAXX (
+                        FILTER (
+                            ALL ( 'public vw_teams' ),
+                            'public vw_teams'[TEAM_ID] = ThisClub
+                        ),
+                        'public vw_teams'[TEAM_NAME]
+                    ),
+                    ThisClub
+                ),
+
         "@Color",
-            VAR ThisClub = LOWER ( [Club] )
+            VAR ThisClub =
+                LOWER (
+                    COALESCE (
+                        MAXX (
+                            FILTER (
+                                ALL ( 'public vw_teams' ),
+                                'public vw_teams'[TEAM_ID] = [Club]
+                            ),
+                            'public vw_teams'[TEAM_NAME]
+                        ),
+                        [Club]
+                    )
+                )
             VAR ThisRank = [@InitialRank]
             VAR Hue =
                 MOD (
@@ -478,7 +509,7 @@ VAR TeamsStyled =
                     CONTAINSSTRING ( ThisClub, "atletico" ),
                         "#F46777",
 
-                    CONTAINSSTRING ( ThisClub, "atlГ©tico" ),
+                    CONTAINSSTRING ( ThisClub, "atlético" ),
                         "#F46777",
 
                     CONTAINSSTRING ( ThisClub, "juventus" ),
@@ -536,6 +567,7 @@ VAR Legend =
         TeamsStyled,
 
         VAR ThisClub = [Club]
+        VAR TeamName = [@TeamName]
         VAR Logo = [@Logo]
         VAR Titles = [@Titles]
         VAR RankNo = [@InitialRank]
@@ -546,7 +578,7 @@ VAR Legend =
                 SUBSTITUTE (
                     SUBSTITUTE (
                         SUBSTITUTE (
-                            ThisClub,
+                            TeamName,
                             "&", "&amp;"
                         ),
                         "<", "&lt;"
@@ -568,7 +600,7 @@ VAR Legend =
                     "<img src='"
                         & Logo
                         & "' style='width:22px;height:22px;flex:0 0 22px;object-fit:contain;'/>",
-                    "<span style='width:22px;'>вљЅ</span>"
+                    "<span style='width:22px;'>⚽</span>"
                 )
                 & "<span style='width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:"
                 & Color
@@ -669,8 +701,8 @@ VAR Lines =
             COUNTROWS (
                 FILTER (
                     Played,
-                    'public matches'[HOME_TEAM] = ThisClub
-                        || 'public matches'[AWAY_TEAM] = ThisClub
+                    'public vw_matches'[HOME_TEAM_ID] = ThisClub
+                        || 'public vw_matches'[AWAY_TEAM_ID] = ThisClub
                 )
             )
 
@@ -935,4 +967,6 @@ RETURN
             & "</div>"
             & "</div>"
     )
+
+
 

@@ -1,0 +1,35 @@
+Professional Player Rankings HTML =
+VAR PlayerStats =
+    ADDCOLUMNS (
+        SUMMARIZE ( ALLSELECTED ( 'public vw_players' ), 'public vw_players'[PLAYER_ID], 'public vw_players'[FULL_NAME], 'public vw_players'[player_url] ),
+        "__Goals", VAR PlayerID = 'public vw_players'[PLAYER_ID] RETURN COUNTROWS ( FILTER ( ALL ( 'public vw_goals' ), 'public vw_goals'[PID] = PlayerID && LOWER ( COALESCE ( 'public vw_goals'[GOAL_DESC], "" ) ) <> "own goal" ) ),
+        "__Assists", VAR PlayerID = 'public vw_players'[PLAYER_ID] RETURN COUNTROWS ( FILTER ( ALL ( 'public vw_goals' ), 'public vw_goals'[ASSIST] = PlayerID && NOT ISBLANK ( 'public vw_goals'[ASSIST] ) && 'public vw_goals'[ASSIST] <> "" ) )
+    )
+VAR GoalRanking = TOPN ( 15, FILTER ( PlayerStats, [__Goals] > 0 ), [__Goals], DESC, 'public vw_players'[FULL_NAME], ASC )
+VAR AssistRanking = TOPN ( 15, FILTER ( PlayerStats, [__Assists] > 0 ), [__Assists], DESC, 'public vw_players'[FULL_NAME], ASC )
+VAR MaxGoals = MAXX ( GoalRanking, [__Goals] )
+VAR MaxAssists = MAXX ( AssistRanking, [__Assists] )
+VAR GoalRows =
+    CONCATENATEX (
+        GoalRanking,
+        VAR PlayerName = COALESCE ( 'public vw_players'[FULL_NAME], "" )
+        VAR Photo = 'public vw_players'[player_url]
+        VAR GoalTotal = [__Goals]
+        VAR PlayerRank = RANKX ( GoalRanking, [__Goals], GoalTotal, DESC, DENSE )
+        VAR Avatar = IF ( NOT ISBLANK ( Photo ) && Photo <> "", "<img class='avatar' src='" & Photo & "'/>", "<span class='avatar fallback'>" & LEFT ( PlayerName, 1 ) & "</span>" )
+        RETURN "<div class='row'><b class='rank'>" & FORMAT ( PlayerRank, "0" ) & "</b>" & Avatar & "<span class='name'>" & PlayerName & "</span><span class='bar goals' style='width:" & FORMAT ( DIVIDE ( GoalTotal, MaxGoals, 0 ) * 100, "0" ) & "%'></span><b class='value'>" & FORMAT ( GoalTotal, "#,0" ) & "</b></div>",
+        "", [__Goals], DESC, 'public vw_players'[FULL_NAME], ASC
+    )
+VAR AssistRows =
+    CONCATENATEX (
+        AssistRanking,
+        VAR PlayerName = COALESCE ( 'public vw_players'[FULL_NAME], "" )
+        VAR Photo = 'public vw_players'[player_url]
+        VAR AssistTotal = [__Assists]
+        VAR PlayerRank = RANKX ( AssistRanking, [__Assists], AssistTotal, DESC, DENSE )
+        VAR Avatar = IF ( NOT ISBLANK ( Photo ) && Photo <> "", "<img class='avatar' src='" & Photo & "'/>", "<span class='avatar fallback'>" & LEFT ( PlayerName, 1 ) & "</span>" )
+        RETURN "<div class='row'><b class='rank'>" & FORMAT ( PlayerRank, "0" ) & "</b>" & Avatar & "<span class='name'>" & PlayerName & "</span><span class='bar assists' style='width:" & FORMAT ( DIVIDE ( AssistTotal, MaxAssists, 0 ) * 100, "0" ) & "%'></span><b class='value'>" & FORMAT ( AssistTotal, "#,0" ) & "</b></div>",
+        "", [__Assists], DESC, 'public vw_players'[FULL_NAME], ASC
+    )
+RETURN
+    "<style>.wrap{width:100%;height:100%;padding:14px;box-sizing:border-box;background:#07133D;color:#fff;font-family:Arial;overflow:auto}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{background:#0D1B5E;border:1px solid #2746A8;border-radius:12px;padding:12px}.title{text-align:center;font-weight:800;margin-bottom:12px}.row{display:grid;grid-template-columns:24px 28px minmax(90px,1fr) 1fr 32px;align-items:center;gap:7px;min-height:32px;border-bottom:1px solid #263b75}.rank{text-align:center;color:#AFC8FF}.avatar{width:24px;height:24px;border-radius:50%;object-fit:cover}.fallback{display:flex;align-items:center;justify-content:center;background:#3159B7}.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px}.bar{height:7px;border-radius:4px}.goals{background:linear-gradient(90deg,#FF405B,#FF8A5B)}.assists{background:linear-gradient(90deg,#20D5FF,#7C3AED)}.value{text-align:right}</style><div class='wrap'><div class='grid'><div class='card'><div class='title'>TOP GOALSCORERS</div>" & GoalRows & "</div><div class='card'><div class='title'>TOP ASSIST PROVIDERS</div>" & AssistRows & "</div></div></div>"

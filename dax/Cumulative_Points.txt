@@ -1,0 +1,15 @@
+Cumulative Points =
+VAR CurrentOrder =
+    MAX ( 'public vw_matches'[STAGE_ORDER] )
+RETURN
+    CALCULATE (
+        [Team Points],
+        FILTER (
+            ALL (
+                'public vw_matches'[STAGE],
+                'public vw_matches'[STAGE_ORDER]
+            ),
+            'public vw_matches'[STAGE_ORDER] <= CurrentOrder
+                && 'public vw_matches'[STAGE_ORDER] >= 2
+        )
+    )

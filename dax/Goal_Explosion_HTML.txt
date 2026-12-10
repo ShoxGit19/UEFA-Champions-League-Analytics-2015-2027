@@ -1,26 +1,26 @@
-﻿Goal_Explosion_HTML = 
+Goal_Explosion_HTML = 
 
 VAR SelectedSeason =
 
     COALESCE(
 
-        SELECTEDVALUE('public matches'[SEASON]),
+        SELECTEDVALUE('public vw_matches'[SEASON]),
 
         MAXX(
 
             FILTER(
 
-                ALL('public matches'),
+                ALL('public vw_matches'),
 
-                'public matches'[STAGE] = "League phase"
+                'public vw_matches'[STAGE] = "League phase"
 
-                    && NOT ISBLANK('public matches'[HOME_TEAM_SCORE])
+                    && NOT ISBLANK('public vw_matches'[HOME_TEAM_SCORE])
 
-                    && NOT ISBLANK('public matches'[AWAY_TEAM_SCORE])
+                    && NOT ISBLANK('public vw_matches'[AWAY_TEAM_SCORE])
 
             ),
 
-            'public matches'[SEASON]
+            'public vw_matches'[SEASON]
 
         )
 
@@ -32,17 +32,17 @@ VAR Games =
 
     FILTER(
 
-        ALL('public matches'),
+        ALL('public vw_matches'),
 
-        'public matches'[SEASON] = SelectedSeason
+        'public vw_matches'[SEASON] = SelectedSeason
 
-            && 'public matches'[STAGE] = "League phase"
+            && 'public vw_matches'[STAGE] = "League phase"
 
-            && NOT ISBLANK('public matches'[HOME_TEAM_SCORE])
+            && NOT ISBLANK('public vw_matches'[HOME_TEAM_SCORE])
 
-            && NOT ISBLANK('public matches'[AWAY_TEAM_SCORE])
+            && NOT ISBLANK('public vw_matches'[AWAY_TEAM_SCORE])
 
-            && NOT ISBLANK('public matches'[MATCH_DATE])
+            && NOT ISBLANK('public vw_matches'[MATCH_DATE])
 
     )
 
@@ -56,11 +56,11 @@ VAR GamesWithRound =
 
         "@Round",
 
-            VAR CurrentTeam = 'public matches'[HOME_TEAM]
+            VAR CurrentTeam = 'public vw_matches'[HOME_TEAM_ID]
 
-            VAR CurrentDate = 'public matches'[MATCH_DATE]
+            VAR CurrentDate = 'public vw_matches'[MATCH_DATE]
 
-            VAR CurrentID = 'public matches'[MATCH_ID]
+            VAR CurrentID = 'public vw_matches'[MATCH_ID]
 
             RETURN
 
@@ -72,9 +72,9 @@ VAR GamesWithRound =
 
                         (
 
-                            'public matches'[HOME_TEAM] = CurrentTeam
+                            'public vw_matches'[HOME_TEAM_ID] = CurrentTeam
 
-                            || 'public matches'[AWAY_TEAM] = CurrentTeam
+                            || 'public vw_matches'[AWAY_TEAM_ID] = CurrentTeam
 
                         )
 
@@ -82,15 +82,15 @@ VAR GamesWithRound =
 
                         (
 
-                            'public matches'[MATCH_DATE] < CurrentDate
+                            'public vw_matches'[MATCH_DATE] < CurrentDate
 
                             ||
 
                             (
 
-                                'public matches'[MATCH_DATE] = CurrentDate
+                                'public vw_matches'[MATCH_DATE] = CurrentDate
 
-                                && 'public matches'[MATCH_ID] <= CurrentID
+                                && 'public vw_matches'[MATCH_ID] <= CurrentID
 
                             )
 
@@ -102,7 +102,7 @@ VAR GamesWithRound =
 
         "@Goals",
 
-            'public matches'[HOME_TEAM_SCORE] + 'public matches'[AWAY_TEAM_SCORE]
+            'public vw_matches'[HOME_TEAM_SCORE] + 'public vw_matches'[AWAY_TEAM_SCORE]
 
     )
 
@@ -196,7 +196,7 @@ VAR TotalGoals =
 
             Games,
 
-            'public matches'[HOME_TEAM_SCORE] + 'public matches'[AWAY_TEAM_SCORE]
+            'public vw_matches'[HOME_TEAM_SCORE] + 'public vw_matches'[AWAY_TEAM_SCORE]
 
         ),
 
@@ -236,7 +236,7 @@ VAR Clubs =
 
                 Games,
 
-                "Club", 'public matches'[HOME_TEAM]
+                "Club", 'public vw_matches'[HOME_TEAM_ID]
 
             ),
 
@@ -244,7 +244,7 @@ VAR Clubs =
 
                 Games,
 
-                "Club", 'public matches'[AWAY_TEAM]
+                "Club", 'public vw_matches'[AWAY_TEAM_ID]
 
             )
 
@@ -264,8 +264,8 @@ VAR ClubStats =
                     Games,
                     SWITCH(
                         TRUE(),
-                        'public matches'[HOME_TEAM] = T, 'public matches'[HOME_TEAM_SCORE],
-                        'public matches'[AWAY_TEAM] = T, 'public matches'[AWAY_TEAM_SCORE],
+                        'public vw_matches'[HOME_TEAM_ID] = T, 'public vw_matches'[HOME_TEAM_SCORE],
+                        'public vw_matches'[AWAY_TEAM_ID] = T, 'public vw_matches'[AWAY_TEAM_SCORE],
                         0
                     )
                 ), 0
@@ -277,8 +277,8 @@ VAR ClubStats =
                     Games,
                     SWITCH(
                         TRUE(),
-                        'public matches'[HOME_TEAM] = T, 'public matches'[AWAY_TEAM_SCORE],
-                        'public matches'[AWAY_TEAM] = T, 'public matches'[HOME_TEAM_SCORE],
+                        'public vw_matches'[HOME_TEAM_ID] = T, 'public vw_matches'[AWAY_TEAM_SCORE],
+                        'public vw_matches'[AWAY_TEAM_ID] = T, 'public vw_matches'[HOME_TEAM_SCORE],
                         0
                     )
                 ), 0
@@ -286,8 +286,14 @@ VAR ClubStats =
         "@Logo",
             VAR T = [Club]
             RETURN MAXX(
-                FILTER(ALL('public teams'), 'public teams'[TEAM_NAME] = T),
-                'public teams'[TEAM_URL]
+                FILTER(ALL('public vw_teams'), 'public vw_teams'[TEAM_ID] = T),
+                'public vw_teams'[TEAM_URL]
+            ),
+        "@ClubName",
+            VAR T = [Club]
+            RETURN MAXX(
+                FILTER(ALL('public vw_teams'), 'public vw_teams'[TEAM_ID] = T),
+                'public vw_teams'[TEAM_NAME]
             )
     )
 
@@ -313,7 +319,7 @@ VAR TopClub =
 
 VAR TopName =
 
-    COALESCE(MAXX(TopClub, [Club]), "-")
+    COALESCE(MAXX(TopClub, [@ClubName]), "-")
 
 VAR TopGoals =
 
@@ -342,7 +348,7 @@ VAR LowClub =
 
 VAR LowName =
 
-    COALESCE(MAXX(LowClub, [Club]), "-")
+    COALESCE(MAXX(LowClub, [@ClubName]), "-")
 
 VAR LowGoals =
 
@@ -574,7 +580,7 @@ VAR TopLogoHTML =
 
             object-fit:contain;'/>",
 
-        "<span style='font-size:23px;'>РІС™Р…</span>"
+        "<span style='font-size:23px;'>⚽</span>"
 
     )
 
@@ -590,7 +596,7 @@ VAR LowLogoHTML =
 
             object-fit:contain;'/>",
 
-        "<span style='font-size:23px;'>РІС™Р…</span>"
+        "<span style='font-size:23px;'>⚽</span>"
 
     )
 
@@ -922,7 +928,7 @@ RETURN
 
         "M" & FORMAT(PeakRound, "0")
 
-            & " Р’В· " & FORMAT(MaxGoals, "0"),
+            & " · " & FORMAT(MaxGoals, "0"),
 
         "-"
 
@@ -958,7 +964,7 @@ RETURN
 
         font-weight:700;
 
-    '>"
+    '>" 
 
     & IF(
 
@@ -966,7 +972,7 @@ RETURN
 
         "M" & FORMAT(LowRound, "0")
 
-            & " Р’В· " & FORMAT(MinGoals, "0"),
+            & " · " & FORMAT(MinGoals, "0"),
 
         "-"
 

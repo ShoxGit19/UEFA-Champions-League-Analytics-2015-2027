@@ -1,0 +1,19 @@
+Team Points =
+VAR TeamId = SELECTEDVALUE ( 'public vw_teams'[TEAM_ID] )
+RETURN
+    IF (
+        ISBLANK ( TeamId ),
+        BLANK (),
+        SUMX (
+            FILTER (
+                'public vw_matches',
+                'public vw_matches'[HOME_TEAM_ID] = TeamId
+                    || 'public vw_matches'[AWAY_TEAM_ID] = TeamId
+            ),
+            IF (
+                'public vw_matches'[HOME_TEAM_ID] = TeamId,
+                'public vw_matches'[HOME_POINT],
+                'public vw_matches'[AWAY_POINT]
+            )
+        )
+    )

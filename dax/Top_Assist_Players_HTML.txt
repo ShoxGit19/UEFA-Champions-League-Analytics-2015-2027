@@ -1,0 +1,69 @@
+Top Assist Players HTML =
+VAR TopLimit = 11
+VAR SelectedSeason =
+    SELECTEDVALUE(
+        'public vw_goals'[SEASON],
+        MAX('public vw_goals'[SEASON])
+    )
+VAR AssistPlayers =
+    FILTER(
+        ADDCOLUMNS(
+            FILTER(
+                VALUES('public vw_goals'[ASSIST]),
+                NOT ISBLANK('public vw_goals'[ASSIST])
+                    && TRIM('public vw_goals'[ASSIST] & "") <> ""
+            ),
+            "@AssistCount",
+                VAR CurrentPlayerID = 'public vw_goals'[ASSIST]
+                RETURN
+                    COUNTROWS(
+                        FILTER(
+                            ALL('public vw_goals'),
+                            'public vw_goals'[ASSIST] = CurrentPlayerID
+                                && 'public vw_goals'[SEASON] = SelectedSeason
+                        )
+                    ),
+            "@PlayerName",
+                VAR CurrentPlayerID = 'public vw_goals'[ASSIST]
+                RETURN
+                    MAXX(
+                        FILTER(
+                            ALL('public vw_players'),
+                            'public vw_players'[PLAYER_ID] = CurrentPlayerID
+                        ),
+                        'public vw_players'[FULL_NAME]
+                    )
+        ),
+        NOT ISBLANK([@PlayerName]) && [@AssistCount] > 0
+    )
+VAR TopPlayers =
+    TOPN(TopLimit, AssistPlayers, [@AssistCount], DESC, [@PlayerName], ASC)
+VAR MaximumAssists = MAXX(TopPlayers, [@AssistCount])
+VAR PlayerRows =
+    CONCATENATEX(
+        TopPlayers,
+        VAR PlayerName = [@PlayerName]
+        VAR AssistCount = [@AssistCount]
+        VAR BarWidth = DIVIDE(AssistCount, MaximumAssists, 0) * 100
+        RETURN
+            "<div style='display:grid;grid-template-columns:152px 1fr 32px;align-items:center;gap:7px;min-height:19px;margin-bottom:5px;font-family:Arial,sans-serif;'>"
+                & "<div title='" & PlayerName & "' style='color:#FFFFFF;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>"
+                & PlayerName & "</div>"
+                & "<div style='width:100%;height:12px;background:#111F59;border-radius:6px;overflow:hidden;'><div style='width:"
+                & FORMAT(BarWidth, "0.0")
+                & "%;height:100%;border-radius:6px;background:linear-gradient(90deg,#20D5FF,#3B82F6,#7C3AED);'></div></div>"
+                & "<div style='color:#FFFFFF;font-size:10px;font-weight:bold;text-align:right;'>"
+                & FORMAT(AssistCount, "#,0") & "</div></div>",
+        "",
+        [@AssistCount], DESC,
+        [@PlayerName], ASC
+    )
+RETURN
+    IF(
+        COUNTROWS(TopPlayers) = 0,
+        "<div style='padding:15px;background:#07133D;color:#FFFFFF;border:1px solid #2746A8;border-radius:10px;font-family:Arial,sans-serif;'>No assist data available</div>",
+        "<div style='width:100%;height:100%;padding:9px 12px;box-sizing:border-box;background:linear-gradient(145deg,#0D1B5E,#07133D);border:1px solid #2746A8;border-radius:10px;font-family:Arial,sans-serif;overflow:hidden;'>"
+            & "<div style='color:#FFFFFF;font-size:14px;font-weight:bold;text-align:center;margin:0 0 9px;'>TOP ASSISTS</div>"
+            & "<div style='display:grid;grid-template-columns:152px 1fr 32px;gap:7px;color:#94A3B8;font-size:8px;font-weight:bold;text-transform:uppercase;margin-bottom:6px;'><div>Player</div><div>Assist Performance</div><div style='text-align:right;'>Assists</div></div>"
+            & PlayerRows & "</div>"
+    )
