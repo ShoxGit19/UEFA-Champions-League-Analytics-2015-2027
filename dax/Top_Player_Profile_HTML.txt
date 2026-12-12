@@ -1,32 +1,32 @@
 Top Player Profile HTML =
-VAR SelectedSeasonID = SELECTEDVALUE ( 'public dim_seasons'[SEASON_ID] )
+VAR SelectedSeasonID = SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON_ID] )
 VAR PlayerStats =
     ADDCOLUMNS (
-        ALL ( 'public players' ),
-        "__PLAYER_NAME", COALESCE ( 'public players'[FULL_NAME], TRIM ( 'public players'[FIRST_NAME] & " " & 'public players'[LAST_NAME] ) ),
+        ALL ( 'public vw_players' ),
+        "__PLAYER_NAME", COALESCE ( 'public vw_players'[FULL_NAME], TRIM ( 'public vw_players'[FIRST_NAME] & " " & 'public vw_players'[LAST_NAME] ) ),
         "__GOALS",
-            VAR CurrentPlayer = 'public players'[PLAYER_ID]
-            RETURN COUNTROWS ( FILTER ( ALL ( 'public goals' ), CONVERT ( 'public goals'[SEASON_ID], STRING ) = CONVERT ( SelectedSeasonID, STRING ) && 'public goals'[PID] = CurrentPlayer ) ),
+            VAR CurrentPlayer = 'public vw_players'[PLAYER_ID]
+            RETURN COUNTROWS ( FILTER ( ALL ( 'public vw_goals' ), CONVERT ( 'public vw_goals'[SEASON_ID], STRING ) = CONVERT ( SelectedSeasonID, STRING ) && 'public vw_goals'[PID] = CurrentPlayer ) ),
         "__ASSISTS",
-            VAR CurrentPlayer = 'public players'[PLAYER_ID]
-            RETURN COUNTROWS ( FILTER ( ALL ( 'public goals' ), CONVERT ( 'public goals'[SEASON_ID], STRING ) = CONVERT ( SelectedSeasonID, STRING ) && NOT ISBLANK ( 'public goals'[ASSIST] ) && TRIM ( 'public goals'[ASSIST] ) <> "" && 'public goals'[ASSIST] = CurrentPlayer ) )
+            VAR CurrentPlayer = 'public vw_players'[PLAYER_ID]
+            RETURN COUNTROWS ( FILTER ( ALL ( 'public vw_goals' ), CONVERT ( 'public vw_goals'[SEASON_ID], STRING ) = CONVERT ( SelectedSeasonID, STRING ) && NOT ISBLANK ( 'public vw_goals'[ASSIST] ) && TRIM ( 'public vw_goals'[ASSIST] ) <> "" && 'public vw_goals'[ASSIST] = CurrentPlayer ) )
     )
 VAR PlayerStatsWithTotal = ADDCOLUMNS ( PlayerStats, "__TOTAL", [__GOALS] + [__ASSISTS] )
-VAR TopPlayer = TOPN ( 1, PlayerStatsWithTotal, [__TOTAL], DESC, [__PLAYER_NAME], ASC, 'public players'[PLAYER_ID], ASC )
+VAR TopPlayer = TOPN ( 1, PlayerStatsWithTotal, [__TOTAL], DESC, [__PLAYER_NAME], ASC, 'public vw_players'[PLAYER_ID], ASC )
 VAR PlayerName = MAXX ( TopPlayer, [__PLAYER_NAME] )
-VAR PlayerPhoto = MAXX ( TopPlayer, 'public players'[player_url] )
-VAR PlayerTeam = MAXX ( TopPlayer, 'public players'[TEAM] )
+VAR PlayerPhoto = MAXX ( TopPlayer, 'public vw_players'[player_url] )
+VAR PlayerTeam = MAXX ( TopPlayer, 'public vw_players'[TEAM] )
 VAR PlayerGoals = MAXX ( TopPlayer, [__GOALS] )
 VAR PlayerAssists = MAXX ( TopPlayer, [__ASSISTS] )
-VAR TeamLogo = LOOKUPVALUE ( 'public teams'[TEAM_URL], 'public teams'[TEAM_NAME], PlayerTeam )
+VAR TeamLogo = LOOKUPVALUE ( 'public vw_teams'[TEAM_URL], 'public vw_teams'[TEAM_NAME], PlayerTeam )
 VAR Detail =
     "<div class='details'>"
-        & "<div><small>DATE OF BIRTH</small><b>" & COALESCE ( MAXX ( TopPlayer, FORMAT ( 'public players'[DOB], "dd.MM.yyyy" ) ), "-" ) & "</b></div>"
-        & "<div><small>NATIONALITY</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public players'[NATIONALITY] ), "-" ) & "</b></div>"
-        & "<div><small>HEIGHT</small><b>" & COALESCE ( FORMAT ( MAXX ( TopPlayer, 'public players'[HEIGHT] ), "0" ), "-" ) & " cm</b></div>"
-        & "<div><small>WEIGHT</small><b>" & COALESCE ( FORMAT ( MAXX ( TopPlayer, 'public players'[WEIGHT] ), "0" ), "-" ) & " kg</b></div>"
-        & "<div><small>POSITION</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public players'[POSITION] ), "-" ) & "</b></div>"
-        & "<div><small>PREFERRED FOOT</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public players'[FOOT] ), "-" ) & "</b></div></div>"
+        & "<div><small>DATE OF BIRTH</small><b>" & COALESCE ( MAXX ( TopPlayer, FORMAT ( 'public vw_players'[DOB], "dd.MM.yyyy" ) ), "-" ) & "</b></div>"
+        & "<div><small>NATIONALITY</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public vw_players'[NATIONALITY] ), "-" ) & "</b></div>"
+        & "<div><small>HEIGHT</small><b>" & COALESCE ( FORMAT ( MAXX ( TopPlayer, 'public vw_players'[HEIGHT] ), "0" ), "-" ) & " cm</b></div>"
+        & "<div><small>WEIGHT</small><b>" & COALESCE ( FORMAT ( MAXX ( TopPlayer, 'public vw_players'[WEIGHT] ), "0" ), "-" ) & " kg</b></div>"
+        & "<div><small>POSITION</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public vw_players'[POSITION] ), "-" ) & "</b></div>"
+        & "<div><small>PREFERRED FOOT</small><b>" & COALESCE ( MAXX ( TopPlayer, 'public vw_players'[FOOT] ), "-" ) & "</b></div></div>"
 RETURN
     IF (
         ISBLANK ( SelectedSeasonID ) || ISBLANK ( PlayerName ),

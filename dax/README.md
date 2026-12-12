@@ -4,11 +4,11 @@ Bu papkadagi fayllar Power BI modelida ishlatiladigan HTML measurelarning toza n
 
 ## Model talablari
 
-- Season slicer: `'public matches'[SEASON]`
-- Match jadvali: `'public matches'`
-- Team jadvali: `'public teams'`
-- Player jadvali: `'public players'`
-- Goal jadvali: `'public goals'`
+- Season slicer: `'public vw_matches'[SEASON]`
+- Match jadvali: `'public vw_matches'`
+- Team jadvali: `'public vw_teams'`
+- Player jadvali: `'public vw_players'`
+- Goal jadvali: `'public vw_goals'`
 - Season filter uchun modeldagi `SEASON_ID` relationshiplari active bo‘lishi kerak.
 
 ## Measures
@@ -27,11 +27,18 @@ Bu papkadagi fayllar Power BI modelida ishlatiladigan HTML measurelarning toza n
 | `Top_Assist_Photo.dax.txt` | `Top Assist Photo` | Top assist futbolchisi rasmi. |
 | `Top_Player_Profile_HTML.txt` | `Top Player Profile HTML` | Tanlangan mavsumdagi eng yuqori goal contribution qilgan futbolchi profili, club logo, player photo va bio ma’lumotlari. |
 
+## Qo‘shimcha measurelar
+
+| Fayl | Measure | Vazifasi |
+|---|---|---|
+| `Top_Scorer_Bio_HTML.txt` | `Top_Scorer_Bio_HTML` | Eng ko‘p gol urgan futbolchi bio kartasi. Klub uning gol urgan matchlaridan aniqlanadi. |
+| `Goal_Type_YoY_HTML.txt` | `Goal_Type_YoY_HTML` | Gol turlarini oldingi mavsum bilan solishtiradi. Batafsil: `Goal_Type_YoY_README.md`. |
+
 ## Ishlatish tartibi
 
 1. Fayldagi measure nomi bilan Power BI’da measure yarating.
 2. To‘liq DAX kodini mos `.txt` fayldan nusxalang.
 3. Measure’ni HTML Content yoki HTML Viewer custom visualiga joylang.
-4. Season slicerda `public matches[SEASON]` ustunidan foydalaning.
+4. Season slicerda `public vw_matches[SEASON]` ustunidan foydalaning.
 
 Measurelar tanlangan season bo‘lmasa, mavjud yakunlangan league-phase matchlar orasidan eng oxirgi seasonni fallback sifatida oladi.

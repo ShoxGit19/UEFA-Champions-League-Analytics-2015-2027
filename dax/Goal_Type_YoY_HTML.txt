@@ -1,0 +1,83 @@
+Goal_Type_YoY_HTML =
+VAR SelectedSeasonID =
+    SELECTEDVALUE ( 'public vw_goals'[SEASON_ID], MAX ( 'public vw_goals'[SEASON_ID] ) )
+VAR PreviousSeasonID =
+    MAXX (
+        FILTER ( ALL ( 'public vw_goals'[SEASON_ID] ), 'public vw_goals'[SEASON_ID] < SelectedSeasonID ),
+        'public vw_goals'[SEASON_ID]
+    )
+VAR GoalTypes =
+    DATATABLE (
+        "SortOrder", INTEGER, "GoalType", STRING, "Label", STRING,
+        {
+            { 1, "Right Foot", "RIGHT FOOT" },
+            { 2, "Left Foot", "LEFT FOOT" },
+            { 3, "Header", "HEADER" },
+            { 4, "Penalty", "PENALTY" },
+            { 5, "Free Kick", "FREE KICK" },
+            { 6, "Bicycle Kick", "BICYCLE KICK" },
+            { 7, "Back Heel", "BACK HEEL" },
+            { 8, "Volley", "VOLLEY" }
+        }
+    )
+VAR Data =
+    ADDCOLUMNS (
+        GoalTypes,
+        "@Cur",
+            VAR T = [GoalType]
+            RETURN
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    REMOVEFILTERS ( 'public vw_goals'[SEASON], 'public vw_goals'[SEASON_ID], 'public vw_goals'[GOAL_DESC] ),
+                    'public vw_goals'[SEASON_ID] = SelectedSeasonID,
+                    'public vw_goals'[GOAL_DESC] = T
+                ) + 0,
+        "@Prev",
+            VAR T = [GoalType]
+            RETURN
+                IF (
+                    NOT ISBLANK ( PreviousSeasonID ),
+                    CALCULATE (
+                        COUNTROWS ( 'public vw_goals' ),
+                        REMOVEFILTERS ( 'public vw_goals'[SEASON], 'public vw_goals'[SEASON_ID], 'public vw_goals'[GOAL_DESC] ),
+                        'public vw_goals'[SEASON_ID] = PreviousSeasonID,
+                        'public vw_goals'[GOAL_DESC] = T
+                    ) + 0
+                )
+    )
+VAR Cards =
+    CONCATENATEX (
+        Data,
+        VAR Cur = [@Cur]
+        VAR Prev = [@Prev]
+        VAR Chg = IF ( NOT ISBLANK ( Prev ), Cur - Prev )
+        VAR Pct = IF ( NOT ISBLANK ( Prev ) && Prev <> 0, DIVIDE ( Chg, Prev ) )
+        VAR Clr =
+            SWITCH ( TRUE (), ISBLANK ( Chg ), "#94A3B8", Chg > 0, "#22C55E", Chg < 0, "#EF4444", "#94A3B8" )
+        VAR Ind =
+            SWITCH (
+                TRUE (),
+                ISBLANK ( Chg ), "—",
+                Chg > 0, "▲ +" & FORMAT ( Chg, "#,0" ),
+                Chg < 0, "▼ " & FORMAT ( Chg, "#,0" ),
+                "● 0"
+            )
+        VAR PctTxt = IF ( ISBLANK ( Pct ), "", " (" & FORMAT ( Pct, "+0.0%;-0.0%;0.0%" ) & ")" )
+        RETURN
+            "<div style='box-sizing:border-box;width:200px;height:72px;background:rgba(255,255,255,0.05);border:1px solid #2746A8;border-radius:8px;padding:5px 10px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;'>"
+                & "<div style='display:flex;justify-content:space-between;align-items:center;'>"
+                    & "<span style='color:#CBD5E1;font-size:9px;font-weight:700;letter-spacing:.4px;white-space:nowrap;'>" & [Label] & "</span>"
+                    & "<span style='color:#64748B;font-size:9px;white-space:nowrap;'>prev " & IF ( ISBLANK ( Prev ), "—", FORMAT ( Prev, "#,0" ) ) & "</span>"
+                & "</div>"
+                & "<div style='display:flex;justify-content:space-between;align-items:baseline;'>"
+                    & "<span style='color:#FFFFFF;font-size:24px;font-weight:800;line-height:1.1;'>" & FORMAT ( Cur, "#,0" ) & "</span>"
+                    & "<span style='color:" & Clr & ";font-size:10px;font-weight:700;white-space:nowrap;'>" & Ind & PctTxt & "</span>"
+                & "</div>"
+            & "</div>",
+        "",
+        [SortOrder], ASC
+    )
+RETURN
+    "<div style='box-sizing:border-box;width:845px;height:170px;margin:0;padding:8px;background:linear-gradient(145deg,#0D1B5E,#07133D);border:1px solid #2746A8;border-radius:12px;font-family:Arial,sans-serif;overflow:hidden;'>"
+        & "<div style='width:827px;height:152px;display:grid;grid-template-columns:repeat(4,200px);grid-template-rows:repeat(2,72px);gap:8px 9px;'>" & Cards & "</div>"
+    & "</div>"

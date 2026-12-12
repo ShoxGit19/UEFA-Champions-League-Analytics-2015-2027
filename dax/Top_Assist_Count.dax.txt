@@ -1,5 +1,5 @@
 Top Assist Count =
 VAR SeasonSelected = SELECTEDVALUE ( 'public vw_goals'[SEASON] )
 VAR PlayerAssists = ADDCOLUMNS ( ALL ( 'public vw_players'[PLAYER_ID], 'public vw_players'[FULL_NAME] ), "@Assists", VAR PlayerID = 'public vw_players'[PLAYER_ID] RETURN COUNTROWS ( FILTER ( ALL ( 'public vw_goals' ), 'public vw_goals'[ASSIST] = PlayerID && NOT ISBLANK ( 'public vw_goals'[ASSIST] ) && ( ISBLANK ( SeasonSelected ) || 'public vw_goals'[SEASON] = SeasonSelected ) ) ) )
-VAR Leader = TOPN ( 1, FILTER ( PlayerAssists, [@Assists] > 0 ), [@Assists], DESC, 'public players'[FULL_NAME], ASC )
+VAR Leader = TOPN ( 1, FILTER ( PlayerAssists, [@Assists] > 0 ), [@Assists], DESC, 'public vw_players'[FULL_NAME], ASC )
 RETURN COALESCE ( MAXX ( Leader, [@Assists] ), 0 )
