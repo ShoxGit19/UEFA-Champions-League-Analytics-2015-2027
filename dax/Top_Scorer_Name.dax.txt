@@ -1,5 +1,5 @@
 Top Scorer Name =
-VAR SeasonSelected = SELECTEDVALUE ( 'public matches'[SEASON] )
-VAR PlayerGoals = ADDCOLUMNS ( ALL ( 'public players'[PLAYER_ID], 'public players'[FULL_NAME] ), "@Goals", VAR PlayerID = 'public players'[PLAYER_ID] RETURN COUNTROWS ( FILTER ( ALL ( 'public goals' ), 'public goals'[PID] = PlayerID && ( ISBLANK ( SeasonSelected ) || 'public goals'[SEASON] = SeasonSelected ) ) ) )
-VAR Leader = TOPN ( 1, FILTER ( PlayerGoals, [@Goals] > 0 ), [@Goals], DESC, 'public players'[FULL_NAME], ASC )
-RETURN CONCATENATEX ( Leader, 'public players'[FULL_NAME], "" )
+VAR SeasonSelected = SELECTEDVALUE ( 'public vw_matches'[SEASON] )
+VAR PlayerGoals = ADDCOLUMNS ( ALL ( 'public vw_players'[PLAYER_ID], 'public vw_players'[FULL_NAME] ), "@Goals", VAR PlayerID = 'public vw_players'[PLAYER_ID] RETURN COUNTROWS ( FILTER ( ALL ( 'public vw_goals' ), 'public vw_goals'[PID] = PlayerID && ( ISBLANK ( SeasonSelected ) || 'public vw_goals'[SEASON] = SeasonSelected ) ) ) )
+VAR Leader = TOPN ( 1, FILTER ( PlayerGoals, [@Goals] > 0 ), [@Goals], DESC, 'public vw_players'[FULL_NAME], ASC )
+RETURN CONCATENATEX ( Leader, 'public vw_players'[FULL_NAME], "" )

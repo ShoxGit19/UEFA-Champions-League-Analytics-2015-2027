@@ -1,0 +1,96 @@
+Top_Scorer_Bio_HTML =
+VAR vW = 700
+VAR vH = 375
+VAR vScorers =
+    FILTER (
+        ADDCOLUMNS (
+            FILTER (
+                VALUES ( 'public vw_goals'[PID] ),
+                NOT ISBLANK ( 'public vw_goals'[PID] ) && TRIM ( 'public vw_goals'[PID] & "" ) <> ""
+            ),
+            "@Goals", CALCULATE ( COUNTROWS ( 'public vw_goals' ) ),
+            "@Name",
+                VAR vPid = 'public vw_goals'[PID]
+                RETURN MAXX ( FILTER ( ALL ( 'public vw_players' ), 'public vw_players'[PLAYER_ID] = vPid ), 'public vw_players'[FULL_NAME] )
+        ),
+        NOT ISBLANK ( [@Name] ) && [@Goals] > 0
+    )
+VAR vTop1 = TOPN ( 1, vScorers, [@Goals], DESC, [@Name], ASC )
+VAR vTopId = MAXX ( vTop1, 'public vw_goals'[PID] )
+VAR vGoals = MAXX ( vTop1, [@Goals] )
+VAR vPlayerName = MAXX ( vTop1, [@Name] )
+VAR vAssists =
+    CALCULATE (
+        COUNTROWS ( 'public vw_goals' ),
+        REMOVEFILTERS ( 'public vw_goals'[PID] ),
+        'public vw_goals'[ASSIST] = vTopId
+    ) + 0
+VAR vPlayerRow = FILTER ( ALL ( 'public vw_players' ), 'public vw_players'[PLAYER_ID] = vTopId )
+VAR vPhoto = COALESCE ( MAXX ( vPlayerRow, 'public vw_players'[player_url] ), "" )
+VAR vProfileTeam = MAXX ( vPlayerRow, 'public vw_players'[TEAM] )
+VAR vScoredMatchIds =
+    CALCULATETABLE ( VALUES ( 'public vw_goals'[MATCH_ID] ), 'public vw_goals'[PID] = vTopId )
+VAR vScoredMatches =
+    FILTER ( ALL ( 'public vw_matches' ), 'public vw_matches'[MATCH_ID] IN vScoredMatchIds )
+VAR vMatchTeams =
+    UNION (
+        SELECTCOLUMNS ( vScoredMatches, "TeamId", 'public vw_matches'[HOME_TEAM_ID] ),
+        SELECTCOLUMNS ( vScoredMatches, "TeamId", 'public vw_matches'[AWAY_TEAM_ID] )
+    )
+VAR vTeamCounts =
+    ADDCOLUMNS (
+        DISTINCT ( vMatchTeams ),
+        "@Cnt",
+            VAR vT = [TeamId]
+            RETURN COUNTROWS ( FILTER ( vMatchTeams, [TeamId] = vT ) ),
+        "@Pref",
+            IF (
+                LOOKUPVALUE ( 'public vw_teams'[TEAM_NAME], 'public vw_teams'[TEAM_ID], [TeamId] ) = vProfileTeam,
+                1,
+                0
+            )
+    )
+VAR vBestTeam = TOPN ( 1, vTeamCounts, [@Cnt], DESC, [@Pref], DESC, [TeamId], ASC )
+VAR vBestTeamId = MAXX ( vBestTeam, [TeamId] )
+VAR vTeam =
+    COALESCE (
+        LOOKUPVALUE ( 'public vw_teams'[TEAM_NAME], 'public vw_teams'[TEAM_ID], vBestTeamId ),
+        vProfileTeam,
+        "-"
+    )
+VAR vLogo =
+    COALESCE ( LOOKUPVALUE ( 'public vw_teams'[TEAM_URL], 'public vw_teams'[TEAM_ID], vBestTeamId ), "" )
+VAR vDob = COALESCE ( MAXX ( vPlayerRow, FORMAT ( 'public vw_players'[DOB], "dd.MM.yyyy" ) ), "-" )
+VAR vNat = COALESCE ( MAXX ( vPlayerRow, 'public vw_players'[NATIONALITY] ), "-" )
+VAR vHgt = COALESCE ( FORMAT ( MAXX ( vPlayerRow, 'public vw_players'[HEIGHT] ), "0" ) & " cm", "-" )
+VAR vWgt = COALESCE ( FORMAT ( MAXX ( vPlayerRow, 'public vw_players'[WEIGHT] ), "0" ) & " kg", "-" )
+VAR vPos = COALESCE ( MAXX ( vPlayerRow, 'public vw_players'[POSITION] ), "-" )
+VAR vFoot = COALESCE ( MAXX ( vPlayerRow, 'public vw_players'[FOOT] ), "-" )
+VAR vBoxOpen =
+    "<div style='background:rgba(255,255,255,0.08);border-radius:10px;padding:8px 11px;overflow:hidden;'>"
+VAR vItem1 = vBoxOpen & "<div style='color:#94A3B8;font-size:11px;letter-spacing:0.6px;'>DATE OF BIRTH</div><div style='color:#FFF;font-size:16px;font-weight:700;white-space:nowrap;'>" & vDob & "</div></div>"
+VAR vItem2 = vBoxOpen & "<div style='color:#94A3B8;font-size:11px;letter-spacing:0.6px;'>NATIONALITY</div><div style='color:#FFF;font-size:16px;font-weight:700;white-space:nowrap;'>" & vNat & "</div></div>"
+VAR vItem3 = vBoxOpen & "<div style='color:#94A3B8;font-size:11px;letter-spacing:0.6px;'>POSITION</div><div style='color:#FFF;font-size:16px;font-weight:700;white-space:nowrap;'>" & vPos & "</div></div>"
+VAR vItem4 = vBoxOpen & "<div style='color:#94A3B8;font-size:11px;letter-spacing:0.6px;'>HEIGHT</div><div style='color:#FFF;font-size:16px;font-weight:700;white-space:nowrap;'>" & vHgt & "</div></div>"
+VAR vItem5 = vBoxOpen & "<div style='color:#94A3B8;font-size:11px;letter-spacing:0.6px;'>WEIGHT</div><div style='color:#FFF;font-size:16px;font-weight:700;white-space:nowrap;'>" & vWgt & "</div></div>"
+VAR vItem6 = vBoxOpen & "<div style='color:#94A3B8;font-size:11px;letter-spacing:0.6px;'>PREFERRED FOOT</div><div style='color:#FFF;font-size:16px;font-weight:700;white-space:nowrap;'>" & vFoot & "</div></div>"
+RETURN
+    IF (
+        ISBLANK ( vPlayerName ),
+        "<div style='width:" & vW & "px;height:" & vH & "px;display:flex;align-items:center;justify-content:center;background:#07133D;color:#FFF;border-radius:15px;font-family:Arial;font-size:15px;'>No goal data available</div>",
+        "<div style='box-sizing:border-box;width:" & vW & "px;height:" & vH & "px;padding:18px;background:linear-gradient(145deg,#0D1B5E,#07133D);border:1px solid #2746A8;border-radius:15px;font-family:Arial,sans-serif;overflow:hidden;display:flex;gap:18px;'>"
+            & "<div style='width:212px;flex:none;display:flex;align-items:flex-end;justify-content:center;background:rgba(255,255,255,0.05);border-radius:12px;overflow:hidden;'>"
+                & "<img src='" & vPhoto & "' style='max-width:212px;max-height:" & ( vH - 35 ) & "px;object-fit:contain;'></div>"
+            & "<div style='flex:1;min-width:0;display:flex;flex-direction:column;'>"
+                & "<div style='display:flex;align-items:center;gap:10px;'>"
+                    & "<img src='" & vLogo & "' style='width:32px;height:32px;object-fit:contain;'>"
+                    & "<span style='color:#CBD5E1;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>" & vTeam & "</span></div>"
+                & "<div style='color:#FFF;font-size:30px;font-weight:800;margin:8px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>" & vPlayerName & "</div>"
+                & "<div style='color:#94A3B8;font-size:11px;letter-spacing:1.9px;'>TOP SCORER</div>"
+                & "<div style='display:flex;gap:12px;margin:10px 0;'>"
+                    & "<div style='flex:1;background:rgba(255,255,255,0.1);border-radius:12px;padding:8px;text-align:center;'><div style='color:#69EFA2;font-size:35px;font-weight:900;line-height:1.1;'>" & vGoals & "</div><div style='color:#CBD5E1;font-size:11px;letter-spacing:1px;'>GOALS</div></div>"
+                    & "<div style='flex:1;background:rgba(255,255,255,0.1);border-radius:12px;padding:8px;text-align:center;'><div style='color:#FFC928;font-size:35px;font-weight:900;line-height:1.1;'>" & vAssists & "</div><div style='color:#CBD5E1;font-size:11px;letter-spacing:1px;'>ASSISTS</div></div></div>"
+                & "<div style='display:grid;grid-template-columns:repeat(3,1fr);gap:9px;'>" & vItem1 & vItem2 & vItem3 & vItem4 & vItem5 & vItem6 & "</div>"
+            & "</div>"
+        & "</div>"
+    )

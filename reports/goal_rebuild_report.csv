@@ -1,0 +1,561 @@
+﻿action,GOAL_ID,MATCH_ID,SEASON,old_player,old_minute,new_player,new_minute,new_assist,new_desc,two_sources,REPLACES
+update,gl4447,mt845,2024-2025,Alphonso Davies,94.0,Alphonso Davies,94.0,,Left Foot,True,
+update,gl4446,mt845,2024-2025,Folarin Balogun,63.0,Nicolas Kühn,63.0,,Left Foot,True,
+update,gl4520,mt870,2024-2025,Jens Petter Hauge,88.0,Davide Frattesi,88.0,Carlos Augusto Zopolato Neves,Left Foot,True,
+update,gl4519,mt870,2024-2025,Thomas Müller,85.0,Thomas Müller,85.0,Konrad Laimer,Right Foot,True,
+update,gl4518,mt870,2024-2025,Lautaro Martínez,38.0,Lautaro Martínez,38.0,Marcus Thuram,Right Foot,True,
+update,gl5023,mt750,2015-2016,Stefano Sturaro,76.0,Stefano Sturaro,76.0,Álvaro Morata,Right Foot,True,
+update,gl5022,mt750,2015-2016,Renato Steffen,63.0,Paulo Dybala,63.0,Mario Mandžukić,Left Foot,True,
+update,gl5021,mt750,2015-2016,Arjen Robben,55.0,Arjen Robben,55.0,Robert Lewandowski,Left Foot,True,
+update,gl5020,mt750,2015-2016,Thomas Müller,43.0,Thomas Müller,43.0,,Right Foot,True,
+update,gl4434,mt844,2024-2025,Daizen Maeda,79.0,Daizen Maeda,79.0,Yang Hyun-Jun,Header,True,
+update,gl4433,mt844,2024-2025,Harry Kane,49.0,Harry Kane,49.0,Joshua Kimmich,Volley,True,
+update,gl4432,mt844,2024-2025,Montasser Talbi,45.0,Michael Akpovie Olise,45.0,,Left Foot,True,
+update,gl2471,mt830,2023-2024,Lucas Carranza,91.0,Fernando Joselu,91.0,Antonio Rüdiger,Volley,True,
+update,gl2470,mt830,2023-2024,Lucas Carranza,88.0,Fernando Joselu,88.0,,Right Foot,True,
+update,gl2469,mt830,2023-2024,Alphonso Davies,68.0,Alphonso Davies,68.0,Harry Kane,Right Foot,True,
+update,gl5343,mt1285,2025-2026,Noni Madueke,81.0,João Pedro,82.0,Cole Palmer,Right Foot,True,gl3668
+update,gl5342,mt1285,2025-2026,Khvicha Kvaratskhelia,62.0,João Pedro,61.0,Cole Palmer,Left Foot,True,gl3667
+update,gl5341,mt1285,2025-2026,Cole Palmer,45.0,Rasmus Højlund,43.0,Mathías Olivera,Left Foot,True,gl3666
+update,gl3665,mt1285,2025-2026,Romelu Lukaku,33.0,Antonio Vergara,33.0,Mathías Olivera,Left Foot,True,
+update,gl5340,mt1285,2025-2026,Christopher Nkunku,18.0,Enzo Fernández,19.0,,Penalty,True,gl3664
+update,gl5339,mt1283,2025-2026,Promise David,68.0,Anan Khalaily,70.0,Anouar Ait El Hadj,Volley,True,gl3657
+update,gl5337,mt1281,2025-2026,Alexander Isak,41.0,Evan Ndicka,45.0,Dan Burn,Header,True,gl3652
+update,gl5338,mt1281,2025-2026,Ousmane Dembélé,76.0,Vitinha Vitinha,8.0,Khvicha Kvaratskhelia,Right Foot,True,gl3653
+update,gl5333,mt1280,2025-2026,Jairo da Silva,16.0,Mislav Oršić,87.0,Kostas Pileas,Right Foot,True,gl3647
+update,gl5336,mt1280,2025-2026,Jairo da Silva,71.0,Anderson,84.0,Mislav Oršić,Left Foot,True,gl3650
+update,gl5335,mt1280,2025-2026,Tomáš Chorý,55.0,Bruno Fernandes,53.0,,Volley,True,gl3649
+update,gl5334,mt1280,2025-2026,Moustapha Name,38.0,Štěpán Chaloupek,44.0,David Douděra,Right Foot,True,gl3648
+update,gl3651,mt1280,2025-2026,Vlad Dragomir,84.0,Vlad Dragomir,17.0,,Left Foot,True,
+update,gl5332,mt1279,2025-2026,Phil Foden,67.0,Rayan Cherki,29.0,Jérémy Doku,Right Foot,True,gl3646
+update,gl3645,mt1279,2025-2026,Erling Haaland,22.0,Erling Haaland,11.0,Jérémy Doku,Left Foot,True,
+update,gl5331,mt1277,2025-2026,Dani Olmo,66.0,Marcus Rashford,85.0,,Free Kick,True,gl3637
+update,gl3635,mt1277,2025-2026,Raphinha,34.0,Raphinha,69.0,,Penalty,True,
+update,gl5330,mt1277,2025-2026,Orri Óskarsson,58.0,Lamine Yamal,60.0,Fermín López,Left Foot,True,gl3636
+update,gl3638,mt1277,2025-2026,Robert Lewandowski,84.0,Robert Lewandowski,48.0,Lamine Yamal,Right Foot,True,
+update,gl5329,mt1277,2025-2026,Robert Lewandowski,12.0,Viktor Dadason,4.0,Mohamed Elyounoussi,Right Foot,True,gl3634
+update,gl3632,mt1276,2025-2026,Dominic Solanke,29.0,Dominic Solanke,77.0,,Right Foot,True,
+update,gl5328,mt1276,2025-2026,Brennan Johnson,64.0,Randal Kolo Muani,47.0,Cristian Romero,Right Foot,True,gl3633
+update,gl3623,mt1272,2025-2026,Kasper Høgh,78.0,Kasper Høgh,59.0,,Left Foot,True,
+update,gl5320,mt1272,2025-2026,Jens Petter Hauge,24.0,Fredrik Sjøvold,34.0,André André,Right Foot,True,gl3621
+update,gl3622,mt1272,2025-2026,Alexander Sørloth,61.0,Alexander Sørloth,15.0,Dávid Hancko,Header,True,
+update,gl5344,mt1271,2025-2026,Pedro Gonçalves,85.0,Alisson Santos,94.0,,Right Foot,True,gl3620
+update,gl5355,mt1271,2025-2026,Viktor Gyökeres,58.0,Francisco Trincão,62.0,,Right Foot,True,gl3618
+update,gl5319,mt1271,2025-2026,Iñaki Williams,71.0,Gorka Guruzeta,28.0,,Right Foot,True,gl3619
+update,gl3616,mt1271,2025-2026,Viktor Gyökeres,12.0,Ousmane Diomande,12.0,Maxi Araújo,Header,True,
+update,gl3617,mt1271,2025-2026,Oihan Sancet,34.0,Oihan Sancet,3.0,,Right Foot,True,
+update,gl5318,mt1269,2025-2026,Leandro Trossard,83.0,Ricardinho,94.0,Valeri Gromyko,Header,True,gl3615
+update,gl3613,mt1269,2025-2026,Gabriel Martinelli,56.0,Gabriel Martinelli,36.0,Viktor Gyökeres,Left Foot,True,
+update,gl3611,mt1269,2025-2026,Kai Havertz,14.0,Kai Havertz,15.0,Ben White,Left Foot,True,
+update,gl5316,mt1269,2025-2026,João Paulo,35.0,Jorginho,7.0,,Penalty,True,gl3612
+update,gl5317,mt1269,2025-2026,João Paulo,72.0,Viktor Gyökeres,3.0,Kai Havertz,Right Foot,True,gl3614
+update,gl5314,mt1268,2025-2026,Brian Brobbey,14.0,Santiago Hezze,79.0,Chiquinho,Header,True,gl3608
+update,gl5315,mt1268,2025-2026,Ayoub El Kaabi,49.0,Kasper Dolberg,69.0,,Penalty,True,gl3609
+update,gl3610,mt1268,2025-2026,Gelson Martins,75.0,Gelson Martins,52.0,Mehdi Taremi,Right Foot,True,
+update,gl3601,mt1266,2025-2026,Cody Gakpo,82.0,Cody Gakpo,93.0,Ryan Gravenberch,Right Foot,True,
+update,gl5347,mt1266,2025-2026,Muhammad Salah,19.0,Gerónimo Rulli,72.0,,Own Goal,True,gl3599
+update,gl5311,mt1266,2025-2026,Alexis Mac Allister,53.0,Dominik Szoboszlai,45.0,,Free Kick,True,gl3600
+update,gl3598,mt1265,2025-2026,Harvey Barnes,79.0,Harvey Barnes,65.0,,Left Foot,True,
+update,gl5309,mt1265,2025-2026,Alexander Isak,22.0,Anthony Gordon,30.0,Yoane Wissa,Right Foot,True,gl3596
+update,gl5310,mt1265,2025-2026,Bruno Guimarães,54.0,Yoane Wissa,8.0,Joelinton,Left Foot,True,gl3597
+update,gl5308,mt1264,2025-2026,Teun Koopmeiners,74.0,Weston McKennie,64.0,Jonathan David,Right Foot,True,gl3595
+update,gl5307,mt1264,2025-2026,Dušan Vlahović,32.0,Khephren Thuram,55.0,,Right Foot,True,gl3594
+update,gl802,mt266,2019-2020,Richmond Boakye,90.0,Richmond Boakye,90.0,,Header,False,
+update,gl801,mt266,2019-2020,Nemanja Milunović,87.0,Nemanja Milunović,87.0,,Header,False,
+update,gl800,mt266,2019-2020,Miloš Vulić,62.0,Miloš Vulić,62.0,,Left Foot,False,
+update,gl799,mt266,2019-2020,Rúben Semedo,37.0,Rúben Semedo,37.0,,Left Foot,False,
+update,gl1399,mt461,2018-2019,Alex Sandro,90.0,Leonardo Bonucci,90.0,,Own Goal,True,
+update,gl1398,mt461,2018-2019,Mata,86.0,Mata,86.0,,Free Kick,True,
+update,gl1397,mt461,2018-2019,Cristiano Ronaldo,65.0,Cristiano Ronaldo,65.0,Leonardo Bonucci,Right Foot,True,
+update,gl1530,mt506,2017-2018,Marcus Rashford,66.0,Marcus Rashford,66.0,Mata,Left Foot,True,
+update,gl1529,mt506,2017-2018,Romelu Lukaku,64.0,Romelu Lukaku,64.0,Paul Pogba,Left Foot,True,
+update,gl1528,mt506,2017-2018,Alan Dzagoev,45.0,Vitinho,45.0,Mário Fernandes,Left Foot,True,
+update,gl1682,mt554,2017-2018,Paulo Henrique Chagas de Lima,75.0,Ganso,75.0,Joaquín Correa,Left Foot,True,
+update,gl1681,mt554,2017-2018,Marcos Magno Morales Tavares,10.0,Marcos Magno Morales Tavares,10.0,Martin Milec,Header,True,
+update,gl3082,mt1005,2015-2016,Stefan Mitrović,72.0,Stefan Mitrović,72.0,,Own Goal,True,
+update,gl3081,mt1005,2015-2016,Thomas Foket,40.0,Thomas Foket,40.0,,Left Foot,True,
+update,gl3080,mt1005,2015-2016,Lasse Nielsen,15.0,Sofiane Feghouli,15.0,,Right Foot,True,
+update,gl5015,mt747,2015-2016,Egor Prutsev,89.0,Kalifa Coulibaly,89.0,Kenny Saief,Header,True,
+update,gl5014,mt747,2015-2016,Sven Kums,80.0,Sven Kums,80.0,Brecht Dejaegere,Right Foot,True,
+update,gl5013,mt747,2015-2016,Max Kruse,60.0,Max Kruse,60.0,Christian Träsch,Right Foot,True,
+update,gl5012,mt747,2015-2016,Julian Draxler,54.0,Julian Draxler,54.0,,Right Foot,True,
+update,gl5011,mt747,2015-2016,Julian Draxler,44.0,Julian Draxler,44.0,Vieirinha,Right Foot,True,
+update,gl3517,mt1240,2025-2026,Son Heung-min,79.0,Xavi Simons,79.0,,Penalty,True,
+update,gl5250,mt1240,2025-2026,Brennan Johnson,54.0,Mohammed Kudus,50.0,,Penalty,True,gl3516
+update,gl5249,mt1240,2025-2026,Dominic Solanke,22.0,David Zima,26.0,,Own Goal,True,gl3515
+update,gl2402,mt806,2023-2024,Robert Lewandowski,83.0,Robert Lewandowski,83.0,Sergi Roberto,Left Foot,True,
+update,gl2401,mt806,2023-2024,Amir Rrahmani,30.0,Amir Rrahmani,30.0,Matteo Politano,Left Foot,True,
+update,gl2400,mt806,2023-2024,João Cancelo,17.0,João Cancelo,17.0,,Right Foot,True,
+update,gl2399,mt806,2023-2024,Nicolás González,15.0,Fermín López,15.0,Raphinha,Right Foot,True,
+update,gl2444,mt822,2023-2024,Marcel Sabitzer,74.0,Marcel Sabitzer,74.0,Niclas Füllkrug,Left Foot,True,
+update,gl2443,mt822,2023-2024,George Ilenikhena,71.0,Niclas Füllkrug,71.0,Marcel Sabitzer,Header,True,
+update,gl2442,mt822,2023-2024,Ángel Correa,64.0,Ángel Correa,64.0,,Volley,True,
+update,gl2441,mt822,2023-2024,Mats Hummels,49.0,Mats Hummels,49.0,,Own Goal,True,
+update,gl2440,mt822,2023-2024,Vangelis Pavlidis,39.0,Ian Maatsen,39.0,Marcel Sabitzer,Left Foot,True,
+update,gl2439,mt822,2023-2024,Julian Brandt,34.0,Julian Brandt,34.0,Mats Hummels,Left Foot,True,
+update,gl3696,mt1363,2024-2025,Zeno Debast,65.0,Zeno Debast,65.0,Daniel Bragança,Right Foot,True,
+update,gl3695,mt1363,2024-2025,Darijo Srna,38.0,Viktor Gyökeres,38.0,Pedro Gonçalves,Right Foot,True,
+update,gl3675,mt1359,2024-2025,Ismael Saibari,90.0,Ismael Saibari,93.0,Johan Bakayoko,Left Foot,True,
+update,gl3674,mt1359,2024-2025,Declan Rice,52.0,Nicolás González,52.0,Dušan Vlahović,Right Foot,True,
+update,gl3673,mt1359,2024-2025,Weston McKennie,27.0,Weston McKennie,27.0,,Right Foot,True,
+update,gl3672,mt1359,2024-2025,Jakub Moder,21.0,Kenan Yıldız,21.0,Nico Nico,Right Foot,True,
+update,gl5306,mt1262,2025-2026,Christopher Nkunku,40.0,Moisés Caicedo,78.0,,Header,True,gl3591
+update,gl5305,mt1261,2025-2026,Nico Williams,85.0,Nikola Krstović,88.0,Ademola Lookman,Right Foot,True,gl3590
+update,gl3589,mt1261,2025-2026,Charles De Ketelaere,74.0,Roberto Navarro,74.0,Oihan Sancet,Right Foot,True,
+update,gl5303,mt1261,2025-2026,Mateo Retegui,31.0,Nico Serrano,70.0,Roberto Navarro,Volley,True,gl3587
+update,gl5304,mt1261,2025-2026,Oihan Sancet,53.0,Gorka Guruzeta,58.0,Roberto Navarro,Right Foot,True,gl3588
+update,gl5302,mt1261,2025-2026,Iñaki Williams,14.0,Gianluca Scamacca,16.0,Nicola Zalewski,Header,True,gl3586
+update,gl5299,mt1260,2025-2026,Yassine Benzia,55.0,Bəhlul Mustafazadə,94.0,Matheus Silva,Right Foot,True,gl3583
+update,gl5301,mt1260,2025-2026,Juninho Juninho,84.0,Camilo Durán,80.0,Elvin Cafarguliyev,Right Foot,True,gl3585
+update,gl5300,mt1260,2025-2026,Hugo Ekitike,71.0,Fares Chaibi,78.0,,Penalty,True,gl3584
+update,gl5297,mt1260,2025-2026,Juninho Juninho,14.0,Can Uzun,10.0,,Left Foot,True,gl3581
+update,gl5298,mt1260,2025-2026,Omar Marmoush,39.0,Camilo Durán,4.0,,Left Foot,True,gl3582
+update,gl5295,mt1259,2025-2026,Victor Osimhen,44.0,Marcos Llorente,20.0,,Own Goal,True,gl3579
+update,gl5296,mt1259,2025-2026,Antoine Griezmann,78.0,Giuliano Simeone,4.0,Matteo Ruggeri,Header,True,gl3580
+update,gl5294,mt1258,2025-2026,Chuba Akpom,81.0,Oliver Edvardsen,90.0,Anton Gaaei,Right Foot,True,gl3578
+update,gl5293,mt1258,2025-2026,Thierno Barry,58.0,Oscar Gloukh,61.0,,Free Kick,True,gl3577
+update,gl5292,mt1258,2025-2026,Brian Brobbey,24.0,Tani Oluwaseyi,49.0,Rafa Marín,Volley,True,gl3576
+update,gl3574,mt1257,2025-2026,Dominic Solanke,34.0,Dominic Solanke,37.0,Wilson Odobert,Right Foot,True,
+update,gl5291,mt1257,2025-2026,Brennan Johnson,73.0,Cristian Romero,14.0,Wilson Odobert,Right Foot,True,gl3575
+update,gl5288,mt1256,2025-2026,Viktor Gyökeres,26.0,Ibrahim Sangaré,90.0,,Header,True,gl3571
+update,gl5290,mt1256,2025-2026,Viktor Gyökeres,78.0,Khvicha Kvaratskhelia,79.0,Ousmane Dembélé,Right Foot,True,gl3573
+update,gl5289,mt1256,2025-2026,Bradley Barcola,44.0,Ibrahim Sangaré,74.0,Georgios Vagiannidis,Right Foot,True,gl3572
+update,gl5286,mt1254,2025-2026,Ayoub El Kaabi,38.0,Mehdi Taremi,45.0,Rodinei,Right Foot,True,gl3562
+update,gl5287,mt1254,2025-2026,Ayoub El Kaabi,69.0,Costinha,2.0,Rodinei,Header,True,gl3563
+update,gl5285,mt1253,2025-2026,Leandro Trossard,85.0,Viktor Gyökeres,84.0,Bukayo Saka,Right Foot,True,gl3561
+update,gl5283,mt1253,2025-2026,Bukayo Saka,39.0,Gabriel Jesus,31.0,,Header,True,gl3559
+update,gl3558,mt1253,2025-2026,Kai Havertz,18.0,Petar Sučić,18.0,,Right Foot,True,
+update,gl5284,mt1253,2025-2026,Lautaro Martínez,61.0,Gabriel Jesus,10.0,Jurriën Timber,Volley,True,gl3560
+update,gl5275,mt1249,2025-2026,Vangelis Pavlidis,40.0,João Mário,49.0,Richard Ríos,Right Foot,True,gl3545
+update,gl5276,mt1249,2025-2026,Orkun Kökçü,78.0,Richard Ríos,20.0,,Right Foot,True,gl3546
+update,gl3542,mt1248,2025-2026,Erling Haaland,29.0,Erling Haaland,43.0,,Penalty,True,
+update,gl5273,mt1248,2025-2026,Kylian Mbappé,67.0,Nico O'Reilly,35.0,,Right Foot,True,gl3543
+update,gl5274,mt1248,2025-2026,Phil Foden,85.0,Rodrygo,28.0,Jude Bellingham,Right Foot,True,gl3544
+update,gl5272,mt1247,2025-2026,Kenan Yıldız,74.0,Jonathan David,73.0,Kenan Yıldız,Right Foot,True,gl3541
+update,gl5271,mt1247,2025-2026,Dušan Vlahović,32.0,Weston McKennie,67.0,Andrea Cambiaso,Right Foot,True,gl3540
+update,gl5269,mt1246,2025-2026,Kai Havertz,59.0,Gabriel Martinelli,56.0,Myles Lewis-Skelly,Right Foot,True,gl3538
+update,gl5270,mt1246,2025-2026,Leandro Trossard,81.0,Noni Madueke,47.0,Martín Zubimendi,Header,True,gl3539
+update,gl5268,mt1246,2025-2026,Bukayo Saka,27.0,Noni Madueke,25.0,Martín Zubimendi,Left Foot,True,gl3537
+update,gl3534,mt1245,2025-2026,Jens Petter Hauge,34.0,Jens Petter Hauge,75.0,,Right Foot,True,
+update,gl5266,mt1245,2025-2026,Kasper Høgh,58.0,Julian Brandt,51.0,,Right Foot,True,gl3535
+update,gl5267,mt1245,2025-2026,Jamie Gittens,85.0,Haitam Aleesami,42.0,Patrick Berg,Header,True,gl3536
+update,gl5265,mt1245,2025-2026,Serhou Guirassy,12.0,Julian Brandt,18.0,Fábio Silva,Left Foot,True,gl3533
+update,gl5264,mt1244,2025-2026,Victor Boniface,82.0,Álex Grimaldo,88.0,Ibrahim Maza,Right Foot,True,gl3532
+update,gl5262,mt1244,2025-2026,Alexander Isak,19.0,Lewis Miley,74.0,Anthony Gordon,Header,True,gl3529
+update,gl5263,mt1244,2025-2026,Florian Wirtz,41.0,Anthony Gordon,51.0,,Penalty,True,gl3530
+update,gl3531,mt1244,2025-2026,Bruno Guimarães,66.0,Bruno Guimarães,13.0,,Own Goal,True,
+update,gl5261,mt1242,2025-2026,Orri Óskarsson,84.0,Andreas Cornelius,90.0,,Left Foot,True,gl3528
+update,gl5259,mt1242,2025-2026,Victor Claesson,58.0,Tani Oluwaseyi,56.0,Pedraza,Left Foot,True,gl3526
+update,gl5260,mt1242,2025-2026,Thierno Barry,71.0,Elias Achouri,48.0,Yoram Zague,Right Foot,True,gl3527
+update,gl5258,mt1242,2025-2026,Gerard Moreno,35.0,Santi Comesaña,47.0,Ilias Akhomach,Left Foot,True,gl3525
+update,gl5257,mt1242,2025-2026,Orri Óskarsson,18.0,Mohamed Elyounoussi,2.0,Marcos López,Right Foot,True,gl3524
+update,gl5254,mt1241,2025-2026,Chuba Akpom,62.0,Oscar Gloukh,90.0,Mika Godts,Right Foot,True,gl3521
+update,gl5256,mt1241,2025-2026,Kenneth Taylor,86.0,Anton Gaaei,83.0,Don-Angelo Konadu,Right Foot,True,gl3523
+update,gl5255,mt1241,2025-2026,Leandro Andrade,75.0,Oscar Gloukh,79.0,Lucas Rosa,Left Foot,True,gl3522
+update,gl5253,mt1241,2025-2026,Steven Berghuis,49.0,Matheus Silva,47.0,,Right Foot,True,gl3520
+update,gl5252,mt1241,2025-2026,Juninho Juninho,31.0,Kasper Dolberg,39.0,Sean Steur,Right Foot,True,gl3519
+update,gl5251,mt1241,2025-2026,Brian Brobbey,14.0,Camilo Durán,10.0,Marko Janković,Left Foot,True,gl3518
+update,gl5245,mt1238,2025-2026,Noa Lang,71.0,Ricardo Pepi,85.0,Ivan Perišić,Right Foot,True,gl2808
+update,gl2807,mt1238,2025-2026,Alexander Sørloth,52.0,Alexander Sørloth,56.0,Pablo Barrios,Header,True,
+update,gl5244,mt1238,2025-2026,Antoine Griezmann,31.0,Dávid Hancko,52.0,,Left Foot,True,gl2806
+update,gl2809,mt1238,2025-2026,Julián Álvarez,85.0,Julián Álvarez,37.0,Alexander Sørloth,Left Foot,True,
+update,gl5243,mt1238,2025-2026,Luuk de Jong,12.0,Guus Til,10.0,Couhaib Driouech,Right Foot,True,gl2805
+update,gl5353,mt1236,2025-2026,Raphinha,76.0,Jules Koundé,53.0,Lamine Yamal,Header,True,gl2803
+update,gl5352,mt1236,2025-2026,Omar Marmoush,44.0,Jules Koundé,50.0,Marcus Rashford,Header,True,gl2802
+update,gl5351,mt1236,2025-2026,Robert Lewandowski,19.0,Ansgar Knauff,21.0,Nathaniel Brown,Left Foot,True,gl2801
+update,gl2800,mt1235,2025-2026,Charles De Ketelaere,79.0,Charles De Ketelaere,83.0,Marten de Roon,Right Foot,True,
+update,gl5242,mt1235,2025-2026,Cole Palmer,53.0,Gianluca Scamacca,55.0,Charles De Ketelaere,Header,True,gl2799
+update,gl5354,mt1235,2025-2026,Mateo Retegui,24.0,João Pedro,25.0,Reece James,Right Foot,True,gl2798
+update,gl5348,mt1231,2025-2026,Viktor Gyökeres,66.0,Francisco Trincão,70.0,Geovany Quenda,Left Foot,True,gl2783
+update,gl5241,mt1231,2025-2026,Pedro Gonçalves,34.0,Ibrahim Sangaré,31.0,Geny Cipriano Catamo,Right Foot,True,gl2782
+update,gl5240,mt1231,2025-2026,Viktor Gyökeres,12.0,Geovany Quenda,24.0,Luis Suárez,Left Foot,True,gl2781
+update,gl5226,mt1228,2025-2026,Noa Lang,27.0,Couhaib Driouech,91.0,Sergiño Dest,Right Foot,True,gl2762
+update,gl5228,mt1228,2025-2026,Ismael Saibari,81.0,Couhaib Driouech,73.0,,Left Foot,True,gl2765
+update,gl5227,mt1228,2025-2026,Johan Bakayoko,63.0,Guus Til,56.0,Mauro Júnior,Right Foot,True,gl2764
+update,gl5225,mt1228,2025-2026,Luuk de Jong,12.0,Dominik Szoboszlai,16.0,,Left Foot,True,gl2761
+update,gl2763,mt1228,2025-2026,Ivan Perišić,45.0,Ivan Perišić,6.0,,Penalty,True,
+update,gl2759,mt1227,2025-2026,Charles De Ketelaere,54.0,Charles De Ketelaere,65.0,,Left Foot,True,
+update,gl5224,mt1227,2025-2026,Mateo Retegui,29.0,Ederson José dos Santos Lourenço da Silva,62.0,Ademola Lookman,Right Foot,True,gl2758
+update,gl2760,mt1227,2025-2026,Ademola Lookman,78.0,Ademola Lookman,60.0,Charles De Ketelaere,Left Foot,True,
+update,gl5223,mt1226,2025-2026,Alexander Sørloth,78.0,José Giménez,93.0,Antoine Griezmann,Header,True,gl2757
+update,gl2756,mt1226,2025-2026,Lautaro Martínez,54.0,Piotr Zieliński,54.0,Ange-Yoan Bonny,Right Foot,True,
+update,gl5222,mt1226,2025-2026,Antoine Griezmann,29.0,Julián Álvarez,9.0,,Left Foot,True,gl2755
+update,gl5221,mt1224,2025-2026,Muamer Tanković,81.0,Mohammed Salisu,88.0,,Own Goal,True,gl2750
+update,gl2748,mt1224,2025-2026,Folarin Balogun,38.0,Folarin Balogun,26.0,,Left Foot,True,
+update,gl5219,mt1224,2025-2026,Jairo da Silva,16.0,David Luiz,18.0,Mislav Oršić,Header,True,gl2747
+update,gl5220,mt1224,2025-2026,Aleksandr Golovin,55.0,Takumi Minamino,5.0,Maghnes Akliouche,Right Foot,True,gl2749
+update,gl5216,mt1223,2025-2026,João Paulo,35.0,Olzhas Baibek,90.0,Giorgi Zaria,Left Foot,True,gl2743
+update,gl5218,mt1223,2025-2026,Orri Óskarsson,85.0,Dastan Satpayev,81.0,,Left Foot,True,gl2746
+update,gl2745,mt1223,2025-2026,Eldauar Shymyrbayev,73.0,Robert,73.0,,Right Foot,True,
+update,gl5217,mt1223,2025-2026,Victor Claesson,58.0,Jordan Larsson,59.0,,Penalty,True,gl2744
+update,gl5215,mt1223,2025-2026,Orri Óskarsson,18.0,Viktor Dadason,26.0,,Header,True,gl2742
+update,gl5213,mt1222,2025-2026,Romelu Lukaku,22.0,Marko Janković,72.0,,Own Goal,True,gl2740
+update,gl5214,mt1222,2025-2026,Khvicha Kvaratskhelia,64.0,Scott McTominay,65.0,,Header,True,gl2741
+update,gl5212,mt1220,2025-2026,Elye Wahi,67.0,Pierre-Emerick Aubameyang,50.0,Timothy Weah,Right Foot,True,gl2739
+update,gl5211,mt1220,2025-2026,Alexander Isak,41.0,Pierre-Emerick Aubameyang,46.0,Darryl Bakola,Right Foot,True,gl2738
+update,gl5210,mt1220,2025-2026,Mason Greenwood,14.0,Harvey Barnes,6.0,,Left Foot,True,gl2737
+update,gl5208,mt1219,2025-2026,Florian Wirtz,39.0,Patrik Schick,54.0,Ibrahim Maza,Header,True,gl2735
+update,gl5209,mt1219,2025-2026,Victor Boniface,74.0,Álex Grimaldo,23.0,Christian Kofane,Left Foot,True,gl2736
+update,gl5206,mt1218,2025-2026,Kasper Høgh,73.0,Jonathan David,91.0,,Right Foot,True,gl2733
+update,gl5207,mt1218,2025-2026,Dušan Vlahović,88.0,Sondre Brunstad Fet,87.0,,Penalty,True,gl2734
+update,gl5205,mt1218,2025-2026,Kenan Yıldız,55.0,Weston McKennie,59.0,Fabio Miretti,Header,True,gl2732
+update,gl5203,mt1218,2025-2026,Jens Petter Hauge,18.0,Loïs Openda,48.0,Kenan Yıldız,Right Foot,True,gl2730
+update,gl5204,mt1218,2025-2026,Dušan Vlahović,34.0,Ole Didrik Blomberg,27.0,Kasper Høgh,Left Foot,True,gl2731
+update,gl5202,mt1217,2025-2026,Noni Madueke,78.0,Liam Delap,73.0,Enzo Fernández,Right Foot,True,gl2729
+update,gl5201,mt1217,2025-2026,Christopher Nkunku,44.0,Estêvão Willian,55.0,Reece James,Right Foot,True,gl2728
+update,gl5200,mt1217,2025-2026,Cole Palmer,21.0,Jules Koundé,27.0,,Own Goal,True,gl2727
+update,gl5197,mt1215,2025-2026,Kevin Rodríguez,68.0,Promise David,57.0,Adem Zorgane,Right Foot,True,gl2722
+update,gl5196,mt1214,2025-2026,Georgiy Viktorovych Sudakov,71.0,João Mário,90.0,Fredrik Aursnes,Left Foot,True,gl2721
+update,gl5195,mt1214,2025-2026,Vangelis Pavlidis,29.0,Samuel Dahl,6.0,,Left Foot,True,gl2720
+update,gl5194,mt1213,2025-2026,Victor Boniface,40.0,Patrik Schick,65.0,,Header,True,gl2719
+update,gl5193,mt1212,2025-2026,Mateo Retegui,53.0,Lazar Samardžić,90.0,Ederson,Left Foot,True,gl2718
+update,gl5191,mt1211,2025-2026,Alexander Isak,34.0,Joelinton,49.0,Harvey Barnes,Header,True,gl2716
+update,gl5192,mt1211,2025-2026,Bruno Guimarães,71.0,Dan Burn,11.0,Kieran Trippier,Header,True,gl2717
+update,gl5190,mt1210,2025-2026,Jérémy Doku,83.0,Rayan Cherki,91.0,,Right Foot,True,gl2715
+update,gl5189,mt1210,2025-2026,Erling Haaland,69.0,Waldemar Anton,72.0,Julian Ryerson,Left Foot,True,gl2714
+update,gl5188,mt1210,2025-2026,Serhou Guirassy,51.0,Phil Foden,57.0,Tijjani Reijnders,Left Foot,True,gl2713
+update,gl2711,mt1210,2025-2026,Erling Haaland,14.0,Erling Haaland,29.0,Jérémy Doku,Left Foot,True,
+update,gl2712,mt1210,2025-2026,Phil Foden,32.0,Phil Foden,22.0,Tijjani Reijnders,Left Foot,True,
+update,gl5187,mt1209,2025-2026,Marcus Thuram,79.0,Carlos Augusto Zopolato Neves,67.0,Francesco Pio Esposito,Left Foot,True,gl2710
+update,gl5186,mt1209,2025-2026,João Paulo,54.0,Ofri Arad,55.0,Aleksandr Shirobokov,Header,True,gl2709
+update,gl2708,mt1209,2025-2026,Lautaro Martínez,17.0,Lautaro Martínez,45.0,,Right Foot,True,
+update,gl2701,mt1207,2025-2026,Victor Osimhen,76.0,Victor Osimhen,78.0,,Penalty,True,
+update,gl5185,mt1207,2025-2026,Barış Alper Yılmaz,42.0,Victor Osimhen,66.0,,Penalty,True,gl2700
+update,gl2699,mt1207,2025-2026,Victor Osimhen,19.0,Victor Osimhen,59.0,Leroy Sané,Header,True,
+update,gl5184,mt1206,2025-2026,Jadon Sancho,58.0,Alejandro Garnacho,53.0,,Left Foot,True,gl2697
+update,gl5183,mt1206,2025-2026,Christopher Nkunku,27.0,Marko Janković,39.0,,Penalty,True,gl2696
+update,gl2698,mt1206,2025-2026,Leandro Andrade,81.0,Leandro Andrade,29.0,,Right Foot,True,
+update,gl5182,mt1206,2025-2026,Juninho Juninho,12.0,Estêvão Willian,16.0,Andrey Santos,Left Foot,True,gl2695
+update,gl5181,mt1205,2025-2026,Jairo da Silva,64.0,Derrick Luckassen,46.0,Ken Sema,Header,True,gl2694
+update,gl5180,mt1204,2025-2026,Dejan Kulusevski,84.0,João Palhinha,67.0,Cristian Romero,Right Foot,True,gl2693
+update,gl5178,mt1204,2025-2026,Dominic Solanke,11.0,Micky van de Ven,64.0,João Palhinha,Left Foot,True,gl2690
+update,gl5179,mt1204,2025-2026,Son Heung-min,56.0,Wilson Odobert,51.0,Randal Kolo Muani,Right Foot,True,gl2692
+update,gl2691,mt1204,2025-2026,Brennan Johnson,29.0,Brennan Johnson,19.0,Xavi Simons,Right Foot,True,
+update,gl5177,mt1202,2025-2026,Luuk de Jong,69.0,Ricardo Pepi,93.0,,Right Foot,True,gl2686
+update,gl5176,mt1202,2025-2026,Ayoub El Kaabi,38.0,Gelson Martins,17.0,Chiquinho,Right Foot,True,gl2685
+update,gl2683,mt1200,2025-2026,Dušan Vlahović,67.0,Dušan Vlahović,34.0,Khephren Thuram,Right Foot,True,
+update,gl5175,mt1200,2025-2026,Viktor Gyökeres,23.0,Maximiliano Araújo,12.0,Francisco Trincão,Left Foot,True,gl2682
+update,gl2681,mt1199,2025-2026,Folarin Balogun,73.0,Folarin Balogun,43.0,Maghnes Akliouche,Left Foot,True,
+update,gl5166,mt1188,2025-2026,Barış Alper Yılmaz,39.0,Andreas Helmersen,75.0,André André,Header,True,gl2651
+update,gl5167,mt1188,2025-2026,Jens Petter Hauge,55.0,Yunus Akgün,60.0,,Left Foot,True,gl2652
+update,gl2653,mt1188,2025-2026,Victor Osimhen,82.0,Victor Osimhen,33.0,,Left Foot,True,
+update,gl2650,mt1188,2025-2026,Victor Osimhen,14.0,Victor Osimhen,3.0,Mario Lemina,Right Foot,True,
+update,gl5164,mt1187,2025-2026,Juninho Juninho,61.0,Gorka Guruzeta,88.0,Mikel Jauregizar,Right Foot,True,gl2648
+update,gl5165,mt1187,2025-2026,Nico Williams,79.0,Roberto Navarro,70.0,Álex Berenguer,Right Foot,True,gl2649
+update,gl5163,mt1187,2025-2026,Oihan Sancet,42.0,Gorka Guruzeta,40.0,Mikel Jauregizar,Left Foot,True,gl2647
+update,gl5162,mt1187,2025-2026,Willem Geubbels,19.0,Leandro Andrade,1.0,,Right Foot,True,gl2646
+update,gl5161,mt1186,2025-2026,Phil Foden,71.0,Bernardo Silva,40.0,Sávio,Header,True,gl2645
+update,gl2644,mt1186,2025-2026,Erling Haaland,29.0,Erling Haaland,17.0,Rico Lewis,Right Foot,True,
+update,gl5160,mt1185,2025-2026,Lautaro Martínez,81.0,Francesco Pio Esposito,76.0,Ange-Yoan Bonny,Right Foot,True,gl2643
+update,gl5159,mt1185,2025-2026,Davide Frattesi,62.0,Hakan Çalhanoğlu,53.0,,Penalty,True,gl2642
+update,gl2640,mt1185,2025-2026,Lautaro Martínez,17.0,Lautaro Martínez,45.0,Francesco Pio Esposito,Right Foot,True,
+update,gl5158,mt1185,2025-2026,Marcus Thuram,34.0,Denzel Dumfries,41.0,Yann Bisseck,Left Foot,True,gl2641
+update,gl5151,mt1183,2025-2026,Joelinton,79.0,Harvey Barnes,83.0,Anthony Gordon,Right Foot,True,gl2631
+update,gl5150,mt1183,2025-2026,Alexander Isak,22.0,Harvey Barnes,70.0,Nick Pope,Right Foot,True,gl2629
+update,gl2630,mt1183,2025-2026,Anthony Gordon,54.0,Anthony Gordon,32.0,Jacob Murphy,Left Foot,True,
+update,gl5146,mt1182,2025-2026,Donyell Malen,49.0,Viktor Dadason,90.0,Junnosuke Suzuki,Header,True,gl2625
+update,gl5149,mt1182,2025-2026,Serhou Guirassy,86.0,Fábio Silva,87.0,Jobe Bellingham,Right Foot,True,gl2628
+update,gl5148,mt1182,2025-2026,Victor Claesson,73.0,Felix Nmecha,76.0,Carney Chukwuemeka,Right Foot,True,gl2627
+update,gl5147,mt1182,2025-2026,Jamie Gittens,62.0,Ramy Bensebaini,61.0,,Penalty,True,gl2626
+update,gl5145,mt1182,2025-2026,Orri Óskarsson,35.0,Waldemar Anton,33.0,,Own Goal,True,gl2624
+update,gl5144,mt1182,2025-2026,Serhou Guirassy,18.0,Felix Nmecha,20.0,Jobe Bellingham,Right Foot,True,gl2623
+update,gl5143,mt1180,2025-2026,Leandro Trossard,82.0,Viktor Gyökeres,70.0,Gabriel Magalhães,Right Foot,True,gl2613
+update,gl5140,mt1180,2025-2026,Bukayo Saka,14.0,Viktor Gyökeres,67.0,,Right Foot,True,gl2610
+update,gl5141,mt1180,2025-2026,Gabriel Jesus,32.0,Gabriel Martinelli,64.0,Myles Lewis-Skelly,Right Foot,True,gl2611
+update,gl5142,mt1180,2025-2026,Kai Havertz,59.0,Gabriel Magalhães,57.0,Declan Rice,Header,True,gl2612
+update,gl5139,mt1178,2025-2026,Ansu Fati,88.0,Marcus Rashford,79.0,Pedri,Right Foot,True,gl2609
+update,gl2608,mt1178,2025-2026,Ferrán Torres,76.0,Fermín López,76.0,Roony Bardghji,Left Foot,True,
+update,gl5136,mt1178,2025-2026,Raphinha,24.0,Marcus Rashford,74.0,Alejandro Balde,Right Foot,True,gl2604
+update,gl5138,mt1178,2025-2026,Robert Lewandowski,57.0,Lamine Yamal,68.0,,Penalty,True,gl2606
+update,gl2607,mt1178,2025-2026,Ayoub El Kaabi,69.0,Ayoub El Kaabi,53.0,,Penalty,True,
+update,gl5137,mt1178,2025-2026,Dani Olmo,41.0,Fermín López,39.0,Dro Fernández,Left Foot,True,gl2605
+update,gl5135,mt1178,2025-2026,Robert Lewandowski,8.0,Fermín López,7.0,Lamine Yamal,Left Foot,True,gl2603
+update,gl5134,mt1177,2025-2026,Kenan Yıldız,81.0,Renato Palma Veiga,90.0,Ilias Akhomach,Header,True,gl2602
+update,gl5133,mt1177,2025-2026,Thierno Barry,55.0,Francisco Conceição,56.0,,Left Foot,True,gl2601
+update,gl5132,mt1177,2025-2026,Gerard Moreno,38.0,Federico Gatti,49.0,Lloyd Kelly,Right Foot,True,gl2600
+update,gl5131,mt1177,2025-2026,Dušan Vlahović,16.0,Georges Mikautadze,18.0,Nicolas Pépé,Right Foot,True,gl2599
+update,gl5130,mt1176,2025-2026,Romelu Lukaku,78.0,Rasmus Højlund,79.0,Kevin De Bruyne,Header,True,gl2598
+update,gl5129,mt1176,2025-2026,Viktor Gyökeres,63.0,Ibrahim Sangaré,62.0,,Penalty,True,gl2597
+update,gl5128,mt1176,2025-2026,Khvicha Kvaratskhelia,29.0,Rasmus Højlund,36.0,Kevin De Bruyne,Right Foot,True,gl2596
+update,gl5123,mt1173,2025-2026,Luuk de Jong,69.0,Ismael Saibari,72.0,Guus Til,Right Foot,True,gl2587
+update,gl5122,mt1173,2025-2026,Florian Wirtz,42.0,Christian Kofane,65.0,,Right Foot,True,gl2586
+update,gl5121,mt1172,2025-2026,Phil Foden,87.0,Eric Dier,90.0,,Penalty,True,gl2585
+update,gl2583,mt1172,2025-2026,Erling Haaland,34.0,Erling Haaland,44.0,Nico O'Reilly,Header,True,
+update,gl5119,mt1172,2025-2026,Folarin Balogun,19.0,Jordan Teze,18.0,Krépin Diatta,Right Foot,True,gl2582
+update,gl5120,mt1172,2025-2026,Maghnes Akliouche,58.0,Erling Haaland,15.0,Joško Gvardiol,Left Foot,True,gl2584
+update,gl5113,mt1169,2025-2026,Yassine Benzia,64.0,Emmanuel Addai,83.0,Nariman Akhundzade,Right Foot,True,gl2575
+update,gl5112,mt1169,2025-2026,Juninho Juninho,31.0,Abdellah Zoubir,28.0,,Left Foot,True,gl2574
+update,gl5110,mt1167,2025-2026,Luis Henrique,61.0,Pierre-Emerick Aubameyang,52.0,Igor Paixão,Right Foot,True,gl2566
+update,gl2565,mt1167,2025-2026,Mason Greenwood,37.0,Mason Greenwood,26.0,Pierre-Emerick Aubameyang,Left Foot,True,
+update,gl5109,mt1167,2025-2026,Elye Wahi,14.0,Igor Paixão,12.0,Arthur Vermeeren,Right Foot,True,gl2564
+update,gl5111,mt1167,2025-2026,Mason Greenwood,85.0,Igor Paixão,6.0,Pierre-Emerick Aubameyang,Right Foot,True,gl2567
+update,gl2563,mt1166,2025-2026,Victor Osimhen,68.0,Victor Osimhen,16.0,,Penalty,True,
+update,gl5108,mt1165,2025-2026,Kasper Høgh,83.0,Jostein Gundersen,89.0,,Own Goal,True,gl2562
+update,gl5106,mt1165,2025-2026,Richarlison de Andrade,39.0,Micky van de Ven,68.0,Pedro Porro,Header,True,gl2560
+update,gl5107,mt1165,2025-2026,Brennan Johnson,64.0,Jens Petter Hauge,66.0,Hakon Evjen,Left Foot,True,gl2561
+update,gl2559,mt1165,2025-2026,Jens Petter Hauge,21.0,Jens Petter Hauge,53.0,Hakon Evjen,Right Foot,True,
+update,gl2558,mt1164,2025-2026,Lautaro Martínez,81.0,Lautaro Martínez,65.0,Alessandro Bastoni,Left Foot,True,
+update,gl5105,mt1164,2025-2026,Marcus Thuram,53.0,Denzel Dumfries,34.0,Marcus Thuram,Left Foot,True,gl2557
+update,gl2556,mt1164,2025-2026,Lautaro Martínez,17.0,Lautaro Martínez,30.0,,Right Foot,True,
+update,gl5104,mt1163,2025-2026,Christopher Nkunku,40.0,Richard Ríos,18.0,,Own Goal,True,gl2555
+update,gl2552,mt1162,2025-2026,Julián Álvarez,58.0,Julián Álvarez,82.0,,Penalty,True,
+update,gl5102,mt1162,2025-2026,Alexander Sørloth,73.0,Giuliano Simeone,70.0,Julián Álvarez,Header,True,gl2553
+update,gl5101,mt1162,2025-2026,Omar Marmoush,44.0,Jonathan Burkardt,57.0,Ansgar Knauff,Left Foot,True,gl2551
+update,gl2549,mt1162,2025-2026,Antoine Griezmann,11.0,Antoine Griezmann,45.0,Julián Álvarez,Left Foot,True,
+update,gl5100,mt1162,2025-2026,Alexander Sørloth,31.0,Robin Le Normand,33.0,,Left Foot,True,gl2550
+update,gl5103,mt1162,2025-2026,Ángel Correa,87.0,Giacomo Raspadori,4.0,,Left Foot,True,gl2554
+update,gl5098,mt1161,2025-2026,Jude Bellingham,41.0,Brahim Díaz,93.0,Gonzalo García,Right Foot,True,gl2546
+update,gl5099,mt1161,2025-2026,Endrick Felipe,82.0,Eduardo Camavinga,83.0,Rodrygo,Header,True,gl2548
+update,gl2547,mt1161,2025-2026,Kylian Mbappé,66.0,Kylian Mbappé,73.0,Arda Güler,Right Foot,True,
+update,gl2544,mt1161,2025-2026,Kylian Mbappé,8.0,Kylian Mbappé,52.0,Thibaut Courtois,Right Foot,True,
+update,gl2545,mt1161,2025-2026,Kylian Mbappé,23.0,Kylian Mbappé,25.0,,Penalty,True,
+update,gl5096,mt1160,2025-2026,Mateo Retegui,29.0,Mario Pašalić,87.0,Yunus Musah,Header,True,gl2541
+update,gl5097,mt1160,2025-2026,Charles De Ketelaere,78.0,Lazar Samardžić,74.0,,Penalty,True,gl2543
+update,gl2542,mt1160,2025-2026,Christos Tzolis,54.0,Christos Tzolis,38.0,Nicolò Tresoldi,Right Foot,True,
+update,gl5094,mt1155,2025-2026,Orri Óskarsson,35.0,Pantelis Hatzidiakos,91.0,,Own Goal,True,gl2522
+update,gl5095,mt1155,2025-2026,Victor Claesson,80.0,Robert,87.0,Rodrigo,Header,True,gl2524
+update,gl2523,mt1155,2025-2026,Álex Grimaldo,62.0,Álex Grimaldo,82.0,,Free Kick,True,
+update,gl5093,mt1155,2025-2026,Victor Boniface,18.0,Jordan Larsson,9.0,Elias Achouri,Left Foot,True,gl2521
+update,gl2502,mt1150,2025-2026,Marcus Thuram,68.0,Marcus Thuram,47.0,Hakan Çalhanoğlu,Header,True,
+update,gl5092,mt1150,2025-2026,Lautaro Martínez,14.0,Marcus Thuram,42.0,Hakan Çalhanoğlu,Header,True,gl2501
+insert,gl5088,mt1442,2026-2027,,,Samuel Oluwaseyi Adeniran,48.0,Sascha Horvath,Left Foot,True,
+insert,gl5089,mt1442,2026-2027,,,Robert Ljubičić,44.0,,Left Foot,True,
+insert,gl5090,mt1442,2026-2027,,,Kasper Jørgensen,37.0,,Free Kick,True,
+insert,gl5091,mt1442,2026-2027,,,Kasper Jørgensen,19.0,Moses Usor,Header,True,
+update,gl4456,mt833,2024-2025,Alexis Mac Allister,86.0,Senny Mayulu,86.0,Khvicha Kvaratskhelia,Left Foot,True,
+update,gl4455,mt833,2024-2025,Gonçalo Ramos,76.0,Gonçalo Ramos,76.0,Désiré Doué,Right Foot,True,
+update,gl4454,mt833,2024-2025,Nuno Mendes,69.0,Nuno Mendes,69.0,Achraf Hakimi,Left Foot,True,
+update,gl4453,mt833,2024-2025,Désiré Doué,64.0,Désiré Doué,64.0,Gonçalo Ramos,Right Foot,True,
+update,gl4452,mt833,2024-2025,Vitinha Vitinha,59.0,Vitinha Vitinha,59.0,Fabián Ruiz,Right Foot,True,
+update,gl4451,mt833,2024-2025,Khvicha Kvaratskhelia,39.0,Khvicha Kvaratskhelia,39.0,Bradley Barcola,Left Foot,True,
+update,gl4450,mt833,2024-2025,Bradley Barcola,20.0,Bradley Barcola,20.0,Fabián Ruiz,Left Foot,True,
+update,gl4464,mt839,2024-2025,Ezri Konsa,98.0,Ryan Flamingo,98.0,,Left Foot,True,
+update,gl4463,mt839,2024-2025,Ismael Saibari,74.0,Ismael Saibari,74.0,Luuk de Jong,Volley,True,
+update,gl4462,mt839,2024-2025,Timothy Weah,63.0,Timothy Weah,63.0,,Volley,True,
+update,gl4461,mt839,2024-2025,Ivan Perišić,53.0,Ivan Perišić,53.0,Noa Lang,Volley,True,
+update,gl4506,mt851,2024-2025,Marco Asensio,61.0,Marco Asensio,61.0,Marcus Rashford,Left Foot,True,
+update,gl4505,mt851,2024-2025,Vangelis Pavlidis,57.0,Ian Maatsen,57.0,Morgan Rogers,Left Foot,True,
+update,gl4504,mt851,2024-2025,Marco Asensio,50.0,Marco Asensio,50.0,Leon Bailey,Volley,True,
+update,gl3690,mt1361,2024-2025,Leon Goretzka,90.0,Leon Goretzka,92.0,Joshua Kimmich,Header,True,
+update,gl3689,mt1361,2024-2025,Leroy Sané,85.0,Leroy Sané,85.0,Thomas Müller,Left Foot,True,
+update,gl3688,mt1361,2024-2025,Harry Kane,78.0,Harry Kane,78.0,,Penalty,True,
+update,gl3687,mt1361,2024-2025,Harry Kane,73.0,Harry Kane,73.0,,Penalty,True,
+update,gl3686,mt1361,2024-2025,Montasser Talbi,61.0,Michael Akpovie Olise,61.0,Jamal Musiala,Left Foot,True,
+update,gl3685,mt1361,2024-2025,Harry Kane,57.0,Harry Kane,57.0,,Right Foot,True,
+update,gl3684,mt1361,2024-2025,Takuya Ogiwara,50.0,Takuya Ogiwara,50.0,Josip Mišić,Left Foot,True,
+update,gl3683,mt1361,2024-2025,Bruno Petković,49.0,Bruno Petković,49.0,Marko Pjaca,Left Foot,True,
+update,gl3682,mt1361,2024-2025,Montasser Talbi,38.0,Michael Akpovie Olise,38.0,Joshua Kimmich,Header,True,
+update,gl3681,mt1361,2024-2025,Raphaël Guerreiro,33.0,Raphaël Guerreiro,33.0,Jamal Musiala,Volley,True,
+update,gl3680,mt1361,2024-2025,Harry Kane,19.0,Harry Kane,19.0,,Penalty,True,
+update,gl384,mt126,2020-2021,Vitaliy Lisakovich,75.0,Vitaliy Lisakovich,75.0,Dmitri Zhivoglyadov,Header,True,
+update,gl383,mt126,2020-2021,Zlatko Junuzović,50.0,Zlatko Junuzović,50.0,Patson Daka,Right Foot,True,
+update,gl382,mt126,2020-2021,Dominik Szoboszlai,45.0,Dominik Szoboszlai,45.0,Zlatko Junuzović,Right Foot,True,
+update,gl381,mt126,2020-2021,Éderzito António Macedo Lopes,19.0,Éder,19.0,Rifat Zhemaletdinov,Header,True,
+update,gl835,mt274,2019-2020,Youssef El-Arabi,87.0,Youssef El-Arabi,87.0,,Penalty,False,
+update,gl2924,mt957,2015-2016,Sergio Agüero,90.0,Sergio Agüero,90.0,,Penalty,True,
+update,gl2923,mt957,2015-2016,Nicolás Otamendi,65.0,Martín Demichelis,65.0,Fernando,Right Foot,True,
+update,gl2922,mt957,2015-2016,Lars Stindl,54.0,Lars Stindl,54.0,Julian Korb,Right Foot,True,
+update,gl2771,mt1229,2025-2026,Ayoub El Kaabi,73.0,Ayoub El Kaabi,81.0,Gabriel Strefezza,Header,True,
+update,gl2772,mt1229,2025-2026,Kylian Mbappé,86.0,Kylian Mbappé,60.0,Vinícius Júnior,Right Foot,True,
+update,gl5231,mt1229,2025-2026,Gelson Martins,49.0,Mehdi Taremi,52.0,Santiago Hezze,Header,True,gl2769
+update,gl5230,mt1229,2025-2026,Vinícius Júnior,34.0,Kylian Mbappé,29.0,Eduardo Camavinga,Right Foot,True,gl2768
+update,gl5229,mt1229,2025-2026,Ayoub El Kaabi,23.0,Kylian Mbappé,24.0,Arda Güler,Header,True,gl2767
+update,gl2766,mt1229,2025-2026,Kylian Mbappé,9.0,Kylian Mbappé,22.0,Vinícius Júnior,Right Foot,True,
+update,gl5232,mt1229,2025-2026,Jude Bellingham,61.0,Chiquinho Chiquinho,8.0,Ayoub El Kaabi,Right Foot,True,gl2770
+update,gl5152,mt1184,2025-2026,Luuk de Jong,12.0,Couhaib Driouech,89.0,Ricardo Pepi,Right Foot,True,gl2632
+update,gl5155,mt1184,2025-2026,Malik Tillman,47.0,Ricardo Pepi,87.0,Couhaib Driouech,Right Foot,True,gl2635
+update,gl5349,mt1184,2025-2026,Luuk de Jong,85.0,Scott McTominay,86.0,David Neres,Header,True,gl2639
+update,gl5157,mt1184,2025-2026,Giacomo Raspadori,74.0,Dennis Man,80.0,Joey Veerman,Left Foot,True,gl2638
+update,gl5156,mt1184,2025-2026,Noa Lang,53.0,Dennis Man,54.0,Mauro Júnior,Right Foot,True,gl2636
+update,gl2637,mt1184,2025-2026,Ismael Saibari,67.0,Ismael Saibari,38.0,Guus Til,Right Foot,True,
+update,gl5154,mt1184,2025-2026,Romelu Lukaku,39.0,Alessandro Buongiorno,35.0,,Own Goal,True,gl2634
+update,gl5153,mt1184,2025-2026,Johan Bakayoko,27.0,Scott McTominay,31.0,Leonardo Spinazzola,Header,True,gl2633
+update,gl5127,mt1174,2025-2026,Maximilian Beier,85.0,Julian Brandt,91.0,Maximilian Beier,Right Foot,True,gl2592
+update,gl2591,mt1174,2025-2026,Serhou Guirassy,71.0,Serhou Guirassy,82.0,Marcel Sabitzer,Left Foot,True,
+update,gl5124,mt1174,2025-2026,Serhou Guirassy,11.0,Gorka Guruzeta,61.0,,Right Foot,True,gl2588
+update,gl5126,mt1174,2025-2026,Willem Geubbels,54.0,Carney Chukwuemeka,50.0,Serhou Guirassy,Left Foot,True,gl2590
+update,gl5125,mt1174,2025-2026,Jamie Gittens,36.0,Daniel Svensson,28.0,Karim Adeyemi,Left Foot,True,gl2589
+update,gl4609,mt1407,2026-2027,Gleiker Teodoro Mendoza Barrios,86.0,Gleiker Teodoro Mendoza Barrios,86.0,Isaque,Right Foot,True,
+update,gl4606,mt1407,2026-2027,Alberto Brignoli,80.0,Vinícius Tobías,80.0,Alisson Santana,Right Foot,True,
+update,gl4589,mt1407,2026-2027,Pedrinho Pedrinho,34.0,Pedrinho,34.0,,Penalty,True,
+update,gl4588,mt1407,2026-2027,Lovro Majer,28.0,Lovro Majer,28.0,Stavros Pilios,Left Foot,True,
+update,gl4479,mt854,2024-2025,Riccardo Calafiori,85.0,Riccardo Calafiori,85.0,Martin Ødegaard,Right Foot,True,
+update,gl4478,mt854,2024-2025,Martin Ødegaard,73.0,Martin Ødegaard,73.0,Mikel Merino,Left Foot,True,
+update,gl4477,mt854,2024-2025,Christos Tzolis,48.0,Leandro Trossard,48.0,Riccardo Calafiori,Right Foot,True,
+update,gl4476,mt854,2024-2025,Martin Ødegaard,47.0,Martin Ødegaard,47.0,,Left Foot,True,
+update,gl4475,mt854,2024-2025,Noa Lang,43.0,Noa Lang,43.0,,Penalty,True,
+update,gl4474,mt854,2024-2025,Samuel Mbangula,31.0,Mikel Merino,31.0,,Left Foot,True,
+update,gl4473,mt854,2024-2025,Ethan Nwaneri,21.0,Ethan Nwaneri,21.0,,Left Foot,True,
+update,gl4472,mt854,2024-2025,Jurriën Timber,18.0,Jurriën Timber,18.0,Declan Rice,Header,True,
+update,gl5345,mt1267,2025-2026,Christos Zafeiris,74.0,Robert Lewandowski,71.0,Marcus Rashford,Volley,True,gl3606
+update,gl3605,mt1267,2025-2026,Dani Olmo,59.0,Dani Olmo,63.0,,Right Foot,True,
+update,gl3602,mt1267,2025-2026,Robert Lewandowski,11.0,Robert Lewandowski,44.0,,Own Goal,True,
+update,gl3604,mt1267,2025-2026,Raphinha,42.0,Fermín López,42.0,Pedri,Right Foot,True,
+update,gl5312,mt1267,2025-2026,Tomáš Chorý,28.0,Fermín López,34.0,Frenkie de Jong,Right Foot,True,gl3603
+update,gl5313,mt1267,2025-2026,Ferrán Torres,86.0,Vasil Kušej,10.0,Tomáš Holeš,Right Foot,True,gl3607
+update,gl4558,mt875,2024-2025,Jens Petter Hauge,99.0,Davide Frattesi,99.0,Mehdi Taremi,Left Foot,True,
+update,gl4557,mt875,2024-2025,Francesco Acerbi,93.0,Francesco Acerbi,93.0,Denzel Dumfries,Right Foot,True,
+update,gl4556,mt875,2024-2025,Raphinha,87.0,Raphinha,87.0,,Right Foot,True,
+update,gl4555,mt875,2024-2025,Dani Olmo,60.0,Dani Olmo,60.0,Gerard Martín,Header,True,
+update,gl4554,mt875,2024-2025,Eric García,54.0,Eric García,54.0,Gerard Martín,Right Foot,True,
+update,gl4553,mt875,2024-2025,Hakan Çalhanoğlu,46.0,Hakan Çalhanoğlu,45.0,,Penalty,True,
+update,gl4552,mt875,2024-2025,Lautaro Martínez,21.0,Lautaro Martínez,21.0,Denzel Dumfries,Right Foot,True,
+update,gl379,mt124,2021-2022,Karim Benzema,95.0,Karim Benzema,95.0,,Penalty,True,
+update,gl378,mt124,2021-2022,Rodrygo,0.0,Rodrygo,91.0,Karim Benzema,Right Foot,True,
+update,gl377,mt124,2021-2022,Rodrygo,90.0,Rodrygo,90.0,Marco Asensio,Header,True,
+update,gl376,mt124,2021-2022,Riyad Mahrez,73.0,Riyad Mahrez,73.0,Bernardo Silva,Left Foot,True,
+update,gl2396,mt804,2023-2024,Christos Tzolis,41.0,Leandro Trossard,41.0,Martin Ødegaard,Right Foot,True,
+delete,gl2810,mt804,2023-2024,Martin Ødegaard,,,,,,,
+delete,gl2811,mt804,2023-2024,Kai Havertz,,,,,,,
+delete,gl2812,mt804,2023-2024,Bukayo Saka,,,,,,,
+delete,gl2813,mt804,2023-2024,Jacob Murphy,,,,,,,
+delete,gl2814,mt804,2023-2024,Pepê Pepê,,,,,,,
+delete,gl2815,mt804,2023-2024,Marko Grujić,,,,,,,
+update,gl5356,mt1366,2024-2025,Daizen Maeda,61.0,Adam Idah,87.0,James Forrest,Right Foot,True,gl3703
+update,gl3704,mt1366,2024-2025,Daizen Maeda,70.0,Daizen Maeda,70.0,Reo Hatate,Right Foot,True,
+update,gl3705,mt1366,2024-2025,Kevin Wimmer,87.0,Kevin Wimmer,61.0,Marko Tolić,Left Foot,True,
+update,gl3702,mt1366,2024-2025,Arne Engels,56.0,Arne Engels,56.0,,Penalty,True,
+update,gl3701,mt1366,2024-2025,Kyogo Furuhashi,47.0,Kyogo Furuhashi,47.0,Nicolas Kühn,Right Foot,True,
+update,gl3700,mt1366,2024-2025,Liam Scales,17.0,Liam Scales,17.0,Arne Engels,Header,True,
+update,gl5248,mt1239,2025-2026,Kevin Rodríguez,74.0,Anan Khalaily,71.0,,Right Foot,True,gl3513
+update,gl3514,mt1239,2025-2026,Mason Greenwood,87.0,Mason Greenwood,58.0,Matt O'Riley,Left Foot,True,
+update,gl3511,mt1239,2025-2026,Mason Greenwood,38.0,Mason Greenwood,41.0,Pierre-Emerick Aubameyang,Right Foot,True,
+update,gl5246,mt1239,2025-2026,Promise David,16.0,Igor Paixão,15.0,,Right Foot,True,gl3510
+update,gl5247,mt1239,2025-2026,Elye Wahi,55.0,Anan Khalaily,5.0,Rob Schoofs,Left Foot,True,gl3512
+update,gl2780,mt1230,2025-2026,Vitinha Vitinha,85.0,Vitinha Vitinha,76.0,,Penalty,True,
+update,gl5239,mt1230,2025-2026,Dejan Kulusevski,71.0,Randal Kolo Muani,73.0,,Right Foot,True,gl2779
+update,gl5233,mt1230,2025-2026,Bradley Barcola,7.0,Willian Pacho,65.0,,Right Foot,True,gl2773
+update,gl5238,mt1230,2025-2026,Gonçalo Ramos,57.0,Fabián Ruiz,59.0,João Neves,Left Foot,True,gl2778
+update,gl5234,mt1230,2025-2026,Dominic Solanke,19.0,Vitinha Vitinha,53.0,Khvicha Kvaratskhelia,Left Foot,True,gl2774
+update,gl5235,mt1230,2025-2026,Ousmane Dembélé,26.0,Randal Kolo Muani,50.0,,Right Foot,True,gl2775
+update,gl5237,mt1230,2025-2026,Bradley Barcola,44.0,Vitinha Vitinha,45.0,Quentin Ndjantou,Right Foot,True,gl2777
+update,gl5236,mt1230,2025-2026,Son Heung-min,38.0,Richarlison de Andrade,35.0,Randal Kolo Muani,Header,True,gl2776
+update,gl4489,mt849,2024-2025,Ousmane Dembélé,12.0,Ousmane Dembélé,12.0,,Right Foot,True,
+delete,gl4490,mt849,2024-2025,Vitinha Vitinha,,,,,,,
+delete,gl4494,mt849,2024-2025,Muhammad Salah,,,,,,,
+delete,gl4491,mt849,2024-2025,Gonçalo Ramos,,,,,,,
+delete,gl4492,mt849,2024-2025,Ousmane Dembélé,,,,,,,
+delete,gl4493,mt849,2024-2025,Désiré Doué,,,,,,,
+update,gl4430,mt834,2024-2025,Leon Bailey,94.0,Gustaf Nilsson,94.0,,Penalty,True,
+update,gl4429,mt834,2024-2025,Mario Pašalić,41.0,Mario Pašalić,41.0,Davide Zappacosta,Header,True,
+update,gl4428,mt834,2024-2025,Ferrán Jutglà,15.0,Ferrán Jutglà,15.0,Chemsdine Talbi,Volley,True,
+update,gl4445,mt841,2024-2025,Orkun Kökçü,84.0,Orkun Kökçü,84.0,Álvaro Carreras,Volley,True,
+update,gl4444,mt841,2024-2025,Davide Frattesi,81.0,George Ilenikhena,81.0,,Left Foot,True,
+update,gl4443,mt841,2024-2025,Alejandro Balde,76.0,Vangelis Pavlidis,76.0,,Penalty,True,
+update,gl4442,mt841,2024-2025,Eliesse Ben Seghir,51.0,Eliesse Ben Seghir,51.0,Maghnes Akliouche,Right Foot,True,
+update,gl4441,mt841,2024-2025,Takumi Minamino,32.0,Takumi Minamino,32.0,Breel Embolo,Right Foot,True,
+update,gl4440,mt841,2024-2025,Kerem Aktürkoğlu,22.0,Kerem Aktürkoğlu,22.0,Vangelis Pavlidis,Right Foot,True,
+update,gl5327,mt1275,2025-2026,Nicolò Tresoldi,75.0,Aleksandar Stanković,79.0,Carlos Forbs,Right Foot,True,gl3631
+update,gl5325,mt1275,2025-2026,Hans Vanaken,32.0,Romeo Vermant,11.0,Aleksandar Stanković,Right Foot,True,gl3629
+update,gl5326,mt1275,2025-2026,Christos Tzolis,42.0,Mamadou Diakhon,4.0,Aleksandar Stanković,Right Foot,True,gl3630
+update,gl5323,mt1274,2025-2026,Lautaro Martínez,29.0,Andy Diouf,94.0,,Left Foot,True,gl3627
+update,gl5324,mt1274,2025-2026,Marcus Thuram,71.0,Federico Dimarco,81.0,,Free Kick,True,gl3628
+update,gl3626,mt1273,2025-2026,Álex Grimaldo,74.0,Álex Grimaldo,57.0,Lucas Vázquez,Volley,True,
+update,gl5322,mt1273,2025-2026,Florian Wirtz,41.0,Malik Tillman,35.0,Patrik Schick,Volley,True,gl3625
+update,gl5321,mt1273,2025-2026,Victor Boniface,19.0,Malik Tillman,12.0,,Right Foot,True,gl3624
+update,gl2996,mt977,2015-2016,Theo Walcott,79.0,Theo Walcott,79.0,Alexis Sánchez,Right Foot,True,
+update,gl2995,mt977,2015-2016,Junior Fernandes,58.0,Junior Fernandes,58.0,Paulo Ricardo Ribeiro de Jesus Machado,Header,True,
+update,gl2994,mt977,2015-2016,Alex Oxlade-Chamberlain,24.0,Josip Pivarić,24.0,,Own Goal,True,
+update,gl2463,mt827,2023-2024,George Ilenikhena,36.0,Niclas Füllkrug,36.0,Nico Schlotterbeck,Left Foot,True,
+update,gl3719,mt1372,2024-2025,Davide Frattesi,71.0,George Ilenikhena,71.0,Vanderson,Left Foot,True,
+update,gl3718,mt1372,2024-2025,Nicolas Kühn,28.0,Lamine Yamal,28.0,Marc Casadó,Left Foot,True,
+update,gl3717,mt1372,2024-2025,Maghnes Akliouche,16.0,Maghnes Akliouche,16.0,Vanderson,Left Foot,True,
+update,gl5282,mt1252,2025-2026,Romelu Lukaku,67.0,Jordan Larsson,72.0,,Left Foot,True,gl3557
+update,gl5281,mt1252,2025-2026,Orri Óskarsson,35.0,Scott McTominay,39.0,Eljif Elmas,Header,True,gl3556
+update,gl5278,mt1250,2025-2026,João Paulo,54.0,Adilet Sadybekov,92.0,Aleksandr Mrynskiy,Volley,True,gl3549
+update,gl5280,mt1250,2025-2026,Mamadou Diakhon,83.0,Brandon Mechele,84.0,Hans Vanaken,Header,True,gl3551
+update,gl5279,mt1250,2025-2026,Carlos Forbs,71.0,Romeo Vermant,74.0,,Right Foot,True,gl3550
+update,gl3548,mt1250,2025-2026,Hans Vanaken,29.0,Hans Vanaken,38.0,Joaquin Seys,Left Foot,True,
+update,gl5277,mt1250,2025-2026,Nicolò Tresoldi,12.0,Aleksandar Stanković,32.0,,Volley,True,gl3547
+update,gl5199,mt1216,2025-2026,Donyell Malen,82.0,Daniel Svensson,95.0,Pascal Groß,Header,True,gl2726
+update,gl5198,mt1216,2025-2026,Jamie Gittens,36.0,Karim Adeyemi,58.0,,Left Foot,True,gl2724
+update,gl2725,mt1216,2025-2026,Serhou Guirassy,59.0,Serhou Guirassy,54.0,,Right Foot,True,
+update,gl2723,mt1216,2025-2026,Serhou Guirassy,11.0,Serhou Guirassy,45.0,Aaron Anselmino,Header,True,
+update,gl5172,mt1198,2025-2026,Alexander Sørloth,14.0,Marcos Llorente,96.0,,Right Foot,True,gl2677
+update,gl5174,mt1198,2025-2026,Ángel Correa,82.0,Ross Sykes,80.0,Sofiane Boufal,Header,True,gl2680
+update,gl5173,mt1198,2025-2026,Promise David,39.0,Conor Gallagher,72.0,,Right Foot,True,gl2678
+update,gl2679,mt1198,2025-2026,Julián Álvarez,58.0,Julián Álvarez,39.0,Giuliano Simeone,Right Foot,True,
+update,gl5170,mt1195,2025-2026,Mason Greenwood,54.0,Alisson Santos,86.0,Fotis Ioannidis,Right Foot,True,gl2672
+update,gl5171,mt1195,2025-2026,Pedro Gonçalves,77.0,Geny Cipriano Catamo,69.0,Pedro Gonçalves,Left Foot,True,gl2673
+update,gl5169,mt1195,2025-2026,Viktor Gyökeres,23.0,Igor Paixão,14.0,Pierre-Emerick Aubameyang,Right Foot,True,gl2671
+update,gl5168,mt1194,2025-2026,Kylian Mbappé,67.0,Jude Bellingham,57.0,,Left Foot,True,gl2670
+update,gl5118,mt1171,2025-2026,Martin Ødegaard,74.0,Bukayo Saka,92.0,Martin Ødegaard,Left Foot,True,gl2581
+update,gl5117,mt1171,2025-2026,Kai Havertz,27.0,Gabriel Martinelli,12.0,,Left Foot,True,gl2580
+update,gl2578,mt1170,2025-2026,Harvey Barnes,61.0,Harvey Barnes,80.0,William Osula,Right Foot,True,
+update,gl5116,mt1170,2025-2026,Callum Wilson,83.0,Anthony Gordon,64.0,,Penalty,True,gl2579
+update,gl5115,mt1170,2025-2026,Bruno Guimarães,38.0,Anthony Gordon,43.0,,Penalty,True,gl2577
+update,gl5114,mt1170,2025-2026,Alexander Isak,14.0,Nick Woltemade,17.0,Sandro Tonali,Right Foot,True,gl2576
+update,gl3956,mt1584,2024-2025,Ángel Correa,90.0,Ángel Correa,93.0,Antoine Griezmann,Left Foot,True,
+update,gl3955,mt1584,2024-2025,Reguilón,18.0,Nahuel Molina,18.0,,Left Foot,True,
+update,gl3954,mt1584,2024-2025,Warren Zaïre-Emery,14.0,Warren Zaïre-Emery,14.0,Ousmane Dembélé,Right Foot,True,
+update,gl4424,mt838,2024-2025,Maximilian Beier,82.0,Gabriel Rukavina,82.0,,Right Foot,True,
+update,gl4423,mt838,2024-2025,Ivan Perišić,56.0,Ivan Perišić,56.0,,Left Foot,True,
+update,gl4422,mt838,2024-2025,Weston McKennie,34.0,Weston McKennie,34.0,Federico Gatti,Volley,True,
+update,gl4431,mt840,2024-2025,Alejandro Balde,48.0,Vangelis Pavlidis,48.0,,Right Foot,True,
+update,gl4517,mt866,2024-2025,Samuel Mbangula,75.0,Mikel Merino,75.0,Myles Lewis-Skelly,Left Foot,True,
+update,gl4516,mt866,2024-2025,Jacob Murphy,70.0,Declan Rice,70.0,,Free Kick,True,
+update,gl4515,mt866,2024-2025,Jacob Murphy,58.0,Declan Rice,58.0,,Free Kick,True,
+update,gl4524,mt864,2024-2025,Nuno Mendes,92.0,Nuno Mendes,92.0,Ousmane Dembélé,Right Foot,True,
+update,gl4523,mt864,2024-2025,Khvicha Kvaratskhelia,49.0,Khvicha Kvaratskhelia,49.0,Fabián Ruiz,Left Foot,True,
+update,gl4522,mt864,2024-2025,Désiré Doué,39.0,Désiré Doué,39.0,Nuno Mendes,Right Foot,True,
+update,gl4521,mt864,2024-2025,Anthony Gordon,35.0,Morgan Rogers,35.0,Youri Tielemans,Right Foot,True,
+update,gl4528,mt868,2024-2025,Nicolas Kühn,77.0,Lamine Yamal,77.0,Raphinha,Left Foot,True,
+update,gl4527,mt868,2024-2025,Robert Lewandowski,66.0,Robert Lewandowski,66.0,Fermín López,Right Foot,True,
+update,gl4526,mt868,2024-2025,Robert Lewandowski,48.0,Robert Lewandowski,48.0,Raphinha,Header,True,
+update,gl4525,mt868,2024-2025,Raphinha,25.0,Raphinha,25.0,Pau Cubarsí,Right Foot,True,
+update,gl4729,mt1302,2023-2024,Ciro Immobile,83.0,Pedro,83.0,,Penalty,True,
+update,gl4728,mt1302,2023-2024,Santiago Giménez,74.0,Santiago Giménez,74.0,,Volley,True,
+update,gl4727,mt1302,2023-2024,Ramiz Zerrouki,47.0,Ramiz Zerrouki,45.0,Calvin Stengs,Right Foot,True,
+update,gl4726,mt1302,2023-2024,Santiago Giménez,31.0,Santiago Giménez,31.0,Mats Wieffer,Left Foot,True,
+update,gl5047,mt1474,2026-2027,Ambrósio António Cabaça Salvador,92.0,Zini,92.0,,Volley,True,
+update,gl5046,mt1474,2026-2027,Barış Alper Yılmaz,69.0,Barış Alper Yılmaz,69.0,Aleksey Batrakov,Right Foot,True,
+update,gl5045,mt1474,2026-2027,Ambrósio António Cabaça Salvador,66.0,Zini,66.0,Lazaros Rota,Header,True,
+update,gl5044,mt1474,2026-2027,Barış Alper Yılmaz,49.0,Barış Alper Yılmaz,49.0,Davinson Sánchez,Right Foot,True,
+update,gl5043,mt1474,2026-2027,Lucas Torreira,41.0,Lucas Torreira,41.0,Aleksey Batrakov,Header,True,
+update,gl5042,mt1474,2026-2027,Luka Jović,25.0,Luka Jović,25.0,,Penalty,True,
+update,gl3751,mt1538,2024-2025,Mehdi Taremi,81.0,Mehdi Taremi,81.0,,Penalty,False,
+update,gl3750,mt1538,2024-2025,Lautaro Martínez,71.0,Lautaro Martínez,71.0,,Left Foot,False,
+update,gl3749,mt1538,2024-2025,Marko Arnautović,59.0,Marko Arnautović,59.0,,Right Foot,False,
+update,gl3748,mt1538,2024-2025,Hakan Çalhanoğlu,11.0,Hakan Çalhanoğlu,11.0,,Free Kick,False,
+update,gl2326,mt773,2015-2016,Yannick Carrasco,79.0,Yannick Carrasco,79.0,Juanfran,Right Foot,True,
+update,gl5350,mt773,2015-2016,Lucas Vázquez,,Sergio Ramos,15.0,Gareth Bale,Left Foot,True,gl773ps1
+delete,gl2325,mt773,2015-2016,Sergio Ramos,15.0,,,,,,
+delete,gl773ps2,mt773,2015-2016,Antoine Griezmann,,,,,,,
+delete,gl773ps3,mt773,2015-2016,Marcelo,,,,,,,
+delete,gl773ps4,mt773,2015-2016,Gabi Fernández Arenas,,,,,,,
+delete,gl773ps5,mt773,2015-2016,Gareth Bale,,,,,,,
+delete,gl773ps6,mt773,2015-2016,Saúl Ñíguez,,,,,,,
+delete,gl773ps7,mt773,2015-2016,Sergio Ramos,,,,,,,
+delete,gl773ps8,mt773,2015-2016,Cristiano Ronaldo,,,,,,,
+update,gl5346,mt921,2025-2026,Vitinha Vitinha,,Ousmane Dembélé,65.0,,Penalty,True,gl4228
+update,gl4225,mt921,2025-2026,Kai Havertz,6.0,Kai Havertz,6.0,Leandro Trossard,Left Foot,True,
+delete,gl4226,mt921,2025-2026,Ousmane Dembélé,65.0,,,,,,
+delete,gl4229,mt921,2025-2026,Kai Havertz,,,,,,,
+delete,gl4230,mt921,2025-2026,Bradley Barcola,,,,,,,
+delete,gl4231,mt921,2025-2026,Declan Rice,,,,,,,
+delete,gl4233,mt921,2025-2026,Gabriel Martinelli,,,,,,,
+delete,gl4232,mt921,2025-2026,Marquinhos,,,,,,,
+delete,gl4227,mt921,2025-2026,Bukayo Saka,,,,,,,
+desc_from_uefa,gl3067,mt1000,2015-2016,João Cancelo,,,,,Right Foot,,
+desc_from_uefa,gl3068,mt1000,2015-2016,André Gomes,,,,,Right Foot,,
+desc_from_uefa,gl3069,mt1000,2015-2016,Axel Witsel,,,,,Right Foot,,
+desc_from_uefa,gl3065,mt1000,2015-2016,Hulk Hulk,,,,,Left Foot,,
+desc_from_uefa,gl3066,mt1000,2015-2016,Hulk Hulk,,,,,Left Foot,,
+desc_from_uefa,gl3072,mt1002,2015-2016,Sofiane Feghouli,,,,,Right Foot,,
+desc_from_uefa,gl3086,mt1008,2015-2016,Oleg Aleksandrovich Shatov,,,,,Right Foot,,
+desc_from_uefa,gl3087,mt1008,2015-2016,Artem Dzyuba,,,,,Right Foot,,
+desc_from_uefa,gl4031,mt1607,2024-2025,Nordi Mukiele,,,,,Right Foot,,
+desc_from_uefa,gl4032,mt1608,2024-2025,Geny Cipriano Catamo,,,,,Left Foot,,
+desc_from_uefa,gl4034,mt1608,2024-2025,Casper Nielsen,,,,,Right Foot,,
+desc_from_uefa,gl4038,mt1610,2024-2025,Kevin,,,,,Right Foot,,
+desc_from_uefa,gl4039,mt1610,2024-2025,Konrad Laimer,,,,,Right Foot,,
+desc_from_uefa,gl4040,mt1610,2024-2025,Thomas Müller,,,,,Left Foot,,
+desc_from_uefa,gl4042,mt1610,2024-2025,Jamal Musiala,,,,,Right Foot,,
+desc_from_uefa,gl4043,mt1610,2024-2025,Michael Akpovie Olise,,,,,Left Foot,,
+desc_from_uefa,gl4049,mt1612,2024-2025,Julien Le Cardinal,,,,,Right Foot,,
+desc_from_uefa,gl4050,mt1613,2024-2025,Julián Álvarez,,,,,Right Foot,,
+desc_from_uefa,gl4053,mt1613,2024-2025,Antoine Griezmann,,,,,Left Foot,,
+desc_from_uefa,gl1617,mt533,2017-2018,Mario Mandžukić,,,,,Header,,
+desc_from_uefa,gl2899,mt949,2015-2016,Nicolás Gaitán,,,,,Left Foot,,
+desc_from_uefa,gl2901,mt949,2015-2016,Lukas Podolski,,,,,Left Foot,,
+desc_from_uefa,gl2906,mt951,2015-2016,Marin Aničić,,,,,Header,,

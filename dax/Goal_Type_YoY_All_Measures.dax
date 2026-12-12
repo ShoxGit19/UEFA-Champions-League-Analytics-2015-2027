@@ -1,0 +1,853 @@
+﻿// 9 goal types x 6 measures = 54 measures.
+// Power BI Desktop > DAX Query View > paste entire file > Run.
+// Then choose Update model with changes to add/update the measures.
+// 'YoY' must already exist (the measure table shown in the report).
+// Use 'public vw_dim_seasons'[SEASON] as the season slicer, Single select = On.
+// Requires active season -> matches/goals relationships.
+// Existing measures with identical names will be updated when applied.
+// Set all *_Goals_Change_Pct measures to Percentage with 1 decimal place.
+// Compares recorded selected-season goals against the previous full season.
+// Query results show each season and goal type; report slicers do not filter this query.
+
+DEFINE
+    MEASURE 'YoY'[Right_Foot_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Right Foot"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Right_Foot_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Right Foot"
+                )
+            )
+
+    MEASURE 'YoY'[Right_Foot_Goals_Change] =
+        VAR CurrentGoals = [Right_Foot_Goals_Count]
+        VAR PreviousGoals = [Right_Foot_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Right_Foot_Goals_Change_Pct] =
+        DIVIDE (
+            [Right_Foot_Goals_Change],
+            [Right_Foot_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Right_Foot_Change_Ind] =
+        VAR GoalChange = [Right_Foot_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Right_Foot_Change_Color] =
+        VAR GoalChange = [Right_Foot_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+    MEASURE 'YoY'[Left_Foot_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Left Foot"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Left_Foot_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Left Foot"
+                )
+            )
+
+    MEASURE 'YoY'[Left_Foot_Goals_Change] =
+        VAR CurrentGoals = [Left_Foot_Goals_Count]
+        VAR PreviousGoals = [Left_Foot_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Left_Foot_Goals_Change_Pct] =
+        DIVIDE (
+            [Left_Foot_Goals_Change],
+            [Left_Foot_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Left_Foot_Change_Ind] =
+        VAR GoalChange = [Left_Foot_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Left_Foot_Change_Color] =
+        VAR GoalChange = [Left_Foot_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+    MEASURE 'YoY'[Header_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Header"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Header_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Header"
+                )
+            )
+
+    MEASURE 'YoY'[Header_Goals_Change] =
+        VAR CurrentGoals = [Header_Goals_Count]
+        VAR PreviousGoals = [Header_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Header_Goals_Change_Pct] =
+        DIVIDE (
+            [Header_Goals_Change],
+            [Header_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Header_Change_Ind] =
+        VAR GoalChange = [Header_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Header_Change_Color] =
+        VAR GoalChange = [Header_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+    MEASURE 'YoY'[Penalty_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Penalty"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Penalty_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Penalty"
+                )
+            )
+
+    MEASURE 'YoY'[Penalty_Goals_Change] =
+        VAR CurrentGoals = [Penalty_Goals_Count]
+        VAR PreviousGoals = [Penalty_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Penalty_Goals_Change_Pct] =
+        DIVIDE (
+            [Penalty_Goals_Change],
+            [Penalty_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Penalty_Change_Ind] =
+        VAR GoalChange = [Penalty_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Penalty_Change_Color] =
+        VAR GoalChange = [Penalty_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+    MEASURE 'YoY'[Free_Kick_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Free Kick"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Free_Kick_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Free Kick"
+                )
+            )
+
+    MEASURE 'YoY'[Free_Kick_Goals_Change] =
+        VAR CurrentGoals = [Free_Kick_Goals_Count]
+        VAR PreviousGoals = [Free_Kick_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Free_Kick_Goals_Change_Pct] =
+        DIVIDE (
+            [Free_Kick_Goals_Change],
+            [Free_Kick_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Free_Kick_Change_Ind] =
+        VAR GoalChange = [Free_Kick_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Free_Kick_Change_Color] =
+        VAR GoalChange = [Free_Kick_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+    MEASURE 'YoY'[Own_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Own Goal"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Own_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Own Goal"
+                )
+            )
+
+    MEASURE 'YoY'[Own_Goals_Change] =
+        VAR CurrentGoals = [Own_Goals_Count]
+        VAR PreviousGoals = [Own_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Own_Goals_Change_Pct] =
+        DIVIDE (
+            [Own_Goals_Change],
+            [Own_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Own_Change_Ind] =
+        VAR GoalChange = [Own_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Own_Change_Color] =
+        VAR GoalChange = [Own_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+    MEASURE 'YoY'[Bicycle_Kick_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Bicycle Kick"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Bicycle_Kick_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Bicycle Kick"
+                )
+            )
+
+    MEASURE 'YoY'[Bicycle_Kick_Goals_Change] =
+        VAR CurrentGoals = [Bicycle_Kick_Goals_Count]
+        VAR PreviousGoals = [Bicycle_Kick_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Bicycle_Kick_Goals_Change_Pct] =
+        DIVIDE (
+            [Bicycle_Kick_Goals_Change],
+            [Bicycle_Kick_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Bicycle_Kick_Change_Ind] =
+        VAR GoalChange = [Bicycle_Kick_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Bicycle_Kick_Change_Color] =
+        VAR GoalChange = [Bicycle_Kick_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+    MEASURE 'YoY'[Back_Heel_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Back Heel"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Back_Heel_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Back Heel"
+                )
+            )
+
+    MEASURE 'YoY'[Back_Heel_Goals_Change] =
+        VAR CurrentGoals = [Back_Heel_Goals_Count]
+        VAR PreviousGoals = [Back_Heel_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Back_Heel_Goals_Change_Pct] =
+        DIVIDE (
+            [Back_Heel_Goals_Change],
+            [Back_Heel_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Back_Heel_Change_Ind] =
+        VAR GoalChange = [Back_Heel_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Back_Heel_Change_Color] =
+        VAR GoalChange = [Back_Heel_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+    MEASURE 'YoY'[Volley_Goals_Count] =
+        IF (
+            HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ),
+            COALESCE (
+                CALCULATE (
+                    COUNTROWS ( 'public vw_goals' ),
+                    'public vw_goals'[GOAL_DESC] = "Volley"
+                ),
+                0
+            )
+        )
+
+    MEASURE 'YoY'[Volley_Goals_Prev_Season] =
+        VAR SelectedSeason =
+            SELECTEDVALUE ( 'public vw_dim_seasons'[SEASON] )
+        VAR StartYear =
+            IFERROR ( VALUE ( LEFT ( SelectedSeason, 4 ) ), BLANK () )
+        VAR PreviousSeason =
+            FORMAT ( StartYear - 1, "0000" ) & "-" & FORMAT ( StartYear, "0000" )
+        VAR PreviousSeasonExists =
+            COUNTROWS (
+                FILTER (
+                    ALL ( 'public vw_dim_seasons' ),
+                    'public vw_dim_seasons'[SEASON] = PreviousSeason
+                )
+            ) > 0
+        RETURN
+            IF (
+                NOT ISBLANK ( StartYear ) && PreviousSeasonExists,
+                CALCULATE (
+                    COALESCE ( COUNTROWS ( 'public vw_goals' ), 0 ),
+                    REMOVEFILTERS ( 'public vw_dim_seasons' ),
+                    REMOVEFILTERS (
+                        'public vw_matches'[SEASON],
+                        'public vw_matches'[SEASON_ID]
+                    ),
+                    REMOVEFILTERS (
+                        'public vw_goals'[SEASON],
+                        'public vw_goals'[SEASON_ID]
+                    ),
+                    TREATAS ( { PreviousSeason }, 'public vw_dim_seasons'[SEASON] ),
+                    'public vw_goals'[GOAL_DESC] = "Volley"
+                )
+            )
+
+    MEASURE 'YoY'[Volley_Goals_Change] =
+        VAR CurrentGoals = [Volley_Goals_Count]
+        VAR PreviousGoals = [Volley_Goals_Prev_Season]
+        RETURN
+            IF (
+                NOT ISBLANK ( CurrentGoals ) && NOT ISBLANK ( PreviousGoals ),
+                CurrentGoals - PreviousGoals
+            )
+
+    MEASURE 'YoY'[Volley_Goals_Change_Pct] =
+        DIVIDE (
+            [Volley_Goals_Change],
+            [Volley_Goals_Prev_Season]
+        )
+
+    MEASURE 'YoY'[Volley_Change_Ind] =
+        VAR GoalChange = [Volley_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                NOT HASONEVALUE ( 'public vw_dim_seasons'[SEASON] ), "Bitta mavsum tanlang",
+                ISBLANK ( GoalChange ), "Oldingi mavsum ma'lumoti yo'q",
+                GoalChange > 0, "? +" & FORMAT ( GoalChange, "#,0" ) & " ta",
+                GoalChange < 0, "? " & FORMAT ( GoalChange, "#,0" ) & " ta",
+                "? 0 ta"
+            )
+
+    MEASURE 'YoY'[Volley_Change_Color] =
+        VAR GoalChange = [Volley_Goals_Change]
+        RETURN
+            SWITCH (
+                TRUE (),
+                ISBLANK ( GoalChange ), "#94A3B8",
+                GoalChange > 0, "#22C55E",
+                GoalChange < 0, "#EF4444",
+                "#94A3B8"
+            )
+
+EVALUATE
+UNION (
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Right Foot",
+        "Goals", [Right_Foot_Goals_Count],
+        "Previous_Goals", [Right_Foot_Goals_Prev_Season],
+        "Change", [Right_Foot_Goals_Change],
+        "Change_Pct", [Right_Foot_Goals_Change_Pct],
+        "Indicator", [Right_Foot_Change_Ind],
+        "Color", [Right_Foot_Change_Color]
+    ),
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Left Foot",
+        "Goals", [Left_Foot_Goals_Count],
+        "Previous_Goals", [Left_Foot_Goals_Prev_Season],
+        "Change", [Left_Foot_Goals_Change],
+        "Change_Pct", [Left_Foot_Goals_Change_Pct],
+        "Indicator", [Left_Foot_Change_Ind],
+        "Color", [Left_Foot_Change_Color]
+    ),
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Header",
+        "Goals", [Header_Goals_Count],
+        "Previous_Goals", [Header_Goals_Prev_Season],
+        "Change", [Header_Goals_Change],
+        "Change_Pct", [Header_Goals_Change_Pct],
+        "Indicator", [Header_Change_Ind],
+        "Color", [Header_Change_Color]
+    ),
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Penalty",
+        "Goals", [Penalty_Goals_Count],
+        "Previous_Goals", [Penalty_Goals_Prev_Season],
+        "Change", [Penalty_Goals_Change],
+        "Change_Pct", [Penalty_Goals_Change_Pct],
+        "Indicator", [Penalty_Change_Ind],
+        "Color", [Penalty_Change_Color]
+    ),
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Free Kick",
+        "Goals", [Free_Kick_Goals_Count],
+        "Previous_Goals", [Free_Kick_Goals_Prev_Season],
+        "Change", [Free_Kick_Goals_Change],
+        "Change_Pct", [Free_Kick_Goals_Change_Pct],
+        "Indicator", [Free_Kick_Change_Ind],
+        "Color", [Free_Kick_Change_Color]
+    ),
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Own Goal",
+        "Goals", [Own_Goals_Count],
+        "Previous_Goals", [Own_Goals_Prev_Season],
+        "Change", [Own_Goals_Change],
+        "Change_Pct", [Own_Goals_Change_Pct],
+        "Indicator", [Own_Change_Ind],
+        "Color", [Own_Change_Color]
+    ),
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Bicycle Kick",
+        "Goals", [Bicycle_Kick_Goals_Count],
+        "Previous_Goals", [Bicycle_Kick_Goals_Prev_Season],
+        "Change", [Bicycle_Kick_Goals_Change],
+        "Change_Pct", [Bicycle_Kick_Goals_Change_Pct],
+        "Indicator", [Bicycle_Kick_Change_Ind],
+        "Color", [Bicycle_Kick_Change_Color]
+    ),
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Back Heel",
+        "Goals", [Back_Heel_Goals_Count],
+        "Previous_Goals", [Back_Heel_Goals_Prev_Season],
+        "Change", [Back_Heel_Goals_Change],
+        "Change_Pct", [Back_Heel_Goals_Change_Pct],
+        "Indicator", [Back_Heel_Change_Ind],
+        "Color", [Back_Heel_Change_Color]
+    ),
+    SUMMARIZECOLUMNS (
+        'public vw_dim_seasons'[SEASON],
+        "Goal_Type", "Volley",
+        "Goals", [Volley_Goals_Count],
+        "Previous_Goals", [Volley_Goals_Prev_Season],
+        "Change", [Volley_Goals_Change],
+        "Change_Pct", [Volley_Goals_Change_Pct],
+        "Indicator", [Volley_Change_Ind],
+        "Color", [Volley_Change_Color]
+    )
+)
+ORDER BY 'public vw_dim_seasons'[SEASON] DESC, [Goal_Type] ASC
